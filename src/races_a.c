@@ -1005,6 +1005,9 @@ static int _draconian_breath_amount(void)
     case DRACONIAN_BRONZE:
         amt = MIN(300, p_ptr->chp * (17 + l*l*l*25/125000) / 100);
         break;
+
+    case DRACONIAN_PSEUDO:
+        amt = MIN(250, p_ptr->chp * (15 + l*l*l*20/125000) / 100);
     }
 
     if (!mut_present(MUT_DRACONIAN_BREATH))
@@ -1035,6 +1038,7 @@ static cptr _draconian_breath_desc(void)
     case DRACONIAN_BRONZE: return "confusion";
     case DRACONIAN_GOLD: return "sound";
     case DRACONIAN_SHADOW: return "nether";
+    case DRACONIAN_PSEUDO: return "light or dark";
     }
     return 0;
 }
@@ -1052,6 +1056,7 @@ static int _draconian_breath_effect(void)
     case DRACONIAN_GOLD: return GF_SOUND;
     case DRACONIAN_SHADOW: return GF_NETHER;
     case DRACONIAN_CRYSTAL: return GF_SHARDS;
+    case DRACONIAN_PSEUDO: return magik(50) ? GF_LITE : GF_DARK;
     }
     return 0;
 }
@@ -1146,6 +1151,10 @@ static void _draconian_calc_bonuses(void)
     case DRACONIAN_SHADOW:
         res_add(RES_NETHER);
         break;
+    case DRACONIAN_PSEUDO:
+        res_add(RES_LITE);
+        res_add(RES_DARK);
+        break;
     }
     if (mut_present(MUT_DRACONIAN_METAMORPHOSIS))
     {
@@ -1194,6 +1203,10 @@ static void _draconian_get_flags(u32b flgs[OF_ARRAY_SIZE])
     case DRACONIAN_SHADOW:
         add_flag(flgs, OF_RES_NETHER);
         break;
+    case DRACONIAN_PSEUDO:
+        add_flag(flgs, OF_RES_LITE);
+        add_flag(flgs, OF_RES_DARK);
+        break;
     }
 }
 /* cf design/dragons.ods */
@@ -1223,6 +1236,10 @@ static int _draconian_attack_level(void)
 
     case DRACONIAN_SHADOW:
         l = MAX(1, l * 85 / 100);
+        break;
+
+    case DRACONIAN_PSEUDO:
+        l = MAX(1, l * 80 / 100);
         break;
     }
 
@@ -1453,9 +1470,7 @@ race_t *draconian_get_race(int psubrace)
             me.subname = "Red";
             me.subdesc = "Red Draconians have an affinity for fire, which they both breathe at will and resist. "
                          "Together with their White kin, they are the strongest in combat of the draconians; "
-                         "but they are not so good with magic, and their stealth is quite poor. Should they choose "
-                         "the power of Dragon Skin, they will gain a fiery aura as well. Should they choose the "
-                         "power of Dragon Strike, their blows will burn their enemies.";
+                         "but they are not so good with magic, and their stealth is quite poor.";
             me.stats[A_STR] += 2;
             me.stats[A_INT] -= 1;
             me.stats[A_WIS] -= 1;
@@ -1469,9 +1484,7 @@ race_t *draconian_get_race(int psubrace)
             me.subname = "White";
             me.subdesc = "White Draconians have an affinity for frost, which they both breathe at will and resist. "
                          "Together with their Red kin, they are the strongest in combat of the draconians; "
-                         "but they are not so good with magic, and their stealth is quite poor. Should they choose "
-                         "the power of Dragon Skin, they will gain an aura of cold as well. Should they choose the "
-                         "power of Dragon Strike, their blows will freeze their enemies.";
+                         "but they are not so good with magic, and their stealth is quite poor.";
             me.stats[A_STR] += 2;
             me.stats[A_INT] -= 1;
             me.stats[A_WIS] -= 1;
@@ -1484,10 +1497,7 @@ race_t *draconian_get_race(int psubrace)
         case DRACONIAN_BLUE:
             me.subname = "Blue";
             me.subdesc = "Blue Draconians have an affinity for lightning, which they both breathe at will "
-                         "and resist. They are strong in combat, but not so good with magic or stealth. "
-                         "Should they choose the power of Dragon Skin, they will gain a shocking aura as well. "
-                         "Should they choose the power of Dragon Strike, their blows will electrocute "
-                         "their enemies.";
+                         "and resist. They are strong in combat, but not so good with magic or stealth. ";
             me.stats[A_STR] += 1;
             me.skills.dev -= 2;
             me.skills.stl -= 1;
@@ -1498,8 +1508,7 @@ race_t *draconian_get_race(int psubrace)
         case DRACONIAN_BLACK:
             me.subname = "Black";
             me.subdesc = "Black Draconians have an affinity for acid, which they both breathe at will "
-                         "and resist. They are strong in combat, but not so good with magic or stealth. "
-                         "With the power of Dragon Strike, their blows will corrode their enemies.";
+                         "and resist. They are strong in combat, but not so good with magic or stealth. ";
             me.stats[A_STR] += 1;
             me.skills.dev -= 2;
             me.skills.stl -= 1;
@@ -1510,16 +1519,14 @@ race_t *draconian_get_race(int psubrace)
         case DRACONIAN_GREEN:
             me.subname = "Green";
             me.subdesc = "Green Draconians have an affinity for poison, which they both breathe at will "
-                         "and resist. They are average in all respects among the draconians. With the "
-                         "power of Dragon Strike, their blows will poison their enemies.";
+                         "and resist. They are average in all respects among the draconians.";
             me.exp += 15;
             break;
         case DRACONIAN_BRONZE:
             me.subname = "Bronze";
             me.subdesc = "Bronze Draconians are the most intelligent of their kind, and the best with "
                          "magic as well. They are seldom confused, though the same may not be said of "
-                         "their enemies. With the power of Dragon Strike, even the melee attacks of "
-                         "the Bronze Draconian will baffle their enemies.";
+                         "their enemies.";
             me.stats[A_INT] += 1;
             me.skills.sav += 1;
             me.skills.thn -= 2;
@@ -1531,9 +1538,7 @@ race_t *draconian_get_race(int psubrace)
             me.subname = "Crystal";
             me.subdesc = "Hard of skin, the Crystal Draconian is difficult to hit in melee; but their agility "
                          "suffers, and they are not the brightest of their kind. They resist shards, which they "
-                         "may also breathe on command. With the power of Dragon Skin, they gain an aura of "
-                         "shards as well. With the power of Dragon Strike, even their melee attacks will shred "
-                         "their enemies.";
+                         "may also breathe on command.";
             me.stats[A_INT] -= 2;
             me.stats[A_DEX] -= 1;
             me.stats[A_CON] += 1;
@@ -1547,8 +1552,7 @@ race_t *draconian_get_race(int psubrace)
             me.subname = "Gold";
             me.subdesc = "The wisest of their kind, Gold Draconians are resilient in the face of magical "
                          "attacks. They are resistant to sound, which they may also breathe at will, stunning "
-                         "their opponents. With the power of Dragon Strike, even their melee attacks will "
-                         "stun enemies.";
+                         "their opponents.";
             me.stats[A_WIS] += 1;
             me.skills.dev += 3;
             me.skills.sav += 3;
@@ -1560,9 +1564,7 @@ race_t *draconian_get_race(int psubrace)
             me.subname = "Shadow";
             me.subdesc = "Lithe, stealthy and nimble, the Shadow Draconian is seldom seen in this world. "
                          "They are resistant to the forces of nether, which they may also breathe. They are the "
-                         "weakest of the draconians, and the poorest in melee; but they are better than average "
-                         "with magic. With the power of Dragon Strike, they may steal life from their enemies "
-                         "in melee.";
+                         "poorest in melee; but they are better than average with magic.";
             me.stats[A_STR] -= 1;
             me.stats[A_DEX] += 2;
             me.skills.dev += 2;
@@ -1571,6 +1573,20 @@ race_t *draconian_get_race(int psubrace)
             me.life -= 1;
             me.exp += 35;
             me.infra += 2;
+            break;
+        case DRACONIAN_PSEUDO:
+            me.subname = "Pseudo";
+            me.subdesc = "Smaller and more frail than any other of their kind, Pseudo Draconians get by on cunning rather "
+                         "than brute force. They breathe both light and dark, at random, and resist both effects as well.";
+            me.stats[A_STR] -= 2;
+            me.stats[A_CON] -= 2;
+            me.skills.dev += 1;
+            me.skills.stl += 1;
+            me.skills.thn -= 2;
+            me.skills.thb -= 2;
+            me.life -= 3;
+            me.exp -= 35;
+            me.shop_adjust = 100;
             break;
         }
         subrace_init = psubrace;
