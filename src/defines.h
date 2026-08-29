@@ -13,13 +13,13 @@
 /*
  * Name of the version/variant
  */
-#define VERSION_NAME "FrogComposband"
+#define VERSION_NAME "Frogcustom"
 
 
-#define VER_MAJOR 7
+#define VER_MAJOR 0
 #define VER_MINOR 1
-#define VER_PATCH "salmiak"
-#define VER_EXTRA 6
+#define VER_PATCH "green"
+#define VER_EXTRA 0
 #define VERSION_IS_DEVELOPMENT (TRUE)
 
 #define GAME_MODE_BEGINNER  0
@@ -708,7 +708,8 @@
 #define DRACONIAN_CRYSTAL  6
 #define DRACONIAN_GOLD     7
 #define DRACONIAN_SHADOW   8
-#define DRACONIAN_MAX      9
+#define DRACONIAN_PSEUDO   9
+#define DRACONIAN_MAX      10
 
 #define GIANT_FIRE      0
 #define GIANT_FROST     1
