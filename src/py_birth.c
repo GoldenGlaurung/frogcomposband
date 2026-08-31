@@ -147,18 +147,6 @@ void py_birth_obj(object_type *o_ptr)
     object_origins(o_ptr, ORIGIN_BIRTH);
     obj_identify_fully(o_ptr);
 
-    /* Big hack for sexy players ... only wield the starting whip,
-     * but carry the alternate weapon. Previously, sexy characters
-     * would usually start off dual-wielding (ineffectual and confusing)*/
-    if ( personality_includes_(PERS_SEXY)
-      && p_ptr->prace != RACE_MON_SWORD
-      && object_is_melee_weapon(o_ptr)
-      && !object_is_(o_ptr, TV_HAFTED, SV_WHIP) )
-    {
-        pack_carry(o_ptr);
-        return;
-    }
-
     slot = equip_first_empty_slot(o_ptr);
     if ((slot) && (o_ptr->number == 1))
         equip_wield(o_ptr, slot);
@@ -1013,9 +1001,9 @@ static bool _is_valid_race_class(int race_id, int class_id);
 
 b_race_group_t b_race_groups[B_MAX_RACE_GROUPS] = {
     { "Human",
-        {RACE_AMBERITE, RACE_BARBARIAN, RACE_DEMIGOD, RACE_DUNADAN, RACE_HUMAN, RACE_IGOR, -1} },
+        {RACE_BARBARIAN, RACE_DEMIGOD, RACE_DUNADAN, RACE_HUMAN, -1} },
     { "Elf",
-        {RACE_DARK_ELF, RACE_HIGH_ELF, RACE_TOMTE, RACE_WOOD_ELF, -1} },
+        {RACE_DARK_ELF, RACE_HALF_ELF, RACE_HIGH_ELF, RACE_TOMTE, RACE_WOOD_ELF, -1} },
     { "Hobbit/Dwarf",
         {RACE_DWARF, RACE_GNOME, RACE_HOBBIT, RACE_NIBELUNG, -1} },
     { "Fairy",
@@ -1024,20 +1012,21 @@ b_race_group_t b_race_groups[B_MAX_RACE_GROUPS] = {
         {RACE_ARCHON, RACE_BALROG, RACE_IMP, -1} },
     { "Orc/Troll/Giant",
         {RACE_CYCLOPS, RACE_HALF_GIANT, RACE_HALF_ORC, RACE_HALF_TITAN,
-         RACE_HALF_TROLL, RACE_KOBOLD, RACE_OGRE, RACE_SNOTLING, -1} },
+         RACE_HALF_TROLL, RACE_KOBOLD, RACE_OGRE -1} },
     { "Shapeshifter",
         {RACE_BEORNING, RACE_DOPPELGANGER, RACE_WEREWOLF, -1} },
     { "Undead",
         {RACE_EINHERI, RACE_SKELETON, RACE_SPECTRE, RACE_VAMPIRE, RACE_ZOMBIE, -1} },
+    { "Construct",
+        {RACE_GOLEM, RACE_IGOR, RACE_ROCKMAN, -1} },
     { "Other",
         {RACE_ANDROID, RACE_BEASTMAN, RACE_BOIT, RACE_CENTAUR, RACE_DRACONIAN, RACE_ENT,
-         RACE_GOLEM, RACE_KLACKON, RACE_KUTAR, RACE_MIND_FLAYER, RACE_TONBERRY, RACE_YEEK,-1 } },
+        RACE_KLACKON, RACE_MIND_FLAYER, RACE_TONBERRY, RACE_YEEK, -1 } },
 };
 
 b_race_group_t b_mon_race_groups[B_MAX_MON_RACE_GROUPS] = {
     { "Animal",
-        {/*RACE_MON_ANT, RACE_MON_BEETLE, RACE_MON_BIRD, RACE_MON_CAT,*/ RACE_MON_CENTIPEDE,
-            RACE_MON_HOUND, /*RACE_MON_HORSE, */ RACE_MON_HYDRA, RACE_MON_SPIDER, -1} },
+        { RACE_MON_CENTIPEDE, RACE_MON_HOUND, RACE_MON_HYDRA, RACE_MON_SPIDER, -1} },
     { "Angel/Demon",
         {RACE_MON_ANGEL, RACE_MON_DEMON, -1} },
     { "Beholder",
@@ -1367,7 +1356,7 @@ static _class_group_t _class_groups[_MAX_CLASS_GROUPS] = {
     { "Mind", {CLASS_MINDCRAFTER, CLASS_MIRROR_MASTER, CLASS_PSION,
                     CLASS_TIME_LORD, CLASS_WARLOCK, -1} },
     { "Other", {CLASS_ARCHAEOLOGIST, CLASS_BARD, CLASS_LAWYER, CLASS_POLITICIAN,
-                CLASS_RAGE_MAGE, CLASS_SKILLMASTER, CLASS_TOURIST, CLASS_WILD_TALENT, -1} },
+                CLASS_SKILLMASTER, CLASS_TOURIST, CLASS_WILD_TALENT, -1} },
 };
 
 static void _class_group_ui(void)
@@ -2642,7 +2631,6 @@ static void _stats_init(void)
         case CLASS_WEAPONMASTER:
         case CLASS_NINJA:
         case CLASS_SNIPER:
-        case CLASS_RAGE_MAGE:
         {
             int stats[6] = { 17, 13, 8, 16, 15, 10 };
             _stats_init_aux(stats);

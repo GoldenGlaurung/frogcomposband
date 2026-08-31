@@ -1,71 +1,6 @@
 #include "angband.h"
 
 /****************************************************************
- * Amberite
- ****************************************************************/
-static power_info _amberite_get_powers[] =
-{
-    { A_INT, {30, 50, 70, shadow_shifting_spell}},
-    { A_WIS, {40, 75, 75, pattern_mindwalk_spell}},
-    { -1, {-1, -1, -1, NULL} }
-};
-static void _amberite_calc_bonuses(void)
-{
-    p_ptr->sustain_con = TRUE;
-    p_ptr->regen += 100;
-}
-static void _amberite_get_flags(u32b flgs[OF_ARRAY_SIZE])
-{
-    add_flag(flgs, OF_SUST_CON);
-    add_flag(flgs, OF_REGEN);
-}
-race_t *amberite_get_race(void)
-{
-    static race_t me = {0};
-    static bool init = FALSE;
-
-    if (!init)
-    {
-        me.name = "Amberite";
-        me.desc = "The Amberites are a reputedly immortal race, who are endowed with numerous "
-                    "advantages in addition to their longevity. They are very tough and their "
-                    "constitution cannot be reduced, and their ability to recover from wounds "
-                    "surpasses most other races. Having seen virtually everything, very "
-                    "little is new to them, and so they gain levels relatively slowly.";
-
-        me.stats[A_STR] =  1;
-        me.stats[A_INT] =  2;
-        me.stats[A_WIS] =  2;
-        me.stats[A_DEX] =  2;
-        me.stats[A_CON] =  3;
-        me.stats[A_CHR] =  0;
-
-        me.skills.dis =  4;
-        me.skills.dev =  3;
-        me.skills.sav =  3;
-        me.skills.stl =  2;
-        me.skills.srh =  3;
-        me.skills.fos = 13;
-        me.skills.thn = 15;
-        me.skills.thb =  7;
-
-        me.life = 100;
-        me.base_hp = 20;
-        me.exp = 190;
-        me.infra = 0;
-        me.shop_adjust = 100;
-
-
-        me.calc_bonuses = _amberite_calc_bonuses;
-        me.get_powers = _amberite_get_powers;
-        me.get_flags = _amberite_get_flags;
-        init = TRUE;
-    }
-
-    return &me;
-}
-
-/****************************************************************
  * Android
  ****************************************************************/
 static int _obj_value(object_type *o_ptr)
@@ -86,7 +21,7 @@ int android_obj_exp(object_type *o_ptr)
 
     value = _obj_value(o_ptr);
     if (value <= 0) return 0;
-    if (object_is_(o_ptr, TV_SOFT_ARMOR, SV_ABUNAI_MIZUGI) && p_ptr->personality != PERS_SEXY
+    if (object_is_(o_ptr, TV_SOFT_ARMOR, SV_ABUNAI_MIZUGI)
         && p_ptr->pclass != CLASS_POLITICIAN) value /= 32;
     if (value > 5000000) value = 5000000;
 
@@ -850,6 +785,71 @@ race_t *centaur_get_race(void)
 }
 
 /****************************************************************
+ * Croaker
+ ****************************************************************/
+static bool_hack poison_brand_spell(void)
+{
+    return brand_weapon(GF_POIS);
+}
+
+static power_info _croaker_get_powers[] =
+{
+    { A_DEX, {1, 0, 20, jump_spell}},
+    { A_CHR, {10, 0, 30, scare_spell}},
+    { A_CON, {25, 0, 50, poison_brand_spell}},
+    { -1, {-1, -1, -1, NULL} }
+};
+static void _croaker_calc_bonuses(void)
+{
+    res_add(RES_POIS);
+}
+static void _croaker_get_flags(u32b flgs[OF_ARRAY_SIZE])
+{
+    add_flag(flgs, OF_RES_POIS);
+}
+race_t *croaker_get_race(void)
+{
+    static race_t me = {0};
+    static bool init = FALSE;
+
+    if (!init)
+    {
+        me.name = "Croaker";
+        me.desc = "A small and somewhat slimy race, Croakers are at home in both swamps and forests. "
+                    "They are quite good at hopping around and, by swelling up their vocal sac, they "
+                    "can produce terrifying bellows. They resist poison and even secrete a toxin of "
+                    "their own that they can eventually learn to coat their weapons.";
+
+        me.stats[A_STR] = -2;
+        me.stats[A_INT] = -1;
+        me.stats[A_WIS] = -1;
+        me.stats[A_DEX] =  2;
+        me.stats[A_CON] =  2;
+        me.stats[A_CHR] =  1;
+
+        me.skills.dis = -3;
+        me.skills.dev = -3;
+        me.skills.sav =  3;
+        me.skills.stl =  1;
+        me.skills.srh =  0;
+        me.skills.fos =  0;
+        me.skills.thn =  1;
+        me.skills.thb =  1;
+
+        me.life = 99;
+        me.base_hp = 12;
+        me.exp = 125;
+
+        me.calc_bonuses = _croaker_calc_bonuses;
+        me.get_powers = _croaker_get_powers;
+        me.get_flags = _croaker_get_flags;
+        init = TRUE;
+    }
+
+    return &me;
+}
+
+/****************************************************************
  * Cyclops
  ****************************************************************/
 static power_info _cyclops_get_powers[] =
@@ -1282,7 +1282,6 @@ static int _draconian_attack_level(void)
     case CLASS_TIME_LORD:
     case CLASS_WARLOCK:
     case CLASS_POLITICIAN:
-    case CLASS_RAGE_MAGE:
         l = MAX(1, l * 90 / 100);
         break;
     case CLASS_NINJA:
@@ -1583,10 +1582,9 @@ race_t *draconian_get_race(int psubrace)
             me.skills.dev += 1;
             me.skills.stl += 1;
             me.skills.thn -= 2;
-            me.skills.thb -= 2;
+            me.skills.thb -= 1;
             me.life -= 3;
-            me.exp -= 35;
-            me.shop_adjust = 100;
+            me.exp -= 50;
             break;
         }
         subrace_init = psubrace;
@@ -2060,6 +2058,73 @@ race_t *golem_get_race(void)
     return &me;
 }
 
+/****************************************************************
+* Half-Elf
+****************************************************************/
+static void _half_breed_gain_level(int new_level)
+{
+	if (new_level >= 30)
+	{
+		if (p_ptr->demigod_power[0] < 0)
+		{
+			int idx = mut_gain_choice(mut_demigod_pred/*mut_human_pred*/);
+			mut_lock(idx);
+			p_ptr->demigod_power[0] = idx;
+		}
+		else if (!mut_present(p_ptr->demigod_power[0]))
+		{
+			mut_gain(p_ptr->demigod_power[0]);
+			mut_lock(p_ptr->demigod_power[0]);
+		}
+	}
+}
+
+race_t *half_elf_get_race(void)
+{
+	static race_t me = { 0 };
+	static bool init = FALSE;
+
+	if (!init)
+	{
+		me.name = "Half-Elf";
+		me.desc = "Half-elves are sociable and knowledgeable, having been "
+            "raised at the intersection of two very different peoples. Their "
+            "abilities lie comfortably between the two; they aren't as squishy "
+            "as most elves but they don't gain any special Elven abilities "
+            "and they aren't as good with skills, either. The human part of "
+            "their heritage allows them to select a talent at level 30.";
+
+		me.stats[A_STR] =  0;
+		me.stats[A_INT] =  1;
+		me.stats[A_WIS] =  1;
+		me.stats[A_DEX] =  1;
+		me.stats[A_CON] = -1;
+		me.stats[A_CHR] =  2;
+
+		me.skills.dis =  2;
+		me.skills.dev =  4;
+		me.skills.sav =  4;
+		me.skills.stl =  1;
+		me.skills.srh =  4;
+		me.skills.fos = 12;
+		me.skills.thn =  2;
+		me.skills.thb =  5;
+
+		me.life = 99;
+		me.base_hp = 18;
+		me.exp = 120;
+		me.infra = 1;
+		me.shop_adjust = 90;
+
+        me.flags = RACE_DEMI_TALENT;
+
+		me.gain_level = _half_breed_gain_level;
+		init = TRUE;
+	}
+
+	return &me;
+}
+
 
 /****************************************************************
  * Half-Giant
@@ -2126,23 +2191,6 @@ race_t *half_giant_get_race(void)
 * Half-Orc
 ****************************************************************/
 
-static void _half_orc_gain_level(int new_level)
-{
-	if (new_level >= 30)
-	{
-		if (p_ptr->demigod_power[0] < 0)
-		{
-			int idx = mut_gain_choice(mut_demigod_pred/*mut_human_pred*/);
-			mut_lock(idx);
-			p_ptr->demigod_power[0] = idx;
-		}
-		else if (!mut_present(p_ptr->demigod_power[0]))
-		{
-			mut_gain(p_ptr->demigod_power[0]);
-			mut_lock(p_ptr->demigod_power[0]);
-		}
-	}
-}
 static void _half_orc_calc_bonuses(void)
 {
 	res_add(RES_DARK);
@@ -2188,11 +2236,12 @@ race_t *half_orc_get_race(void)
 		me.infra = 3;
 		me.shop_adjust = 120;
 
-                me.flags = RACE_DEMI_TALENT;
+        me.flags = RACE_DEMI_TALENT;
 		me.calc_bonuses = _half_orc_calc_bonuses;
 		me.get_flags = _half_orc_get_flags;
 
-		me.gain_level = _half_orc_gain_level;
+        // see half-elf
+		me.gain_level = _half_breed_gain_level;
 		init = TRUE;
 	}
 

@@ -2958,7 +2958,7 @@ s32b score_mult(void)
     if ((melee_challenge) && (p_ptr->pclass != CLASS_BERSERKER)) mult += 500;
     if ((no_melee_challenge) && (p_ptr->pclass != CLASS_SORCERER) && (!prace_is_(RACE_MON_QUYLTHULG))
         && (!prace_is_(RACE_MON_RING))) mult += 500;
-    if (thrall_mode) mult += (p_ptr->personality == PERS_SEXY) ? 3000 : 1000;
+    if (thrall_mode) mult += 1000;
     if (p_ptr->total_winner) mult += 1000;
     if ((comp_mode) && (!player_obviously_poly_immune(FALSE)))
     {
@@ -3042,10 +3042,10 @@ s32b score_mult(void)
     mult -= (turn_real(game_turn) / 1000); /* 1% per game day */
     if (mult < 2) mult = 2;
 
-    if (ironman_nightmare) /* Easily win a nightmare mode sexy thrall */
+    if (ironman_nightmare) /* Easily win a nightmare mode thrall */
     {
         mult += MAX(7500, mult);
-        if (thrall_mode) mult += (p_ptr->personality == PERS_SEXY) ? 15000 : 3000;
+        if (thrall_mode) mult += 3000;
     }
     if (easy_damage)
     {

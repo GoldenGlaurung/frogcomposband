@@ -42,7 +42,6 @@ static void _load(savefile_ptr file)
                 _essences[k][j] += n;
         }
     }
-//    if ((p_ptr->personality == PERS_SEXY) && (equip_obj(equip_find_first(object_is_body_armour)).sval == SV_ABUNAI_MIZUGI)) _sup_triggered = TRUE;
 }
 
 static void _save(savefile_ptr file)
@@ -866,7 +865,6 @@ static void _birth(void)
 
 static void _gain_level(int new_level) 
 {
-    if (p_ptr->personality != PERS_SEXY) return;
     if (p_ptr->current_r_idx == MON_SEXY_SWIMSUIT) return;
     if (new_level < 40) return;
     else

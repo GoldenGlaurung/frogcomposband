@@ -586,9 +586,9 @@
 #define RACE_HOBBIT              3
 #define RACE_GNOME               4
 #define RACE_DWARF               5
-#define RACE_SNOTLING            6
+#define RACE_ROCKMAN             6
 #define RACE_HALF_TROLL          7
-#define RACE_AMBERITE            8
+#define RACE_HALF_ELF            8
 #define RACE_HIGH_ELF            9
 #define RACE_BARBARIAN          10
 #define RACE_OGRE               11
@@ -615,7 +615,7 @@
 #define RACE_BALROG             32
 #define RACE_DUNADAN            33
 #define RACE_SHADOW_FAIRY       34
-#define RACE_KUTAR              35
+#define RACE_CROAKER            35
 #define RACE_ANDROID            36
 #define RACE_DOPPELGANGER       37
 #define RACE_MON_JELLY          38
@@ -698,6 +698,12 @@
 #define DRAGON_GOLD     12
 #define DRAGON_STEEL    13
 #define DRAGON_MAX      14
+
+#define ROCKMAN_MARBLE  0
+#define ROCKMAN_QUARTZ  1
+#define ROCKMAN_BASALT  2
+#define ROCKMAN_SHALE   3
+#define ROCKMAN_MAX     4
 
 #define DRACONIAN_RED      0
 #define DRACONIAN_WHITE    1
@@ -802,6 +808,7 @@ enum _mimic_types {
 #define demon_is_(B) (prace_is_(RACE_MON_DEMON) && p_ptr->psubrace == (B))
 #define elemental_is_(B) (prace_is_(RACE_MON_ELEMENTAL) && p_ptr->psubrace == (B))
 #define draconian_is_(B) (prace_is_(RACE_DRACONIAN) && p_ptr->psubrace == (B))
+#define rockman_is_(B) (prace_is_(RACE_ROCKMAN) && p_ptr->subrace == (B))
 
 #define BEORNING_FORM_HUMAN 0
 #define BEORNING_FORM_BEAR 1
@@ -850,7 +857,7 @@ enum _mimic_types {
 #define CLASS_BLOOD_MAGE        36
 #define CLASS_NECROMANCER       37
 #define CLASS_PSION             38
-#define CLASS_RAGE_MAGE         39
+#define CLASS_XXX39             39
 #define CLASS_SCOUT             40
 #define CLASS_MAULER            41
 #define CLASS_MONSTER           42
@@ -866,11 +873,6 @@ enum _mimic_types {
 #define CLASS_DISCIPLE          52
 #define MAX_CLASS               53
 
-/*
-#define CLASS_LOGRUS_MASTER     47
-#define CLASS_TERRAMANCER       48
-#define CLASS_CANNIBAL          49 */
-
 /* Subclasses */
 enum {
     WARLOCK_UNDEAD,
@@ -880,6 +882,7 @@ enum {
     WARLOCK_HOUNDS,
     WARLOCK_SPIDERS,
     WARLOCK_GIANTS,
+    WARLOCK_GEMSTONE,
     WARLOCK_MAX
 };
 
@@ -920,7 +923,7 @@ enum {
     PERS_NIMBLE,
     PERS_FEARLESS,
     PERS_COMBAT,
-    PERS_SEXY,
+    PERS_VETERAN,
     PERS_LUCKY,
     PERS_PATIENT,
     PERS_CRAVEN,
@@ -1680,8 +1683,7 @@ enum {
 #define TV_MUSIC_BOOK   105
 #define TV_HISSATSU_BOOK 106
 #define TV_HEX_BOOK     107
-#define TV_RAGE_BOOK    108
-#define TV_BURGLARY_BOOK 109
+#define TV_BURGLARY_BOOK 108
 #define TV_GOLD         127     /* Gold can only be picked up by players */
 
 #define TV_EQUIP_BEGIN    TV_SHOT
@@ -2564,7 +2566,7 @@ enum {
 
 /* Birth/spoiler menu constants */
 #define B_MAX_RACES_PER_GROUP 23
-#define B_MAX_RACE_GROUPS      9
+#define B_MAX_RACE_GROUPS     10
 #define B_MAX_MON_RACE_GROUPS 12
 
 /*** General index values ***/

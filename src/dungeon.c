@@ -385,39 +385,6 @@ static void pattern_teleport(void)
     p_ptr->leaving = TRUE;
 }
 
-static void wreck_the_pattern(void)
-{
-    int to_ruin = 0, r_y, r_x;
-    int pattern_type = f_info[cave[py][px].feat].subtype;
-
-    if (pattern_type == PATTERN_TILE_WRECKED)
-    {
-        /* Ruined already */
-        return;
-    }
-
-    msg_print("You bleed on the Pattern!");
-    msg_print("Something terrible happens!");
-
-    if (!IS_INVULN())
-        take_hit(DAMAGE_NOESCAPE, damroll(10, 8), "corrupting the Pattern");
-
-    to_ruin = randint1(45) + 35;
-
-    while (to_ruin--)
-    {
-        scatter(&r_y, &r_x, py, px, 4, 0);
-
-        if (pattern_tile(r_y, r_x) &&
-            (f_info[cave[r_y][r_x].feat].subtype != PATTERN_TILE_WRECKED))
-        {
-            cave_set_feat(r_y, r_x, feat_pattern_corrupted);
-        }
-    }
-
-    cave_set_feat(py, px, feat_pattern_corrupted);
-}
-
 
 /* Returns TRUE if we are on the Pattern... */
 static bool pattern_effect(void)
@@ -425,12 +392,6 @@ static bool pattern_effect(void)
     int pattern_type;
 
     if (!pattern_tile(py, px)) return FALSE;
-
-    if ((prace_is_(RACE_AMBERITE)) &&
-        (p_ptr->cut > 0) && one_in_(10))
-    {
-        wreck_the_pattern();
-    }
 
     pattern_type = f_info[cave[py][px].feat].subtype;
 
@@ -479,9 +440,7 @@ static bool pattern_effect(void)
         break;
 
     default:
-        if (prace_is_(RACE_AMBERITE) && !one_in_(2))
-            return TRUE;
-        else if (!IS_INVULN())
+        if (!IS_INVULN())
             take_hit(DAMAGE_NOESCAPE, damroll(1, 3), "walking the Pattern");
         break;
     }
@@ -749,7 +708,7 @@ static void regenmana(int percent)
 {
     s32b old_csp = p_ptr->csp;
 
-    if (p_ptr->pclass == CLASS_RUNE_KNIGHT || p_ptr->pclass == CLASS_RAGE_MAGE) return;
+    if (p_ptr->pclass == CLASS_RUNE_KNIGHT) return;
     if (elemental_is_(ELEMENTAL_WATER)) return;
     if (mimic_no_regen())
     {
@@ -3833,8 +3792,6 @@ static void _dispatch_command(int old_now_turn)
                 skillmaster_gain_skill();
             else if (p_ptr->pclass == CLASS_SAMURAI)
                 do_cmd_gain_hissatsu();
-            else if (p_ptr->pclass == CLASS_RAGE_MAGE)
-                rage_mage_gain_spell();
             else if (p_ptr->pclass == CLASS_MAGIC_EATER)
                 magic_eater_gain();
             else if (p_ptr->pclass == CLASS_GRAY_MAGE)
@@ -3855,8 +3812,6 @@ static void _dispatch_command(int old_now_turn)
                 ring_browse();
             else if (p_ptr->pclass == CLASS_MAGIC_EATER)
                 magic_eater_browse();
-            else if (p_ptr->pclass == CLASS_RAGE_MAGE)
-                rage_mage_browse_spell();
             else if (p_ptr->pclass == CLASS_SKILLMASTER)
                 skillmaster_browse();
             else if (p_ptr->pclass == CLASS_ALCHEMIST)
@@ -3905,7 +3860,7 @@ static void _dispatch_command(int old_now_turn)
                 flush();
                 /*energy_use = 100;*/
             }
-            else if ((beorning_is_(BEORNING_FORM_BEAR)) && (p_ptr->pclass != CLASS_DUELIST) && (p_ptr->pclass != CLASS_RAGE_MAGE))
+            else if ((beorning_is_(BEORNING_FORM_BEAR)) && (p_ptr->pclass != CLASS_DUELIST))
             {
                 msg_print("You cannot use magic in bear shape!");
                 flush();
@@ -3916,7 +3871,6 @@ static void _dispatch_command(int old_now_turn)
                    && p_ptr->pclass != CLASS_WEAPONMASTER
                    && p_ptr->pclass != CLASS_MAULER
                    && p_ptr->pclass != CLASS_ALCHEMIST
-                   && p_ptr->pclass != CLASS_RAGE_MAGE
                    && p_ptr->prace  != RACE_MON_POSSESSOR
                    && p_ptr->prace  != RACE_MON_MIMIC)
             {
@@ -3930,7 +3884,6 @@ static void _dispatch_command(int old_now_turn)
                    && p_ptr->pclass != CLASS_WEAPONMASTER
                    && p_ptr->pclass != CLASS_MAULER
                    && p_ptr->pclass != CLASS_ALCHEMIST
-                   && p_ptr->pclass != CLASS_RAGE_MAGE
                    && p_ptr->prace  != RACE_MON_POSSESSOR
                    && p_ptr->prace  != RACE_MON_MIMIC)
             {
@@ -3953,7 +3906,7 @@ static void _dispatch_command(int old_now_turn)
                 equip_learn_flag(OF_NO_MAGIC);
                 energy_use = 0;
             }
-            else if (IS_SHERO() && p_ptr->pclass != CLASS_BERSERKER && p_ptr->pclass != CLASS_BLOOD_KNIGHT && p_ptr->pclass != CLASS_RAGE_MAGE
+            else if (IS_SHERO() && p_ptr->pclass != CLASS_BERSERKER && p_ptr->pclass != CLASS_BLOOD_KNIGHT
              && p_ptr->pclass != CLASS_ALCHEMIST && ((!beorning_is_(BEORNING_FORM_BEAR) || (p_ptr->pclass != CLASS_DUELIST))))
             {
                 if (flush_failure) flush();
@@ -3991,7 +3944,6 @@ static void _dispatch_command(int old_now_turn)
                             p_ptr->pclass == CLASS_WILD_TALENT ||
                             p_ptr->pclass == CLASS_WEAPONMASTER ||
                             p_ptr->pclass == CLASS_DEVICEMASTER ||
-                            p_ptr->pclass == CLASS_RAGE_MAGE ||
                             p_ptr->pclass == CLASS_SCOUT ||
                             p_ptr->pclass == CLASS_MAULER ||
                             p_ptr->pclass == CLASS_MYSTIC ||
@@ -4576,7 +4528,6 @@ static void process_player(void)
             if ( (p_ptr->chp == p_ptr->mhp || mimic_no_regen())
               && ( p_ptr->csp >= p_ptr->msp
                 || p_ptr->pclass == CLASS_RUNE_KNIGHT
-                || p_ptr->pclass == CLASS_RAGE_MAGE
                 || elemental_is_(ELEMENTAL_WATER)
                 || mimic_no_regen() )
               && !magic_eater_can_regen() 
@@ -4593,7 +4544,6 @@ static void process_player(void)
             if ( (p_ptr->chp == p_ptr->mhp || mimic_no_regen())
               && ( p_ptr->csp >= p_ptr->msp
                 || p_ptr->pclass == CLASS_RUNE_KNIGHT
-                || p_ptr->pclass == CLASS_RAGE_MAGE
                 || elemental_is_(ELEMENTAL_WATER)
                 || mimic_no_regen() )
               && !magic_eater_can_regen()

@@ -1314,24 +1314,18 @@ int gf_affect_p(int who, int type, int dam, int flags)
         else
         {
             int which;
-            switch(randint1(5))
+            switch(randint1(4))
             {
             case 1:
-                if (p_ptr->prace != RACE_SNOTLING)
-                {
-                    which = RACE_SNOTLING;
-                    break;
-                }
-            case 2:
                 if (p_ptr->prace != RACE_YEEK)
                 {
                     which = RACE_YEEK;
                     break;
                 }
-            case 3:
+            case 2:
                 which = MIMIC_SMALL_KOBOLD;
                 break;
-            case 4:
+            case 3:
                 which = MIMIC_MANGY_LEPER;
                 break;
             default:
@@ -3801,11 +3795,6 @@ bool gf_affect_m(int who, mon_ptr mon, int type, int dam, int flags)
             int stat = A_CHR;
             int rolls = 1, made = 0;
             int i;
-            if (p_ptr->pclass == CLASS_RAGE_MAGE)
-            {
-                stat = A_STR;
-                if (p_ptr->shero) rolls++;
-            }
             for (i = 0; i < rolls; i++)
             {
                 if (mon_save_p(mon->r_idx, stat))

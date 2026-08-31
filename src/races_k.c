@@ -127,69 +127,6 @@ race_t *kobold_get_race(void)
 }
 
 /****************************************************************
- * Kutar
- ****************************************************************/
-static power_info _kutar_get_powers[] =
-{
-    { A_CHR, {20, 15, 70, kutar_expand_spell}},
-    { -1, {-1, -1, -1, NULL} }
-};
-static void _kutar_calc_bonuses(void)
-{
-    res_add(RES_CONF);
-}
-static void _kutar_get_flags(u32b flgs[OF_ARRAY_SIZE])
-{
-    add_flag(flgs, OF_RES_CONF);
-}
-race_t *kutar_get_race(void)
-{
-    static race_t me = {0};
-    static bool init = FALSE;
-
-    if (!init)
-    {
-        me.name = "Kutar";
-        me.desc = "A Kutar is not a dog, cat or bear. Despite their characteristic "
-                    "vacant expression, Kutars are beautiful and so have a high charisma. "
-                    "Their absent-mindedness hurts their searching and perception skills, "
-                    "but renders them resistant to being confused. Due to their unearthly "
-                    "calmness and serenity, Kutars are extremely stealthy. They learn the "
-                    "special ability to expand their body horizontally; this increases "
-                    "their armour class, but renders them vulnerable to curses.";
-
-        me.stats[A_STR] =  0;
-        me.stats[A_INT] = -1;
-        me.stats[A_WIS] = -1;
-        me.stats[A_DEX] =  1;
-        me.stats[A_CON] =  2;
-        me.stats[A_CHR] =  2;
-
-        me.skills.dis = -2;
-        me.skills.dev = 3;
-        me.skills.sav = 5;
-        me.skills.stl = 5;
-        me.skills.srh = -2;
-        me.skills.fos = 6;
-        me.skills.thn = 0;
-        me.skills.thb = -3;
-
-        me.life = 102;
-        me.base_hp = 21;
-        me.exp = 175;
-        me.infra = 0;
-        me.shop_adjust = 95;
-
-        me.calc_bonuses = _kutar_calc_bonuses;
-        me.get_powers = _kutar_get_powers;
-        me.get_flags = _kutar_get_flags;
-        init = TRUE;
-    }
-
-    return &me;
-}
-
-/****************************************************************
  * Mindflayer
  ****************************************************************/
 static power_info _mindflayer_get_powers[] =
@@ -383,6 +320,156 @@ race_t *ogre_get_race(void)
 }
 
 /****************************************************************
+ * Rockman
+ ****************************************************************/
+static void _rockman_calc_bonuses(void)
+{
+    res_add(RES_POIS);
+    p_ptr->sustain_con = TRUE;
+
+    switch (p_ptr->psubrace)
+    {           
+        case ROCKMAN_MARBLE:
+            if (p_ptr->lev >= 30)
+                p_ptr->reflect = TRUE;
+            break;
+        case ROCKMAN_QUARTZ:
+            res_add(RES_LITE);
+            break;
+        case ROCKMAN_BASALT:
+            res_add(RES_FIRE);
+            break;
+    }
+}
+static void _rockman_get_flags(u32b flgs[OF_ARRAY_SIZE])
+{
+    add_flag(flgs, OF_SUST_CON);
+    add_flag(flgs, OF_RES_POIS);
+
+    switch (p_ptr->psubrace)
+    {           
+        case ROCKMAN_MARBLE:
+            if (p_ptr->lev >= 30)
+                add_flag(flgs, OF_REFLECT);
+            break;
+        case ROCKMAN_QUARTZ:
+            add_flag(flgs, OF_RES_LITE);
+            break;
+        case ROCKMAN_BASALT:
+            add_flag(flgs, OF_RES_FIRE);
+            break;
+    }
+}
+race_t *rockman_get_race(int psubrace)
+{
+    static race_t me = {0};
+    static bool init = FALSE;
+    static int subrace_init = -1;
+
+    if (!init)
+    {
+        me.name = "Rockman";
+        me.desc = "Rockmen only surfaced recently from the depths of the earth. Nobody is quite sure what"
+                    "prompted this or what they were doing underground for so long. They aren't a talkative "
+                    "bunch, and even when one is convinced to discuss their past they seem to genuinely "
+                    "not know their own provenance. One theory suggests that this tough and stout race is a"
+                    "relic from when the world was young and Aulë the Smith was practicing with rock and clay "
+                    "the creation of his people, the dwarves, for they do share some traits with them. There "
+                    "are several different kinds of rockmen, each taking after a different stone. They all "
+                    "resist poisoning, have their toughness sustained, and find rocks to be a delicacy.";
+
+        me.calc_bonuses = _rockman_calc_bonuses;
+        me.get_flags = _rockman_get_flags;
+        init = TRUE;
+    }
+
+    if (subrace_init != psubrace)
+    {
+        /* Reset to baseline */
+        me.subname = NULL;
+        me.subdesc = NULL;
+        me.stats[A_STR] =  2;
+        me.stats[A_INT] = -1;
+        me.stats[A_WIS] = -1;
+        me.stats[A_DEX] = -2;
+        me.stats[A_CON] =  3;
+        me.stats[A_CHR] =  1;
+
+        me.skills.dis = -3;
+        me.skills.dev =  0;
+        me.skills.sav =  4;
+        me.skills.stl =  0;
+        me.skills.srh =  1;
+        me.skills.fos = 10;
+        me.skills.thn =  5;
+        me.skills.thb = -5;
+
+        me.life = 105;
+        me.base_hp = 20;
+        me.exp = 150;
+        me.infra = 4;
+
+
+        /* Override with New Type */
+        switch (psubrace)
+        {
+        case ROCKMAN_MARBLE:
+            me.subname = "Marble";
+            me.subdesc = "Marble rockmen are clever and handsome--at least when compared to their kin."
+                            "They are capable of using complex devices and their statuesque visages help "
+                            "them find good deals on them in shops. They are the slowest among the "
+                            "rockmen to gain experience, but once they mature enough they can reflect on "
+                            "their past battles to... well, reflect projectiles and such.";
+            me.stats[A_INT] += 2;
+            me.stats[A_CHR] += 2;
+            me.skills.dev += 5;
+            me.exp += 50;
+            me.shop_adjust = 90;
+            break;
+        case ROCKMAN_QUARTZ:
+            me.subname = "Quartz";
+            me.subdesc = "Quartz rockmen are especially tough and resistant to curses. Light seems to pass "
+                            "right through them, dealing little damage. They have been known to lack subtlety "
+                            "and are less capable at lying and being otherwise sneaky.";
+            me.stats[A_CON] += 2;
+            me.skills.sav += 4;
+            me.skills.stl -= 1;
+            me.skills.srh -= 1;
+            me.skills.fos -= 1;
+            me.skills.thb -= 5;
+            me.life += 5;
+            break;
+        case ROCKMAN_BASALT:
+            me.subname = "Basalt";
+            me.subdesc = "Basalt rockmen can handle intense heat better than most of their kind. They are also "
+                            "the most limber and the only subspecies to be somewhat competent at firing ranged "
+                            "weapons.";
+            me.stats[A_DEX] += 3;
+            me.skills.dis += 5;
+            me.skills.thb += 10;
+            me.life -= 2;
+            break;
+        case ROCKMAN_SHALE:
+            me.subname = "Shale";
+            me.subdesc = "Shale rockmen have only a few advantages over their kin: they tend to be more "
+                            "perceptive of their environment and learn faster from new experiences. "
+                            "This is a necessity, because the shale rockmen are much less sturdy than "
+                            "their brethren and are seen as the \"black sheep\" of their kind.";
+            me.stats[A_WIS] += 2;
+            me.stats[A_CON] -= 5;
+            me.skills.fos += 2;
+            me.life -= 7;
+            me.exp -= 25;
+            me.shop_adjust = 110;
+            break;
+        }
+        subrace_init = psubrace;
+    }
+
+    return &me;
+}
+
+/****************************************************************
  * Shadow-Fairy
  ****************************************************************/
 static void _shadow_fairy_calc_bonuses(void)
@@ -515,100 +602,6 @@ race_t *skeleton_get_race(void)
         me.calc_bonuses = _skeleton_calc_bonuses;
         me.get_powers = _skeleton_get_powers;
         me.get_flags = _skeleton_get_flags;
-        init = TRUE;
-    }
-
-    return &me;
-}
-
-/****************************************************************
- * Snotling (A Joke Race)
- ****************************************************************/
-static void _devour_flesh_spell(int cmd, variant *res)
-{
-    switch (cmd)
-    {
-    case SPELL_NAME:
-        var_set_string(res, "Devour Flesh");
-        break;
-    case SPELL_DESC:
-        var_set_string(res, "Devour flesh (yours) in order to fill your belly.");
-        break;
-    case SPELL_FLAGS:
-        var_set_int(res, PWR_CONFUSED);
-        break;
-    case SPELL_CAST:
-        var_set_bool(res, FALSE);
-        if (!get_check("It might hurt a bit. Are you sure?")) return;
-        msg_print("You devour your own flesh!");
-        set_food(PY_FOOD_MAX - 1);
-        set_cut(p_ptr->cut + CUT_SEVERE, FALSE);
-        take_hit(DAMAGE_USELIFE, p_ptr->mhp / 3, "devouring your own flesh");
-        var_set_bool(res, TRUE);
-        break;
-    default:
-        default_spell(cmd, res);
-        break;
-    }
-}
-
-static power_info _snotling_get_powers[] =
-{
-    { A_CHR, {1, 0, 0, _devour_flesh_spell}},
-    { -1, {-1, -1, -1, NULL} }
-};
-static void _snotling_calc_bonuses(void)
-{
-}
-static void _snotling_get_flags(u32b flgs[OF_ARRAY_SIZE])
-{
-}
-static void _snotling_birth(void)
-{
-    py_birth_obj_aux(TV_FOOD, SV_FOOD_FAST_RECOVERY, randint1(3));
-    py_birth_food();
-    py_birth_light();
-}
-race_t *snotling_get_race(void)
-{
-    static race_t me = {0};
-    static bool init = FALSE;
-
-    if (!init)
-    {
-        me.name = "Snotling";
-        me.desc = "Snotlings are greenskins, and are cousins of Goblins and Orcs, smaller than the "
-                    "former and dumber than the latter, often used by them as cannon fodder, food "
-                    "or even cannon missiles. They are on the lowest rung of greenskin society and "
-                    "are bullied by all. Snotlings often wield mushrooms or sticks into battle.";
-
-        me.stats[A_STR] = -2;
-        me.stats[A_INT] = -2;
-        me.stats[A_WIS] = -2;
-        me.stats[A_DEX] = -2;
-        me.stats[A_CON] = -2;
-        me.stats[A_CHR] = -5;
-
-        me.skills.dis = -3;
-        me.skills.dev = -2;
-        me.skills.sav = -2;
-        me.skills.stl = 2;
-        me.skills.srh = 0;
-        me.skills.fos = 7;
-        me.skills.thn = -10;
-        me.skills.thb = -5;
-
-        me.life = 85;
-        me.base_hp = 10;
-        me.exp = 45;
-        me.infra = 2;
-        me.shop_adjust = 125;
-
-        me.birth = _snotling_birth;
-        me.calc_bonuses = _snotling_calc_bonuses;
-        me.get_powers = _snotling_get_powers;
-        me.get_flags = _snotling_get_flags;
-
         init = TRUE;
     }
 

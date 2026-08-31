@@ -1765,7 +1765,6 @@ s32b realm_choices1[MAX_CLASS] =
      CH_CRUSADE | CH_ARMAGEDDON | CH_LAW), /* Blood-Mage */
     CH_NECROMANCY,            /* Necromancer */
     CH_NONE,                /* Psion */
-    CH_RAGE,                /* Rage-Mage */
     CH_NONE,                /* Scout */
     CH_NONE,                /* Mauler */
     CH_NONE,                /* Monster */
@@ -1839,7 +1838,6 @@ s32b realm_choices2[MAX_CLASS] =
      CH_CRUSADE | CH_ARMAGEDDON | CH_LAW), /* Blood-Mage */
     CH_NONE,                /* Necromancer */
     CH_NONE,                /* Psion */
-    CH_NONE,                /* Rage-Mage */
     CH_NONE,                /* Scout */
     CH_NONE,                /* Mauler */
     CH_NONE,                /* Monster */

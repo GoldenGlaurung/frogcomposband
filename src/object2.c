@@ -2375,7 +2375,7 @@ bool apply_magic(object_type *o_ptr, int lev, u32b mode)
 
     if ((o_ptr->tval == TV_SOFT_ARMOR) &&
         (o_ptr->sval == SV_ABUNAI_MIZUGI) &&
-        (personality_includes_(PERS_SEXY) || demigod_is_(DEMIGOD_APHRODITE)))
+        (demigod_is_(DEMIGOD_APHRODITE)))
     {
         o_ptr->pval = 3;
         add_flag(o_ptr->flags, OF_STR);
@@ -2537,10 +2537,6 @@ static bool kind_is_tailored(int k_idx)
         return check_book_realm(k_ptr->tval, k_ptr->sval)
             && k_ptr->sval >= SV_BOOK_MIN_GOOD
             && k_ptr->counts.found < 3;
-    case TV_RAGE_BOOK:
-        return check_book_realm(k_ptr->tval, k_ptr->sval)
-            && k_ptr->sval >= SV_BOOK_MIN_GOOD
-            && k_ptr->counts.found < 8;
 
     case TV_WAND:
         return devicemaster_is_(DEVICEMASTER_WANDS)
@@ -2630,13 +2626,6 @@ bool kind_is_great(int k_idx)
         {
             if (k_ptr->sval == SV_BOOK_MIN_GOOD) return k_ptr->counts.found < 2; /* Third Spellbooks: I want ?Acquirement to grant these! */
             if (k_ptr->sval >= SV_BOOK_MIN_GOOD + 1) return k_ptr->counts.found < 2;   /* Fourth Spellbooks */
-            return FALSE;
-        }
-        case TV_RAGE_BOOK:
-        {
-            int max = (p_ptr->pclass == CLASS_RAGE_MAGE) ? 8 : 2;
-            if (k_ptr->sval == SV_BOOK_MIN_GOOD) return k_ptr->counts.found < max; /* Third Spellbooks: I want ?Acquirement to grant these! */
-            if (k_ptr->sval >= SV_BOOK_MIN_GOOD + 1) return k_ptr->counts.found < max;   /* Fourth Spellbooks */
             return FALSE;
         }
         case TV_POTION:
@@ -2736,13 +2725,6 @@ bool kind_is_good(int k_idx)
         {
             if (k_ptr->sval == SV_BOOK_MIN_GOOD) return k_ptr->counts.found < 2; /* Third Spellbooks */
             if (k_ptr->sval >= SV_BOOK_MIN_GOOD + 1) return k_ptr->counts.found < 2;   /* Fourth Spellbooks */
-            return FALSE;
-        }
-        case TV_RAGE_BOOK:
-        {
-            int max = (p_ptr->pclass == CLASS_RAGE_MAGE) ? 8 : 2;
-            if (k_ptr->sval == SV_BOOK_MIN_GOOD) return k_ptr->counts.found < max; /* Third Spellbooks: I want ?Acquirement to grant these! */
-            if (k_ptr->sval >= SV_BOOK_MIN_GOOD + 1) return k_ptr->counts.found < max;   /* Fourth Spellbooks */
             return FALSE;
         }
         case TV_POTION:
@@ -3424,7 +3406,7 @@ static bool _kind_theme_junk(int k_idx) {
 static bool _needs_book(void)
 {
     int tval, k_idx;
-    if (p_ptr->pclass == CLASS_SORCERER || p_ptr->pclass == CLASS_RAGE_MAGE)
+    if (p_ptr->pclass == CLASS_SORCERER)
     {
         return TRUE;
     }
@@ -3589,10 +3571,6 @@ static _kind_p _choose_obj_kind(u32b mode)
         case CLASS_MAGIC_EATER:
             if (one_in_(5))
                 _kind_hook1 = kind_is_device;
-            break;
-        case CLASS_RAGE_MAGE:
-            if (one_in_(3))
-                _kind_hook1 = kind_is_book;
             break;
         case CLASS_CAVALRY:
         case CLASS_BEASTMASTER:

@@ -172,12 +172,6 @@ void init_blows_calc(object_type *o_ptr, weapon_info_t *info_ptr)
         info_ptr->blows_calc.mult = 75;
         break;
 
-    case CLASS_RAGE_MAGE:
-        info_ptr->blows_calc.max = 300;
-        info_ptr->blows_calc.wgt = 70;
-        info_ptr->blows_calc.mult = 30;
-        break;
-
     case CLASS_MAGE:
     case CLASS_NECROMANCER:
     case CLASS_BLOOD_MAGE:

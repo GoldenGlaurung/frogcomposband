@@ -165,9 +165,6 @@ class_t *result = NULL;
     case CLASS_RANGER:
         result = ranger_get_class();
         break;
-    case CLASS_RAGE_MAGE:
-        result = rage_mage_get_class();
-        break;
     case CLASS_RED_MAGE:
         result = red_mage_get_class();
         break;

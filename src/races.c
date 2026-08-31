@@ -71,9 +71,6 @@ race_t *get_race_aux(int prace, int psubrace)
     switch (prace)
     {
     /* Player Races */
-    case RACE_AMBERITE:
-        result = amberite_get_race();
-        break;
     case RACE_ANDROID:
         result = android_get_race();
         break;
@@ -94,6 +91,9 @@ race_t *get_race_aux(int prace, int psubrace)
         break;
     case RACE_CENTAUR:
         result = centaur_get_race();
+        break;
+    case RACE_CROAKER:
+        result = croaker_get_race();
         break;
     case RACE_CYCLOPS:
         result = cyclops_get_race();
@@ -131,12 +131,15 @@ race_t *get_race_aux(int prace, int psubrace)
     case RACE_GOLEM:
         result = golem_get_race();
         break;
+    case RACE_HALF_ELF:
+        result = half_elf_get_race();
+        break;
     case RACE_HALF_GIANT:
         result = half_giant_get_race();
         break;
     case RACE_HALF_ORC:
-	result = half_orc_get_race();
-	break;
+	    result = half_orc_get_race();
+	    break;
     case RACE_HALF_TITAN:
         result = half_titan_get_race();
         break;
@@ -163,9 +166,6 @@ race_t *get_race_aux(int prace, int psubrace)
         break;
     case RACE_KOBOLD:
         result = kobold_get_race();
-        break;
-    case RACE_KUTAR:
-        result = kutar_get_race();
         break;
     case RACE_MIND_FLAYER:
         result = mindflayer_get_race();
@@ -257,14 +257,14 @@ race_t *get_race_aux(int prace, int psubrace)
     case RACE_OGRE:
         result = ogre_get_race();
         break;
+    case RACE_ROCKMAN:
+        result = rockman_get_race(psubrace);
+        break;
     case RACE_SHADOW_FAIRY:
         result = shadow_fairy_get_race();
         break;
     case RACE_SKELETON:
         result = skeleton_get_race();
-        break;
-    case RACE_SNOTLING:
-        result = snotling_get_race();
         break;
     case RACE_SPECTRE:
         result = spectre_get_race();

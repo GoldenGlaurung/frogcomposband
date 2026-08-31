@@ -2323,8 +2323,7 @@ bool item_tester_hook_nameless_weapon_armour(object_type *o_ptr)
 {
     if ( !object_is_weapon_armour_ammo(o_ptr)
       && !(o_ptr->tval == TV_LITE && o_ptr->sval >= SV_LITE_FEANOR)
-      && !(o_ptr->tval == TV_RING || o_ptr->tval == TV_AMULET) /* Testing ... */
-      && !(prace_is_(RACE_SNOTLING) && object_is_mushroom(o_ptr)) )
+      && !(o_ptr->tval == TV_RING || o_ptr->tval == TV_AMULET) /* Testing ... */)
     {
         return FALSE;
     }
@@ -2396,15 +2395,7 @@ bool artifact_scroll(void)
             prompt.obj->number = 1;
         }
 
-        if (object_is_mushroom(prompt.obj)) /* Hack for Snotlings ... */
-        {
-            prompt.obj->art_name = quark_add("(Eternal Mushroom)");
-            okay = TRUE;
-        }
-        else
-        {
-            okay = create_artifact(prompt.obj, CREATE_ART_SCROLL | CREATE_ART_GOOD);
-        }
+        okay = create_artifact(prompt.obj, CREATE_ART_SCROLL | CREATE_ART_GOOD);
     }
 
     /* Failure */
@@ -4384,7 +4375,6 @@ bool summon_kin_player(int level, int y, int x, u32b mode)
         switch (p_ptr->prace)
         {
             case RACE_HUMAN:
-            case RACE_AMBERITE:
             case RACE_BARBARIAN:
             case RACE_BEASTMAN:
             case RACE_DUNADAN:
@@ -4399,15 +4389,14 @@ bool summon_kin_player(int level, int y, int x, u32b mode)
             case RACE_GNOME:
             case RACE_DWARF:
             case RACE_HIGH_ELF:
+            case RACE_HALF_ELF:
             case RACE_NIBELUNG:
             case RACE_DARK_ELF:
             case RACE_MIND_FLAYER:
-            case RACE_KUTAR:
             case RACE_SHADOW_FAIRY:
             case RACE_TOMTE:
                 summon_kin_type = 'h';
                 break;
-            case RACE_SNOTLING:
 			case RACE_HALF_ORC:
                 summon_kin_type = 'o';
                 break;
@@ -4443,6 +4432,7 @@ bool summon_kin_player(int level, int y, int x, u32b mode)
                 break;
             case RACE_GOLEM:
             case RACE_ANDROID:
+            case RACE_ROCKMAN:
                 summon_kin_type = 'g';
                 break;
             case RACE_SKELETON:
@@ -4472,6 +4462,9 @@ bool summon_kin_player(int level, int y, int x, u32b mode)
                 break;
             case RACE_BALROG:
                 summon_kin_type = 'U';
+                break;
+            case RACE_CROAKER:
+                summon_kin_type = 'R';
                 break;
             default:
                 summon_kin_type = 'p';

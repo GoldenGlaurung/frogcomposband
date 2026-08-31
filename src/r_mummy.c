@@ -1525,7 +1525,9 @@ race_t *mon_mummy_get_race(void)
         me.boss_r_idx = MON_OSIRIS;
 
         me.flags = RACE_IS_MONSTER | RACE_IS_NONLIVING | RACE_IS_UNDEAD | RACE_NIGHT_START | RACE_EATS_DEVICES;
-        me.pseudo_class_idx = CLASS_RAGE_MAGE;
+
+        // not sure about this, formerly pointed to now-removed Rage Mage
+        me.pseudo_class_idx = CLASS_RUNE_KNIGHT;
 
         init = TRUE;
     }

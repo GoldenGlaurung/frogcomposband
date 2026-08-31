@@ -2102,7 +2102,7 @@ static void prt_effects(void)
             c_put_str(TERM_L_BLUE, tmp, row++, col);
         }
     }
-    else if (p_ptr->new_spells && p_ptr->pclass != CLASS_RAGE_MAGE)
+    else if (p_ptr->new_spells)
     {
         char tmp[20];
         sprintf(tmp, "Study (%d)", p_ptr->new_spells);
@@ -2862,7 +2862,7 @@ static void calc_spells(void)
     {
         bonus = 4;
     }
-    if (p_ptr->pclass == CLASS_SAMURAI || p_ptr->pclass == CLASS_RAGE_MAGE)
+    if (p_ptr->pclass == CLASS_SAMURAI)
     {
         num_allowed = 32;
     }
@@ -2904,7 +2904,6 @@ static void calc_spells(void)
     {
         /* Efficiency -- all done */
         if (!p_ptr->spell_learned1 && !p_ptr->spell_learned2) break;
-        if (p_ptr->pclass == CLASS_RAGE_MAGE) break;
         if (p_ptr->pclass == CLASS_GRAY_MAGE) break;
 
         /* Access the spell */
@@ -2976,7 +2975,6 @@ static void calc_spells(void)
         /* Stop when possible */
         if (p_ptr->new_spells >= 0) break;
 
-        if (p_ptr->pclass == CLASS_RAGE_MAGE) break;
         if (p_ptr->pclass == CLASS_GRAY_MAGE) break;
 
         /* Efficiency -- all done */
@@ -3033,7 +3031,6 @@ static void calc_spells(void)
     {
         /* None left to remember */
         if (p_ptr->new_spells <= 0) break;
-        if (p_ptr->pclass == CLASS_RAGE_MAGE) break;
         if (p_ptr->pclass == CLASS_GRAY_MAGE) break;
 
         /* Efficiency -- all done */
@@ -3125,8 +3122,7 @@ static void calc_spells(void)
         if (k>32) k = 32;
         if ( p_ptr->new_spells > k
           && (mp_ptr->spell_book == TV_LIFE_BOOK
-           || mp_ptr->spell_book == TV_HISSATSU_BOOK
-           || mp_ptr->spell_book == TV_RAGE_BOOK))
+           || mp_ptr->spell_book == TV_HISSATSU_BOOK))
         {
             p_ptr->new_spells = k;
         }
@@ -3137,16 +3133,6 @@ static void calc_spells(void)
     /* Spell count changed */
     if (p_ptr->old_spells != p_ptr->new_spells)
     {
-        /* Message if needed */
-        if (p_ptr->new_spells && p_ptr->pclass != CLASS_RAGE_MAGE)
-        {
-            /* Message
-            msg_format("You can learn %d more %s%s.",
-                   p_ptr->new_spells, p,
-                   (p_ptr->new_spells != 1) ? "s" : "");*/
-
-        }
-
         /* Save the new_spells value */
         p_ptr->old_spells = p_ptr->new_spells;
 
@@ -3457,7 +3443,6 @@ static int _calc_xtra_hp_aux(int amt)
     case CLASS_SAMURAI:
     case CLASS_ARCHER:
     case CLASS_WEAPONSMITH:
-    case CLASS_RAGE_MAGE:
         w1 = 2; w2 = 1; w3 = 0;
         break;
 
@@ -4365,7 +4350,7 @@ void calc_bonuses(void)
     {
         int ct = 0;
         int to_d = 3 + p_ptr->lev/5;
-        int pct = ((p_ptr->pclass == CLASS_RAGE_MAGE) || (beorning_is_(BEORNING_FORM_BEAR))) ? 50 : 100; /* XXX tweak me */
+        int pct = (beorning_is_(BEORNING_FORM_BEAR)) ? 50 : 100; /* XXX tweak me */
 
         res_add_immune(RES_FEAR);
 
@@ -5276,7 +5261,6 @@ void calc_bonuses(void)
     p_ptr->skill_dig += adj_str_dig[p_ptr->stat_ind[A_STR]];
 
     if ( p_ptr->fairy_stealth
-      && p_ptr->personality != PERS_SEXY
       && (p_ptr->cursed & OFC_AGGRAVATE) )
     {
         p_ptr->cursed &= ~(OFC_AGGRAVATE);

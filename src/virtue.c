@@ -396,13 +396,13 @@ void virtue_init(void)
     case RACE_GNOME: case RACE_CYCLOPS: case RACE_TOMTE:
         p_ptr->vir_types[i++] = VIRTUE_KNOWLEDGE;
         break;
-    case RACE_SNOTLING: case RACE_AMBERITE: case RACE_KOBOLD:
+    case RACE_CROAKER: case RACE_HALF_ELF: case RACE_KOBOLD:
         p_ptr->vir_types[i++] = VIRTUE_HONOUR;
         break;
     case RACE_HALF_TROLL: case RACE_BARBARIAN: case RACE_HALF_ORC:
         p_ptr->vir_types[i++] = VIRTUE_VALOUR;
         break;
-    case RACE_HIGH_ELF: case RACE_KUTAR: case RACE_WEREWOLF:
+    case RACE_HIGH_ELF: case RACE_ROCKMAN: case RACE_WEREWOLF:
         p_ptr->vir_types[i++] = VIRTUE_VITALITY;
         break;
     case RACE_HALF_GIANT: case RACE_GOLEM: case RACE_ARCHON: case RACE_BALROG:

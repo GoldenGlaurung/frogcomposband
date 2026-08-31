@@ -94,7 +94,7 @@ static _type_t _types[] =
          { 14, "Fundi the Slow",             500, 108, RACE_ZOMBIE },
          { 15, "Granthus",                   750, 107, RACE_SKELETON },
          { 16, "Lorax the Suave",           1000, 107, RACE_VAMPIRE },
-         { 17, "Butch",                      250, 108, RACE_SNOTLING },
+         { 17, "Butch",                      250, 108, RACE_HUMAN },
          { 18, "Elbereth the Beautiful",     500, 108, RACE_HIGH_ELF },
          { 19, "Sarleth the Sneaky",         750, 107, RACE_GNOME },
          { 20, "Narlock",                   1000, 107, RACE_DWARF },
@@ -107,12 +107,12 @@ static _type_t _types[] =
          { 27, "Maroka the Aged",            750, 107, RACE_GNOME },
          { 28, "Sasin the Bold",            1000, 107, RACE_HALF_GIANT },
          { 29, "Abiemar the Peasant",        250, 108, RACE_HUMAN },
-         { 30, "Hurk the Poor",              500, 108, RACE_SNOTLING },
+         { 30, "Hurk the Poor",              500, 108, RACE_HUMAN },
          { 31, "Soalin the Wretched",        750, 107, RACE_ZOMBIE },
          { 32, "Merulla the Humble",        1000, 107, RACE_DEMIGOD }}},
         
     { SHOP_ARMORY, "Armory", _armory_will_buy, _armory_create,
-        {{  1, "Kon-Dar the Ugly",         15000, 115, RACE_SNOTLING },
+        {{  1, "Kon-Dar the Ugly",         15000, 115, RACE_HUMAN },
          {  2, "Darg-Low the Grim",        20000, 111, RACE_HUMAN },
          {  3, "Decado the Handsome",      25000, 112, RACE_DUNADAN },
          {  4, "Wieland the Smith",        40000, 112, RACE_DWARF },
@@ -131,8 +131,8 @@ static _type_t _types[] =
          { 17, "Vengella the Cruel",       15000, 115, RACE_HALF_TROLL },
          { 18, "Wyrana the Mighty",        20000, 111, RACE_HUMAN },
          { 19, "Yojo II",                  25000, 112, RACE_DWARF },
-         { 20, "Ranalar the Sweet",        30000, 112, RACE_AMBERITE },
-         { 21, "Horbag the Unclean",       15000, 115, RACE_SNOTLING },
+         { 20, "Ranalar the Sweet",        30000, 112, RACE_HALF_ELF },
+         { 21, "Horbag the Unclean",       15000, 115, RACE_YEEK },
          { 22, "Elelen the Telepath",      25000, 111, RACE_DARK_ELF },
          { 23, "Isedrelias",               30000, 112, RACE_SPRITE },
          { 24, "Vegnar One-eye",           20000, 112, RACE_CYCLOPS },
@@ -145,7 +145,7 @@ static _type_t _types[] =
     { SHOP_WEAPON, "Weapon Smiths", _weapon_will_buy, _weapon_create,
         {{  1, "Arnold the Beastly",       15000, 115, RACE_BARBARIAN },
          {  2, "Arndal Beast-Slayer",      20000, 110, RACE_HUMAN },
-         {  3, "Eddie Beast-Master",       25000, 115, RACE_SNOTLING },
+         {  3, "Eddie Beast-Master",       25000, 115, RACE_ROCKMAN },
          {  4, "Oglign Dragon-Slayer",     50000, 112, RACE_DWARF },
          {  5, "Drew the Skilled",         20000, 115, RACE_HUMAN },
          {  6, "Orrax Dragonson",          20000, 110, RACE_DRACONIAN },
@@ -166,7 +166,7 @@ static _type_t _types[] =
          { 21, "Nadoc the Strong",         20000, 115, RACE_HOBBIT },
          { 22, "Eramog the Weak",          25000, 110, RACE_KOBOLD },
          { 23, "Eowilith the Fair",        30000, 115, RACE_VAMPIRE },
-         { 24, "Huimog Balrog-Slayer",     30000, 112, RACE_SNOTLING },
+         { 24, "Huimog Balrog-Slayer",     30000, 112, RACE_CROAKER },
          { 25, "Peadus the Cruel",         15000, 115, RACE_HUMAN },
          { 26, "Vamog Slayer",             20000, 110, RACE_OGRE },
          { 27, "Hooshnak the Vicious",     25000, 115, RACE_BEASTMAN },
@@ -220,9 +220,9 @@ static _type_t _types[] =
          { 19, "Gelaraldor the Herbmaster",10000, 111, RACE_HIGH_ELF },
          { 20, "Olelaldan the Wise",       10000, 110, RACE_BARBARIAN },
          { 21, "Fthoglo the Demonicist",   15000, 116, RACE_IMP },
-         { 22, "Dridash the Alchemist",    15000, 111, RACE_SNOTLING },
+         { 22, "Dridash the Alchemist",    15000, 111, RACE_CROAKER },
          { 23, "Nelir the Strong",         10000, 111, RACE_CYCLOPS },
-         { 24, "Lignus the Pungent",       10000, 110, RACE_SNOTLING },
+         { 24, "Lignus the Pungent",       10000, 110, RACE_CROAKER },
          { 25, "Tilba",                    15000, 116, RACE_HOBBIT },
          { 26, "Myrildric the Wealthy",    15000, 111, RACE_HUMAN },
          { 27, "Igor the Mixturemaker",    15000, 112, RACE_IGOR },
@@ -257,7 +257,7 @@ static _type_t _types[] =
 
     { SHOP_BLACK_MARKET, "Black Market", _black_market_will_buy, _black_market_create,
         {{  1, "Gary Gygaz",               20000, 150, RACE_HALF_TROLL },
-         {  2, "Histor the Goblin",        20000, 150, RACE_SNOTLING },
+         {  2, "Histor the Goblin",        20000, 150, RACE_KOBOLD },
          {  3, "Quark the Ferengi",        30000, 150, RACE_DWARF },
          {  4, "Topi the Fair(?)",         30000, 150, RACE_HUMAN },
          {  5, "Vhassa the Dead",          20000, 150, RACE_ZOMBIE },
@@ -273,7 +273,7 @@ static _type_t _types[] =
          { 15, "Nieval",                   30000, 150, RACE_VAMPIRE },
          { 16, "Anastasia the Luminous",   30000, 150, RACE_SPECTRE },
          { 17, "Charity the Necromancer",  20000, 150, RACE_DARK_ELF },
-         { 18, "Pugnacious the Pugilist",  20000, 150, RACE_SNOTLING },
+         { 18, "Pugnacious the Pugilist",  20000, 150, RACE_HALF_GIANT },
          { 19, "Footsore the Lucky",       30000, 150, RACE_BEASTMAN },
          { 20, "Sidria Lightfingered",     30000, 150, RACE_HUMAN },
          { 21, "Riatho the Juggler",       20000, 150, RACE_HOBBIT },
@@ -285,7 +285,7 @@ static _type_t _types[] =
          { 27, "Lathaxl the Greedy",       30000, 150, RACE_MIND_FLAYER },
          { 28, "Falarewyn",                30000, 150, RACE_SPRITE },
          { 29, "Vosur the Wrinkled",       20000, 150, RACE_NIBELUNG },
-         { 30, "Araord the Handsome",      20000, 150, RACE_AMBERITE },
+         { 30, "Araord the Handsome",      20000, 150, RACE_HALF_ELF },
          { 31, "Theradfrid the Loser",     30000, 150, RACE_HUMAN },
          { 32, "One-Legged Eroolo",        30000, 150, RACE_OGRE }}},
 
@@ -317,7 +317,7 @@ static _type_t _types[] =
         {{  1, "Dalanna the Sweet",        20000, 108, RACE_HUMAN },
          {  2, "Mesistrond",               15000, 105, RACE_DARK_ELF },
          {  3, "Mr. Biggles",              50000, 110, RACE_GNOME },
-         {  4, "Snivelsby",                10000, 108, RACE_SNOTLING },
+         {  4, "Snivelsby",                10000, 108, RACE_CROAKER },
          {  5, "Grug",                     10000, 110, RACE_HALF_TROLL },
          {  6, "Raphaella",                35000, 105, RACE_ARCHON },
          {  7, "Sylphrana Lightfoot",      25000, 105, RACE_SPRITE },
@@ -485,7 +485,6 @@ static bool _create(obj_ptr obj, int k_idx, int lvl, u32b mode)
     {
         if ((k_info[k_idx].tval == TV_AMULET) && (have_flag(obj->flags, OF_NO_SUMMON))) return FALSE;
         if (have_flag(obj->flags, OF_REGEN_MANA)) return FALSE;
-        if ((object_is_mushroom(obj)) && ((prace_is_(RACE_SNOTLING)) || (p_ptr->prace == RACE_SNOTLING) || (p_ptr->prace == RACE_DOPPELGANGER))) return FALSE;
     }
 
     /* discounts could screw up the special pricing in dragonskin emporium */
@@ -638,7 +637,6 @@ static bool _weapon_will_buy(obj_ptr obj)
     case TV_POLEARM:
     case TV_SWORD:
     case TV_HISSATSU_BOOK:
-    case TV_RAGE_BOOK:
         break;
     case TV_HAFTED:
         if(obj->sval == SV_WIZSTAFF) return FALSE;
@@ -670,7 +668,6 @@ static bool _weapon_book_p(int k_idx)
     switch (k_info[k_idx].tval)
     {
     case TV_HISSATSU_BOOK:
-    case TV_RAGE_BOOK:
         return TRUE;
     }
     return FALSE;
@@ -1950,19 +1947,6 @@ static void _sell(_ui_context_ptr context)
         obj_ptr obj;
         int     amt = 1;
 
-		//ban obvious thing
-		if (context->shop->type->id == SHOP_SHROOMERY)
-		{
-			if (prace_is_(RACE_SNOTLING) || prace_is_(RACE_DOPPELGANGER)) {
-				msg_print("We don't serve your kind here.");
-				return;
-			}
-			if ((p_ptr->prace == RACE_SNOTLING) || (p_ptr->prace == RACE_DOPPELGANGER)) {
-				msg_print("I'm wise to your tricks. You can't have my mushrooms.");
-				return;
-			}
-		}
-
         if (!msg_command("<color:y>Buy which item <color:w>(<color:keypress>Esc</color> "
                          "to cancel)</color>?</color>", &cmd)) break;
         if (cmd < 'a' || cmd > 'z') continue;
@@ -2022,19 +2006,6 @@ static void _sellout(shop_ptr shop)
 {
     slot_t slot, max = inv_last(shop->inv, obj_exists);
     int    price, total_price = 0;
-
-	//ugh I copy/pasted this
-	if (shop->type->id == SHOP_SHROOMERY)
-	{
-		if (prace_is_(RACE_SNOTLING) || prace_is_(RACE_DOPPELGANGER)) {
-			msg_print("We don't serve your kind here.");
-			return;
-		}
-		if (p_ptr->prace == RACE_DOPPELGANGER) {
-			msg_print("I'm wise to your tricks. You can't have my mushrooms.");
-			return;
-		}
-	}
 
     if (1 && !get_check("Are you sure you want to buy the entire inventory of this store? "))
         return;
@@ -2705,7 +2676,6 @@ void birth_shop_items(void)
                  case TV_CRUSADE_BOOK:
                      _shop = SHOP_TEMPLE;
                      break;
-                 case TV_RAGE_BOOK:
                  case TV_HISSATSU_BOOK:
                      _shop = SHOP_WEAPON;
                      break;
@@ -2725,7 +2695,6 @@ void birth_shop_items(void)
                  case TV_CRUSADE_BOOK:
                      _shop = SHOP_TEMPLE;
                      break;
-                 case TV_RAGE_BOOK:
                  case TV_HISSATSU_BOOK:
                      _shop = SHOP_WEAPON;
                      break;

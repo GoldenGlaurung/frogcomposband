@@ -739,8 +739,8 @@ static personality_ptr _get_noble_personality(void)
         me.skills.stl =  0;
         me.skills.srh =  0;
         me.skills.fos =  0;
-        me.skills.thn =  3;
-        me.skills.thb = -3;
+        me.skills.thn =  2;
+        me.skills.thb =  0;
 
         me.life = 99;
         me.exp = 110;
@@ -856,70 +856,6 @@ static personality_ptr _get_pious_personality(void)
 
         me.life = 100;
         me.exp = 100;
-
-        init = TRUE;
-    }
-    return &me;
-}
-
-/****************************************************************
- * Sexy
- ****************************************************************/
-static void _sexy_birth(void)
-{
-    if ( p_ptr->prace != RACE_MON_SWORD
-      && p_ptr->prace != RACE_MON_ARMOR
-      && !demon_is_(DEMON_BALROG) )
-    {
-        object_type forge = {0};
-        object_prep(&forge, lookup_kind(TV_HAFTED, SV_WHIP));
-        if (p_ptr->pclass == CLASS_RUNE_KNIGHT)
-            rune_add(&forge, RUNE_ABSORPTION, FALSE);
-        py_birth_obj(&forge);
-        skills_weapon_init(TV_HAFTED, SV_WHIP, WEAPON_EXP_BEGINNER);
-    }
-}
-static void _sexy_calc_bonuses(void)
-{
-    p_ptr->cursed |= OFC_AGGRAVATE;
-}
-static void _sexy_get_flags(u32b flgs[OF_ARRAY_SIZE])
-{
-    add_flag(flgs, OF_AGGRAVATE);
-}
-static personality_ptr _get_sexy_personality(void)
-{
-    static personality_t me = {0};
-    static bool init = FALSE;
-
-    if (!init)
-    {
-        me.name = "Sexy";
-        me.desc = "Sexy adventurers have excellent stats and skills, but their haughty "
-                    "attitude aggravates all monsters.";
-
-        me.stats[A_STR] = 1;
-        me.stats[A_INT] = 1;
-        me.stats[A_WIS] = 1;
-        me.stats[A_DEX] = 1;
-        me.stats[A_CON] = 1;
-        me.stats[A_CHR] = 1;
-
-        me.skills.dis = 10;
-        me.skills.dev =  5;
-        me.skills.sav =  3;
-        me.skills.stl =  0;
-        me.skills.srh =  4;
-        me.skills.fos =  2;
-        me.skills.thn = 10;
-        me.skills.thb =  7;
-
-        me.life = 100;
-        me.exp = 100;
-
-        me.calc_bonuses = _sexy_calc_bonuses;
-        me.get_flags = _sexy_get_flags;
-        me.birth = _sexy_birth;
 
         init = TRUE;
     }
@@ -1409,6 +1345,55 @@ static personality_ptr _get_unlucky_personality(void)
     return &me;
 }
 
+/****************************************************************
+ * Veteran
+ ****************************************************************/
+static void _veteran_birth(void)
+{
+    p_ptr->exp = 100;
+    p_ptr->au *= 2;
+    p_ptr->au += 1000;
+}
+static personality_ptr _get_veteran_personality(void)
+{
+    static personality_t me = {0};
+    static bool init = FALSE;
+
+    if (!init)
+    {
+        me.name = "Veteran";
+        me.desc = "Veteran adventurers have an easier time starting out, benefitting"
+                    "from years of adventuring proir to setting out for the Snake. "
+                    "Their joints don't bend like they used to, however, and they "
+                    "have a hard time with modern devices and traps. They are also "
+                    "slow to learn from new experiences.";
+
+        me.stats[A_STR] =  1;
+        me.stats[A_INT] =  1;
+        me.stats[A_WIS] =  0;
+        me.stats[A_DEX] = -1;
+        me.stats[A_CON] =  0;
+        me.stats[A_CHR] =  0;
+
+        me.skills.dis = -5;
+        me.skills.dev = -3;
+        me.skills.sav =  5;
+        me.skills.stl =  0;
+        me.skills.srh =  1;
+        me.skills.fos =  2;
+        me.skills.thn =  7;
+        me.skills.thb = -3;
+
+        me.life = 100;
+        me.exp = 110;
+
+        me.birth = _veteran_birth;
+
+        init = TRUE;
+    }
+    return &me;
+}
+
 
 /****************************************************************
  * Public Interface
@@ -1466,8 +1451,8 @@ personality_ptr get_personality_aux(int index)
     case PERS_PIOUS:
         result = _get_pious_personality();
         break;
-    case PERS_SEXY:
-        result = _get_sexy_personality();
+    case PERS_VETERAN:
+        result = _get_veteran_personality();
         break;
     case PERS_SHREWD:
         result = _get_shrewd_personality();

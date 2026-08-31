@@ -2925,12 +2925,6 @@ bool mon_take_hit(int m_idx, int dam, int type, bool *fear, cptr note)
             msg_format("Melt Armor: AC is now %d", mon_ac(m_ptr));
     }
 
-    /* Rage Mage: "Blood Lust" */
-    if (p_ptr->pclass == CLASS_RAGE_MAGE && dam > 0)
-    {
-        rage_mage_blood_lust(dam);
-    }
-
     /* Hurt it */
     m_ptr->hp -= dam;
     if (m_ptr->hp >= 0)

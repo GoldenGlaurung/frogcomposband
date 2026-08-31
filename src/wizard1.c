@@ -100,7 +100,6 @@ static grouper group_item[] =
     { TV_MUSIC_BOOK,    "Song Books" },
     { TV_HISSATSU_BOOK, "Books (Kendo)" },
     { TV_HEX_BOOK,      "Books (Hex)" },
-    { TV_RAGE_BOOK,      "Books (Rage)" },
 
     { TV_WHISTLE,       "Whistle" },
     { TV_CAPTURE,       "Capture Ball" },
@@ -2314,8 +2313,6 @@ static void spoil_spells_by_class(void)
         int           class_idx = vec_get_int(vec, i);
         class_t      *class_ptr = get_class_aux(class_idx, 0);
         bool          class_heading = FALSE;
-
-        if (class_idx == CLASS_RAGE_MAGE) continue; /* broken */
 
         for (realm_idx = REALM_LIFE; realm_idx <= MAX_REALM; realm_idx++)
         {

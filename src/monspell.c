@@ -4973,7 +4973,6 @@ static int _heal_pct(mon_race_ptr race)
     case CLASS_MONK: return 100;
     case CLASS_MAGE: return 110;
     case CLASS_ROGUE: return 125;
-    case CLASS_RAGE_MAGE:
     case CLASS_WARRIOR:
     case CLASS_MAULER: return 150;
     }

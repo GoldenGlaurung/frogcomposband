@@ -21,13 +21,13 @@ R:0:0/0x83
 R:0:0/0x84
 ?:[EQU $RACE Dwarf]
 R:0:0/0x85
-?:[EQU $RACE Snotling]
+?:[EQU $RACE Croaker]
 R:0:0/0x8F
 ?:[EQU $RACE Half-Troll]
 R:0:0/0x87
-?:[EQU $RACE Amberite]
+?:[EQU $RACE Rockman]
 R:0:0/0x88
-?:[EQU $RACE High-Elf Wood-Elf]
+?:[EQU $RACE High-Elf Wood-Elf Half-Elf]
 R:0:0/0x89
 ?:[EQU $RACE Barbarian]
 R:0:0/0x8A
@@ -130,7 +130,7 @@ R:0:0xAC/0
 R:0:0xAD/0
 ?:[EQU $CLASS Cavalry]
 R:0:0xA4/0
-?:[EQU $CLASS Berserker Rage-Mage Mauler]
+?:[EQU $CLASS Berserker Mauler]
 R:0:0xAB/0
 ?:[EQU $CLASS Weaponsmith]
 R:0:0xAA/0

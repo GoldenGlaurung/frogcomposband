@@ -504,7 +504,6 @@ static tval_desc tvals[] =
     { TV_MUSIC_BOOK,        "Music Spellbook"      },
     { TV_HISSATSU_BOOK,     "Book of Kendo"        },
     { TV_HEX_BOOK,          "Hex Spellbook"        },
-    { TV_RAGE_BOOK,         "Rage Spellbook"       },
     { TV_BURGLARY_BOOK,     "Thieves' Guide"       },
     { TV_PARCHMENT,         "Parchment" },
     { TV_WHISTLE,           "Whistle"    },

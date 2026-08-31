@@ -288,13 +288,13 @@ void death_scythe_miss(object_type *o_ptr, int hand, int mode)
                 case RACE_BOIT:
                 case RACE_KLACKON:
                 case RACE_HUMAN:
-                case RACE_AMBERITE:
+                case RACE_HALF_ELF:
                 case RACE_DUNADAN:
                 case RACE_BARBARIAN:
                 case RACE_BEASTMAN:
                 case RACE_DEMIGOD:
                     mult = 25;break;
-                case RACE_SNOTLING:
+                case RACE_ROCKMAN:
                 case RACE_HALF_TROLL:
                 case RACE_OGRE:
             	case RACE_HALF_ORC:
@@ -3123,12 +3123,7 @@ static bool py_attack_aux(int y, int x, bool *fear, bool *mdeath, s16b hand, int
                         int ty = y, tx = x;
                         int oy = y, ox = x;
 
-                        if (p_ptr->pclass == CLASS_RAGE_MAGE)
-                        {
-                            if (p_ptr->shero)
-                                max = 6;
-                        }
-                        else if (p_ptr->pclass == CLASS_MAULER && o_ptr)
+                        if (p_ptr->pclass == CLASS_MAULER && o_ptr)
                         {
                             int w = o_ptr->weight;
                             max = MIN(p_ptr->lev/5, w/40);

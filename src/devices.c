@@ -937,7 +937,7 @@ static cptr _do_potion(int sval, int mode)
         {
             int amt = _potion_power(damroll(3, 6) + 3);
 
-            if ((p_ptr->pclass == CLASS_RUNE_KNIGHT) || (p_ptr->pclass == CLASS_RAGE_MAGE))
+            if (p_ptr->pclass == CLASS_RUNE_KNIGHT)
                 msg_print("You are unaffected.");
             else if (sp_player(amt))
             {
@@ -954,7 +954,7 @@ static cptr _do_potion(int sval, int mode)
         {
             int amt = _potion_power(damroll(10, 10) + 15);
 
-            if ((p_ptr->pclass == CLASS_RUNE_KNIGHT) || (p_ptr->pclass == CLASS_RAGE_MAGE))
+            if (p_ptr->pclass == CLASS_RUNE_KNIGHT)
                 msg_print("You are unaffected.");
             else if (sp_player(amt))
             {
@@ -5007,7 +5007,7 @@ cptr do_effect(effect_t *effect, int mode, int boost)
         if (color) return format("%d", TERM_L_BLUE);
         if (cast)
         {
-            if ((p_ptr->pclass == CLASS_RUNE_KNIGHT) || (p_ptr->pclass == CLASS_RAGE_MAGE))
+            if (p_ptr->pclass == CLASS_RUNE_KNIGHT)
                 msg_print("You are unaffected.");
             else if (sp_player(_BOOST(amt)))
             {
@@ -5027,7 +5027,7 @@ cptr do_effect(effect_t *effect, int mode, int boost)
         if (color) return format("%d", TERM_L_BLUE);
         if (cast)
         {
-            if ((p_ptr->pclass == CLASS_RUNE_KNIGHT) || (p_ptr->pclass == CLASS_RAGE_MAGE))
+            if (p_ptr->pclass == CLASS_RUNE_KNIGHT)
                 msg_print("You are unaffected.");
             else if (sp_player(_BOOST(amt)))
             {
@@ -7412,32 +7412,6 @@ cptr do_effect(effect_t *effect, int mode, int boost)
                 command_cmd = 'f'; /* hack for inscriptions */
                 do_cmd_fire();
                 shoot_hack = 0;
-                device_noticed = TRUE;
-            }
-        }
-        break;
-    }
-    case EFFECT_UNFOCUS_RAGE:
-    {
-        int pow = _extra(effect, effect->power * 2);
-        if (name) return "Unfocus Rage";
-        if (desc) return ((p_ptr->pclass == CLASS_RAGE_MAGE) ? "Removes fear, removes berserk strength and converts up to 200 SP to HP." : "Removes fear and berserk strength.");
-        if ((info) && (p_ptr->pclass == CLASS_RAGE_MAGE)) return format("power %d", pow);
-        if (value) return format("%d", 2500);
-        if (color) return format("%d", TERM_YELLOW);
-        if (cast)
-        {
-            if (p_ptr->afraid)
-            {
-                fear_clear_p();
-                device_noticed = TRUE;
-            }
-            if (set_shero(0, TRUE)) device_noticed = TRUE;
-            if ((p_ptr->csp > 0) && (p_ptr->pclass == CLASS_RAGE_MAGE))
-            {
-                int healing = MIN(pow, p_ptr->csp);
-                hp_player(healing);
-                sp_player(-healing);
                 device_noticed = TRUE;
             }
         }

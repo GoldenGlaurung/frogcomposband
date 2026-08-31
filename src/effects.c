@@ -6460,13 +6460,6 @@ int take_hit(int damage_type, int damage, cptr hit_from)
         p_ptr->duelist_target_idx = 0;
         p_ptr->redraw |= PR_STATUS;
     } */
-    
-    /* Rage Mage: "Rage Fueled" */
-    if ( p_ptr->pclass == CLASS_RAGE_MAGE
-      && (!hit_from || strcmp(hit_from, "Rage") != 0))
-    {
-        rage_mage_rage_fueled(damage);
-    }
 
     /* Hurt the player */
     if (p_ptr->tim_transcendence && p_ptr->csp > 0)

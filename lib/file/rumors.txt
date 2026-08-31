@@ -221,7 +221,7 @@ Call the Void needs a lot of room to cast...
 Call the Void will grant you power over space monsters.
 Why doesn't Detect Monsters show invisible monsters? 'Cos you can't see 'em!
 I'll tell you the truth, son: your soul's gonna burn in a lake of fire!
-Not satisfied with being a human? Then polymorph into an Amberite!
+Not satisfied with being a human? Then polymorph into a Dunedain!
 You cruelly stab the helpless, sleeping Software bug!
 Slab: Jus' say AarrghaarrghpleeassennononoUGH.
 You feel the Windows (95) on your hard disk is broken...
@@ -260,7 +260,7 @@ Since confrontation is inevitable: give yourself a crash course of the code.
 It strucks you as something similar to color blindness. Contagious trap!
 Hey young magic coder adept, you still owe some contributions.
 Yes, timing is definitely against you today. Never mind.
-Amberites are able to sustain some pretty awful beatings.
+Dunedain are able to sustain some pretty awful beatings.
 You are a secretive person, even in that incarnation, paradoxical too!
 Pass some time in places where the bad things dwell - be red-eyed for a day!
 Go on Goon! But there will be not sufficient time to flee any farther.
@@ -316,7 +316,7 @@ Our dreams are too much with us. They imply a breach of security.
 Groo seems almost too well organized to be a mental case.
 Smaug is induced by pollution.  Do you resist poison?
 They say that the Jewel of Judgement controls all the elements.
-They say: Droppa MaPantz is the court jester of Amber and a master of traps.
+They say: Droppa MaPantz is the court jester and a master of traps.
 They say: Spores that turn to jewel shards might smash you like bullets.
 They say: Inhale the crisp evening air before going downward hunting.
 They say that when you stop being vain you might even be dead.
@@ -585,7 +585,6 @@ Surprisingly not only crossbows use bolts that could bounce...
 At an early stage you will be quite happy to find rods of trap detection.
 There is but one use for charisma boosting items: shopkeeper charming.
 It's a happy moment when sufficient DEX makes you "grab hold of your backpack".
-Even a nasty Amberite blood curse could fail if you're lucky.
 Don't go deeper down the cliffs unless you find secure footholds (equipment).
 You'd like an illustration on "sowing dragon's teeth"? Try Sorcery tower Quest!
 Waste of time, the crying. Fight and live - fight and die, then enter renewed.

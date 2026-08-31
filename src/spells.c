@@ -337,7 +337,7 @@ static int _col_height(int ct)
     return result;
 }
 
-static void _list_spells(power_info* spells, int ct, int max_cost, char *labels, bool rage_hack, bool power)
+static void _list_spells(power_info* spells, int ct, int max_cost, char *labels, bool power)
 {
     char temp[140];
     int  i;
@@ -354,12 +354,6 @@ static void _list_spells(power_info* spells, int ct, int max_cost, char *labels,
     var_init(&color);
 
     if (power) poli = FALSE;
-
-    if (rage_hack)
-    {
-        ct = 8;
-        col_height = _col_height(8);
-    }
 
     Term_erase(display.x, display.y, display.cx);
     if (col_height == ct)
@@ -388,12 +382,6 @@ static void _list_spells(power_info* spells, int ct, int max_cost, char *labels,
         byte attr = TERM_WHITE;
         spell_info* spell = &spells[i].spell;
         int spell_cost = spell->cost;
-
-        if ((rage_hack) && (spell->level == 99))
-        {
-            skipped++;
-            continue;
-        }
 
         var_set_int(&color, TERM_WHITE);
 
@@ -518,17 +506,6 @@ void wipe_labels(void)
     memset(power_labels, 0, sizeof(power_labels));
 }
 
-/* Mega-hack */
-static int _rage_mage_count_spells(power_info *spells)
-{
-    int i, ct = 0;
-    for (i = 0; i < 8; i++)
-    {
-        if ((spells[i].spell.level < 99) && (spells[i].spell.fn)) ct++;
-    }
-    return ct;
-}
-
 static int _choose_spell(power_info* spells, int ct, cptr verb, cptr desc, int max_cost, bool power, bool force_browsing)
 {
     int choice = -1;
@@ -539,7 +516,6 @@ static int _choose_spell(power_info* spells, int ct, cptr verb, cptr desc, int m
     bool describe = force_browsing;
     bool inscribe = FALSE;
     char labels[100] = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&'()*+,-./:;<=>{|}...............";
-    bool rage_hack = ((desc) && (!power) && (streq("rage", desc)) && (ct == 8));
 
     if (power)
     {
@@ -650,23 +626,14 @@ static int _choose_spell(power_info* spells, int ct, cptr verb, cptr desc, int m
         strnfmt(prompt2, 78, "Browse which %s? (Type '?' to %s) ", desc, verb);
     }
 
-    if (rage_hack)
-    {
-        int i;
-        for (i = 0; i < ct; i++)
-        {
-            if (spells[i].spell.level == 99) labels[i] = 'i';
-        }
-    }
-
-    korkeus = _col_height(rage_hack ? _rage_mage_count_spells(spells) : ct);
+    korkeus = _col_height(ct);
 
     for (;;)
     {
         char ch = '\0';
         int paikka;
 
-        _list_spells(spells, ct, max_cost, labels, rage_hack, power);
+        _list_spells(spells, ct, max_cost, labels, power);
 
         /* Prompt User */
         choice = -1;
@@ -686,8 +653,6 @@ static int _choose_spell(power_info* spells, int ct, cptr verb, cptr desc, int m
             describe = FALSE;
             if (!get_com(inscribe ? prompt3 : prompt1, &ch, FALSE)) break;
         }
-
-        if ((rage_hack) && (ch == 'i')) continue;
 
         if ((inscribe) && (ch == '='))
         {
@@ -793,11 +758,6 @@ void browse_spells(power_info* spells, int ct, cptr desc)
 
         choice = _choose_spell(spells, ct, "Use", desc, 10000, FALSE, TRUE);
         if (choice < 0 || choice >= ct) break;
-        if (p_ptr->pclass == CLASS_RAGE_MAGE)
-        {
-            if (spells[choice].spell.level == 99) continue;
-            if (_describe_spell(&spells[choice].spell, _col_height(_rage_mage_count_spells(spells)))) break;
-        }
         else if (_describe_spell(&spells[choice].spell, _col_height(ct)))
             break;
     }
@@ -1403,7 +1363,7 @@ int get_spells_aux(power_info* spells, int max, spell_info* table, bool calc_fai
 
     /* Check for precomputed custom failrate calculations */
     if ((disciple_is_(DISCIPLE_YEQREZH)) || (p_ptr->pclass == CLASS_FORCETRAINER) ||
-        (p_ptr->pclass == CLASS_PSION) || (p_ptr->pclass == CLASS_RAGE_MAGE))
+        (p_ptr->pclass == CLASS_PSION))
     {
         calc_fail = FALSE;
     }
@@ -1414,7 +1374,7 @@ int get_spells_aux(power_info* spells, int max, spell_info* table, bool calc_fai
         if (ct >= max) break;
         if (!base->fn) break;
 
-        if ((base->level <= p_ptr->lev) || (show_future_spells) || (p_ptr->pclass == CLASS_RAGE_MAGE))
+        if ((base->level <= p_ptr->lev) || (show_future_spells))
         {
             power_info* current = &spells[ct];
             current->spell.fn = base->fn;
@@ -1723,9 +1683,6 @@ static void _dump_realm(doc_ptr doc, int realm)
 
 void spellbook_character_dump(doc_ptr doc)
 {
-    if (p_ptr->pclass == CLASS_RAGE_MAGE)
-        return; /* TODO */
-
     doc_printf(doc, "<topic:Spells>==================================== <color:keypress>S</color>pells ===================================\n\n");
 
     if (p_ptr->pclass == CLASS_RED_MAGE || p_ptr->pclass == CLASS_SORCERER)

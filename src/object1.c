@@ -340,7 +340,6 @@ static bool _object_gives_esdm(object_type *o_ptr, u32b flgs[OF_ARRAY_SIZE],  bo
             if (o_ptr->name1 == ART_HAND_OF_VECNA) return easy_spell;
         }
         if ((p_ptr->pclass == CLASS_PSION) && (o_ptr->name1 == ART_STONE_OF_MIND)) return TRUE;
-        if ((p_ptr->pclass == CLASS_RAGE_MAGE) && (o_ptr->name1 == ART_STRESS_BALL)) return TRUE;
         if (p_ptr->pclass == CLASS_WARLOCK)
         {
             if (warlock_is_(WARLOCK_UNDEAD)) return (o_ptr->name1 == ART_STONE_OF_DEATH);

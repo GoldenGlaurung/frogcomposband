@@ -34,7 +34,7 @@ bool restore_mana(void)
     bool   result = FALSE;
     slot_t slot;
 
-    if ((p_ptr->csp < p_ptr->msp) && (!elemental_is_(ELEMENTAL_WATER)) && (p_ptr->pclass != CLASS_RAGE_MAGE))
+    if ((p_ptr->csp < p_ptr->msp) && (!elemental_is_(ELEMENTAL_WATER)))
     {
         if (p_ptr->pclass == CLASS_RUNE_KNIGHT)
             p_ptr->csp += (p_ptr->msp - p_ptr->csp) / 3;
@@ -326,15 +326,6 @@ static void do_cmd_eat_food_aux(obj_ptr obj)
         }
     }
 
-    if (prace_is_(RACE_SNOTLING) && object_is_mushroom(obj))
-    {
-        int dur = lev + randint1(lev);
-        set_fast(p_ptr->fast + dur, FALSE);
-        set_shield(p_ptr->shield + dur, FALSE);
-        set_hero(p_ptr->hero + dur, FALSE);
-        set_tim_building_up(p_ptr->tim_building_up + dur, FALSE);
-    }
-
     if (!object_is_aware(obj))
     {
         virtue_add(VIRTUE_KNOWLEDGE, -1);
@@ -376,6 +367,34 @@ static void do_cmd_eat_food_aux(obj_ptr obj)
         {
             msg_print("You replenish yourself with the oil.");
             set_food(p_ptr->food + 5000);
+        }
+    }
+    else if (prace_is_(RACE_ROCKMAN))
+    {
+        if (obj->tval == TV_ANY_AMMO && obj->sval == SV_PEBBLE)
+        {
+            if (obj->art_name)
+            {
+                msg_print("You almost break a tooth trying to eat that...");
+            }
+            else
+            {
+                msg_print("Mmm, crunchy!");
+                set_food(p_ptr->food + 500);
+                int power = obj->to_h * obj->to_d + randint0(p_ptr->lev);
+                if (have_flag(obj->flags, OF_BRAND_ACID))
+                    set_oppose_acid(power, FALSE);
+                if (have_flag(obj->flags, OF_BRAND_COLD))
+                    set_oppose_cold(power, FALSE);
+                if (have_flag(obj->flags, OF_BRAND_FIRE))
+                    set_oppose_fire(power, FALSE);
+                if (have_flag(obj->flags, OF_BRAND_ELEC))
+                    set_oppose_elec(power, FALSE);
+                if (have_flag(obj->flags, OF_BRAND_POIS))
+                    set_oppose_pois(power, FALSE);
+
+                hp_player(power);
+            }
         }
     }
     else if (prace_is_(RACE_MON_JELLY))
@@ -488,6 +507,8 @@ static bool _can_eat(object_type *o_ptr)
     else if (prace_is_(RACE_MON_JELLY))
         return TRUE;
     else if ((prace_is_(RACE_ANDROID)) && (o_ptr->tval == TV_FLASK))
+        return TRUE;
+    else if (prace_is_(RACE_ROCKMAN) && (o_ptr->tval == TV_ANY_AMMO && o_ptr->sval == SV_PEBBLE))
         return TRUE;
 
     return FALSE;

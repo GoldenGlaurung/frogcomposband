@@ -39,7 +39,6 @@ static bool object_easy_know(int i)
         case TV_MUSIC_BOOK:
         case TV_HISSATSU_BOOK:
         case TV_HEX_BOOK:
-        case TV_RAGE_BOOK:
         case TV_BURGLARY_BOOK:
         {
             return (TRUE);
@@ -1437,12 +1436,6 @@ void object_desc(char *buf, object_type *o_ptr, u32b mode)
         case TV_NECROMANCY_BOOK:
         {
             basenm = "& Necromancy Spellbook~ %";
-            break;
-        }
-
-        case TV_RAGE_BOOK:
-        {
-            basenm = "& Rage Spellbook~ %";
             break;
         }
 

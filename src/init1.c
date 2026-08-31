@@ -1472,7 +1472,6 @@ static _object_type_t _object_types[] =
     { "MUSIC_BOOK",         TV_MUSIC_BOOK },
     { "HISSATSU_BOOK",      TV_HISSATSU_BOOK },
     { "HEX_BOOK",           TV_HEX_BOOK },
-    { "RAGE_BOOK",          TV_RAGE_BOOK },
     { "BURGLARY_BOOK",      TV_BURGLARY_BOOK },
     { "GOLD",               TV_GOLD },
     { "DEVICE",             OBJ_TYPE_DEVICE, EGO_TYPE_DEVICE },
@@ -2316,7 +2315,6 @@ errr parse_m_info(char *buf, header *head)
         else if (streq(book, "NECROMANCY")) m_ptr->spell_book = TV_NECROMANCY_BOOK;
         else if (streq(book, "MUSIC")) m_ptr->spell_book = TV_MUSIC_BOOK;
         else if (streq(book, "HISSATSU")) m_ptr->spell_book = TV_HISSATSU_BOOK;
-        else if (streq(book, "RAGE")) m_ptr->spell_book = TV_RAGE_BOOK;
         else if (streq(book, "LAW")) m_ptr->spell_book = TV_LAW_BOOK;
         else if (streq(book, "NONE")) m_ptr->spell_book = 0;
         else return (5);

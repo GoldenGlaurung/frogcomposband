@@ -152,7 +152,7 @@ W:0:3:0:0:5:62
 B:CLAW:HURT(1d3)
 F:RAND_25 | WILD_GRASS | WILD_TOWN | WILD_ONLY
 F:ANIMAL | DROP_CORPSE | DROP_SKELETON
-P:Copy:Kutar:Tourist
+P:Copy:Kobold:Tourist
 P:Stats:-7:0:0:0:-3:0
 P:Life:50
 P:Body:Scrawny
@@ -255,7 +255,7 @@ B:DROOL
 F:MALE | DROP_CORPSE | DROP_SKELETON | WILD_TOWN | WILD_ONLY
 F:RAND_25 | HUMAN |
 F:TAKE_ITEM
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Stats:0:-5:0:0:0:0
 P:Life:60
 D:He tends to blubber a lot.
@@ -268,7 +268,7 @@ B:DROOL
 F:MALE | DROP_SKELETON | DROP_CORPSE | WILD_TOWN | WILD_ONLY
 F:RAND_25 | HUMAN |
 F:TAKE_ITEM | OPEN_DOOR | BASH_DOOR
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Stats:0:0:0:0:0:-10
 P:Life:60
 D:Ugly doesn't begin to describe him.
@@ -281,7 +281,7 @@ B:DROOL
 F:MALE | DROP_CORPSE | DROP_SKELETON | WILD_TOWN | WILD_ONLY
 F:RAND_25 | HUMAN |
 F:TAKE_ITEM
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Stats:0:-10:0:0:0:0
 P:Life:60
 D:Drooling and comical, but then, what do you expect?
@@ -294,7 +294,7 @@ B:BEG
 F:MALE | DROP_SKELETON | DROP_CORPSE | HUMAN |
 F:RAND_25 | WILD_TOWN | WILD_ONLY
 F:TAKE_ITEM | OPEN_DOOR
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Life:60
 D:You just can't help feeling sorry for him.
 
@@ -307,7 +307,7 @@ B:TOUCH:DISEASE
 F:MALE | DROP_CORPSE | DROP_SKELETON | HUMAN |
 F:RAND_25 | WILD_TOWN | WILD_ONLY
 F:TAKE_ITEM | OPEN_DOOR
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Stats:0:-10:0:0:-5:0
 P:Life:50
 D:You feel it isn't safe to touch him.
@@ -411,7 +411,7 @@ F:STUPID | EMPTY_MIND |
 F:RES_POIS | DROP_CORPSE
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Mold
 D:A small strange growth.
@@ -425,7 +425,7 @@ B:CRUSH:HURT(1d3)
 F:RAND_50 | WILD_ALL |
 F:BASH_DOOR | DROP_SKELETON | DROP_CORPSE
 F:ANIMAL
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Life:50
 P:Body:Snake
 D:It is about eight feet long.
@@ -441,7 +441,7 @@ F:RES_POIS | DROP_CORPSE
 F:NO_CONF | NO_SLEEP | NO_FEAR
 S:FREQ_50 | BLINK
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Mold
 D:Is it there or is it not?
@@ -455,7 +455,7 @@ B:BITE:HURT(1d7)
 F:WEIRD_MIND | CAN_SWIM | DROP_CORPSE
 F:WILD_GRASS | WILD_WASTE | WILD_SHORE | WILD_SWAMP | WILD_MOUNTAIN |
 F:ANIMAL
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:A small, harmless lizard.
@@ -482,7 +482,7 @@ W:1:1:10:3:7:41
 B:TOUCH:HURT(1d5)
 F:RAND_50 | RAND_25 | CAN_SWIM | WILD_SWAMP
 F:EMPTY_MIND | DROP_CORPSE
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Icky
 D:It is a smallish, slimy, icky creature.
@@ -496,7 +496,7 @@ F:ATTR_CLEAR | CAN_SWIM | WILD_SWAMP
 F:RAND_50 | RAND_25 |
 F:INVISIBLE | EMPTY_MIND |
 F:DROP_CORPSE | POS_SEE_INVIS
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Icky
 D:It is a smallish, slimy, icky, blobby creature.
@@ -509,7 +509,7 @@ B:BITE:HURT(1d5)
 F:RAND_50 | WILD_GRASS |
 F:MULTIPLY | CAN_SWIM |
 F:ANIMAL | DROP_CORPSE
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Scrawny
 S:MULTIPLY
@@ -524,7 +524,7 @@ B:CRUSH:HURT(1d9)
 F:RAND_25 | CAN_SWIM |
 F:BASH_DOOR | DROP_SKELETON | DROP_CORPSE
 F:ANIMAL
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Life:55
 P:Body:Snake
 D:It is about eight feet long.
@@ -566,7 +566,7 @@ F:RAND_50 | RAND_25 | CAN_SWIM |
 F:STUPID | WEIRD_MIND | MULTIPLY |
 F:ANIMAL | RES_POIS | HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Worm
 D:It is a large slimy mass of worms.
@@ -590,7 +590,7 @@ W:1:1:10:4:20:82
 B:BITE:HURT(1d3)
 F:ANIMAL | CAN_SWIM | WILD_MOUNTAIN
 F:DROP_CORPSE
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:It is a small lizard with a hardened hide.
@@ -604,7 +604,7 @@ F:RAND_25 | FRIENDS | CAN_FLY |
 F:STUPID | WEIRD_MIND | SELF_LITE_1
 F:ANIMAL | RES_ELEC
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:A strange electric bug.
@@ -616,7 +616,7 @@ W:1:1:5:3:40:196
 B:BITE:HURT(1d3)
 F:FRIENDS(3d3) |
 F:ANIMAL | WILD_WOOD | WILD_GRASS | DROP_SKELETON | DROP_CORPSE
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Scrawny
 D:It is a yapping snarling dog, dangerous when in a pack.
@@ -628,7 +628,7 @@ W:1:1:10:6:5:49
 B:BITE:HURT(1d5)
 F:WEIRD_MIND | BASH_DOOR | DROP_CORPSE |
 F:ANIMAL | WILD_GRASS
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Ant
 D:A large ant with powerful mandibles.
@@ -654,7 +654,7 @@ B:STING:HURT(1d5)
 F:ANIMAL | WEIRD_MIND | CAN_FLY | RAND_25 | WILD_GRASS |
 F:WILD_WOOD | WILD_SWAMP
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:A lone insect may be harmless, but there's a whole swarm of
@@ -674,7 +674,7 @@ F:KILL_WALL | FORCE_MAXHP | CAN_SWIM | DEMON
 F:DROP_CORPSE | POS_GAIN_AC
 S:1_IN_9 |
 S:TELE_SELF | BLINK
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:150
 P:Body:Greater Hell-Beast
 D:This unholy abomination will crush you. Flee while you can!
@@ -690,7 +690,7 @@ F:NO_CONF | NO_SLEEP | NO_FEAR
 S:1_IN_4 |
 S:SHRIEK
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Mold
 D:Yum! These look quite tasty.
@@ -707,7 +707,7 @@ A:POISON(1d1)
 F:RAND_50 | DROP_90 | CAN_SWIM | DROP_CORPSE
 F:EMPTY_MIND | TAKE_ITEM | KILL_BODY | WILD_SWAMP
 F:RES_POIS
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Icky
 D:It is a smallish, slimy, icky, hungry creature.
@@ -827,7 +827,7 @@ F:RAND_25 |
 F:WEIRD_MIND | DROP_CORPSE
 F:BASH_DOOR | WILD_WOOD | WILD_GRASS |
 F:ANIMAL
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:65
 P:Body:Ant
 D:It is about three feet long.
@@ -924,7 +924,7 @@ B:BITE:HURT(1d7)
 F:RAND_25 | WILD_ONLY | WILD_SHORE | WILD_SWAMP | DROP_CORPSE
 F:BASH_DOOR
 F:ANIMAL
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:80
 P:Body:Puppy
 D:It is as big as a wolf.
@@ -956,7 +956,7 @@ F:STUPID | WEIRD_MIND | MULTIPLY |
 F:ANIMAL | RES_ACID | CAN_SWIM |
 F:HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Worm
 S:MULTIPLY
@@ -971,7 +971,7 @@ B:CRUSH:HURT(2d5)
 F:RAND_25 | CAN_SWIM | WILD_ALL | DROP_SKELETON | DROP_CORPSE
 F:BASH_DOOR |
 F:ANIMAL
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Life:55
 P:Body:Snake
 D:It is about ten feet long.
@@ -998,7 +998,7 @@ B:BITE:HURT(1d6)
 B:BITE:HURT(1d6)
 F:ANIMAL | WILD_ONLY | CAN_FLY | DROP_CORPSE | FORCE_MAXHP | WILD_GRASS
 F:WILD_WOOD |
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Body:Bird
 D:It is a hooded crow, gray except for the black wings and head.
 
@@ -1106,7 +1106,7 @@ B:BITE:HURT(1d7)
 B:BITE:HURT(1d7)
 F:ANIMAL | WILD_ONLY | CAN_FLY | DROP_CORPSE | FORCE_MAXHP | WILD_GRASS |
 F:WILD_WOOD
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Body:Bird
 D:Larger than a crow, pitch black.
 
@@ -1119,7 +1119,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:MULTIPLY | WEIRD_MIND |
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 S:MULTIPLY
@@ -1132,7 +1132,7 @@ W:3:1:60:9:40:187
 B:BITE:HURT(13d1)
 F:FRIENDS | AQUATIC | ANIMAL | WILD_ALL | RES_WATE
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Fish
 D:Bloodthirsty fish who can smell your blood from a great distance.
 
@@ -1202,7 +1202,7 @@ W:3:1:30:9:40:168
 B:BITE:HURT(1d7)
 F:WEIRD_MIND | BASH_DOOR | WILD_GRASS
 F:ANIMAL | DROP_CORPSE
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:70
 P:Body:Ant
 D:It is about two feet long and has sharp pincers.
@@ -1245,7 +1245,7 @@ F:RAND_50 | RAND_25 | CAN_SWIM |
 F:STUPID | WEIRD_MIND | MULTIPLY
 F:ANIMAL | HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Worm
 S:MULTIPLY
@@ -1262,7 +1262,7 @@ F:STUPID | WEIRD_MIND | INVISIBLE | MULTIPLY |
 F:ANIMAL
 F:RES_POIS | HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Worm
 S:MULTIPLY
@@ -1289,7 +1289,7 @@ W:4:1:30:5:0:0
 B:EXPLODE:LITE(1d2)
 F:RES_LITE | EMPTY_MIND | CAN_FLY | NONLIVING | SELF_LITE_1 | SELF_LITE_2
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Wisp
 D:A fast-moving bright light.
 
@@ -1299,7 +1299,7 @@ I:110:3d6:8:16:80:15
 W:4:1:30:9:30:134
 B:BITE:HURT(1d10)
 F:ANIMAL | CAN_SWIM | DROP_CORPSE
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:70
 P:Body:Scrawny
 D:It is an armoured lizard with a powerful bite.
@@ -1356,7 +1356,7 @@ B:BITE:POISON(1d6)
 F:RAND_25 |
 F:MULTIPLY |
 F:ANIMAL
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Scrawny
 S:MULTIPLY
@@ -1372,7 +1372,7 @@ F:MALE |
 F:FRIENDS(3d3) | DROP_60 | DROP_SKELETON | DROP_CORPSE |
 F:OPEN_DOOR | BASH_DOOR | WILD_GRASS | RES_DARK |
 F:EVIL | HURT_LITE
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 S:1_IN_25 | SHOOT(1d4)
 O:DROP_WARRIOR
 D:This cowardly creature has brought its friends to mob you.
@@ -1385,7 +1385,7 @@ B:STING:HURT(7d1)
 B:STING:HURT(7d1)
 F:ANIMAL | AQUATIC | WILD_ALL | RES_WATE
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Fish
 D:An animal with a swordlike "beak".
 
@@ -1399,7 +1399,7 @@ F:STUPID | WEIRD_MIND | COLD_BLOOD | MULTIPLY |
 F:ANIMAL | RES_COLD | CAN_SWIM |
 F:HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Worm
 S:MULTIPLY
@@ -1414,7 +1414,7 @@ B:CRUSH:HURT(1d10)
 F:RAND_25 | CAN_SWIM | DROP_SKELETON | DROP_CORPSE
 F:BASH_DOOR | WILD_ALL |
 F:ANIMAL
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Life:60
 P:Body:Snake
 D:It is about ten feet long.
@@ -1485,7 +1485,7 @@ B:BITE:HURT(4d1)
 B:BITE:HURT(4d1)
 F:ANIMAL | AQUATIC | WEIRD_MIND | RAND_25 | RES_WATE
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Scrawny
 D:Yech! The disgusting thing only wants your blood!
@@ -1594,7 +1594,7 @@ W:5:1:40:10:30:132
 B:TOUCH:HURT(1d8)
 F:RAND_50 | CAN_SWIM | DROP_CORPSE | WILD_SWAMP
 F:EMPTY_MIND
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Icky
 D:It is a smallish, slimy, icky, nasty creature.
@@ -1624,7 +1624,7 @@ F:STUPID | EMPTY_MIND | MULTIPLY | BASH_DOOR |
 F:ANIMAL | RES_FIRE | CAN_SWIM |
 F:HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Worm
 S:MULTIPLY
@@ -1810,7 +1810,7 @@ F:MALE |
 F:FRIENDS(3d3) | DROP_60 | WILD_ALL | DROP_SKELETON | DROP_CORPSE |
 F:OPEN_DOOR | BASH_DOOR |
 F:EVIL | ORC | HURT_LITE | RES_DARK
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 S:1_IN_20 | SHOOT(1d4)
 O:DROP_WARRIOR
 D:He is one of the many weaker 'slave' orcs, often mistakenly known as a
@@ -1853,7 +1853,7 @@ B:BITE:HURT(2d5):LOSE_STR
 F:RAND_50 | WILD_ONLY | WILD_SHORE | WILD_SWAMP |
 F:BASH_DOOR | DROP_CORPSE
 F:ANIMAL
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:It looks poisonous.
@@ -2012,7 +2012,7 @@ B:TOUCH:ACID(2d6)
 F:RAND_50 | CAN_SWIM | DROP_CORPSE | SELF_LITE_2 |
 F:EMPTY_MIND | WILD_SWAMP
 F:RES_ACID
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Icky
 D:It is a smallish, slimy, icky, acidic creature.
@@ -2293,7 +2293,7 @@ B:CLAW:HURT(1d4)
 B:BITE:HURT(1d5)
 F:ANIMAL | CAN_FLY | WILD_WOOD
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Bird
 D:Trained to hunt and kill without fear.
 
@@ -2347,7 +2347,7 @@ F:EMPTY_MIND | CAN_SWIM | DROP_CORPSE | WILD_SWAMP
 F:RES_POIS
 S:1_IN_11 |
 S:DRAIN_MANA
-P:Copy:Snotling:Warrior-Mage
+P:Copy:Yeek:Warrior-Mage
 P:Life:50
 P:Body:Icky
 D:It is a strange, slimy, icky creature.
@@ -2360,7 +2360,7 @@ B:BITE:HURT(1d2):POISON(1d5)
 F:RAND_25 |
 F:MULTIPLY |
 F:ANIMAL | RES_POIS
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:80
 P:Body:Scrawny
 S:MULTIPLY
@@ -2408,7 +2408,7 @@ F:BASH_DOOR | FORCE_MAXHP | FORCE_SLEEP | UNIQUE |
 F:ANIMAL | WILD_ONLY | WILD_WOOD | WILD_GRASS | WILD_MOUNTAIN
 F:DROP_CORPSE | POS_GAIN_AC | 
 S:BERSERK
-P:Copy:Snotling:Mauler
+P:Copy:Yeek:Mauler
 P:Body:Bear
 D:A wounded bear, who has occasionally attacked humans.
 
@@ -2433,7 +2433,7 @@ B:BITE:HURT(1d11)
 F:WEIRD_MIND | BASH_DOOR | KILL_WALL | KILL_ITEM |
 F:ANIMAL
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Scrawny
 D:Despite its minuscule size, this mole creature has fangs powerful
 D:enough to bore through solid rock.
@@ -2552,7 +2552,7 @@ B:BITE:HURT(1d5)
 B:STING:HURT(1d4):LOSE_STR(50%)
 F:WEIRD_MIND | BASH_DOOR | WILD_ALL | DROP_CORPSE
 F:ANIMAL
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:75
 P:Body:Ant
 D:It is large and has venomous mandibles.
@@ -2641,7 +2641,7 @@ B:STING:HURT(1d4):LOSE_STR(50%)
 F:WEIRD_MIND | FRIENDS(1d4, 50%) | CAN_FLY | WILD_ALL |
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Scrawny
 D:It is poisonous and aggressive.
 
@@ -2981,7 +2981,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:MULTIPLY | WEIRD_MIND |
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 S:MULTIPLY
@@ -3026,7 +3026,7 @@ B:BITE:HURT(1d4)
 F:BASH_DOOR | UNIQUE | FORCE_MAXHP | NO_CONF | NO_SLEEP
 F:ANIMAL | MALE | CAN_SPEAK
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:Body:Hound
@@ -3110,7 +3110,7 @@ B:BITE:HURT(7d1)
 F:BASH_DOOR | WILD_MOUNTAIN | WILD_SNOW |
 F:ANIMAL
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Scrawny
 S:1_IN_8
 S:BLINK
@@ -3237,7 +3237,7 @@ F:RAND_50 | RAND_25 | CAN_SWIM |
 F:STUPID | WEIRD_MIND | MULTIPLY | BASH_DOOR |
 F:ANIMAL | HURT_LITE | RES_NETH | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Worm
 S:MULTIPLY
 D:It is a disgusting mass of dark worms, eating each other, the floor,
@@ -3252,7 +3252,7 @@ F:RAND_50 | RAND_25 |
 F:STUPID | WEIRD_MIND | MULTIPLY | BASH_DOOR | EVIL | CAN_SWIM |
 F:ANIMAL | HURT_LITE | RES_DARK | NO_FEAR | KILL_WALL | COLD_BLOOD | INVISIBLE
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Worm
 S:MULTIPLY
 D:Even more disgusting dark worms, their essence that of unbeing.
@@ -3299,7 +3299,7 @@ F:MALE | WILD_SWAMP | WILD_WASTE |
 F:FORCE_SLEEP | DROP_90 | HAS_LITE_2 |
 F:OPEN_DOOR | BASH_DOOR | EVIL |
 F:DROP_SKELETON | DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Priest
+P:Copy:Yeek:Priest
 P:Body:Scrawny
 S:1_IN_8 |
 S:BLINK | CAUSE_1 | MISSILE | CONFUSE | SCARE
@@ -3345,7 +3345,7 @@ B:STING:POISON(2d6)
 B:STING:POISON(2d6)
 F:ANIMAL | EVIL | AQUATIC | RES_POIS | RES_WATE | WILD_ALL
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Fish
 D:A devil ray of the depths.
 
@@ -3372,7 +3372,7 @@ B:CLAW:HURT(1d5)
 B:BITE:HURT(1d8)
 F:ANIMAL | WEIRD_MIND | FRIENDS | RAND_25 | RES_FIRE | EVIL
 F:POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:Body:Hound
@@ -3736,7 +3736,7 @@ F:RAND_50 | RAND_25 |
 F:MULTIPLY | WEIRD_MIND | BASH_DOOR | CAN_FLY |
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 S:MULTIPLY
@@ -3789,7 +3789,7 @@ F:RAND_50 | CAN_FLY |
 F:WEIRD_MIND | BASH_DOOR |
 F:ANIMAL | RES_COLD
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Scrawny
 S:1_IN_10 |
@@ -3806,7 +3806,7 @@ F:MALE |
 F:WILD_ALL |
 F:OPEN_DOOR | BASH_DOOR |
 F:EVIL | ORC | HURT_LITE | RES_DARK
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 O:DROP_WARRIOR
 D:He is one of the many weaker 'slave' orcs, often mistakenly known as a
 D:goblin. He is equipped with an explosive charge.
@@ -3825,7 +3825,7 @@ F:MULTIPLY | OPEN_DOOR | BASH_DOOR | CAN_SWIM | DROP_CORPSE
 F:EVIL | RES_POIS
 S:1_IN_8 |
 S:BLIND | CONFUSE | SCARE | MULTIPLY
-P:Copy:Snotling:Warrior-Mage
+P:Copy:Yeek:Warrior-Mage
 P:Life:50
 P:Body:Icky
 D:It is a strange, slimy, icky creature, with rudimentary intelligence,
@@ -3928,7 +3928,7 @@ F:RAND_50 | CAN_FLY |
 F:WEIRD_MIND | MULTIPLY |
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 S:MULTIPLY
@@ -4120,7 +4120,7 @@ F:FRIENDS(3d3) | SELF_LITE_1 | SELF_LITE_2 |
 F:BASH_DOOR |
 F:ANIMAL | RES_LITE
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -4138,7 +4138,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR | HURT_LITE |
 F:ANIMAL | RES_DARK
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -4169,7 +4169,7 @@ B:BITE:HURT(1d2):LOSE_STR(50%)
 F:RES_POIS | RES_COLD | COLD_BLOOD | ANIMAL | EVIL |
 F:NO_SLEEP | NO_CONF | CAN_FLY | DROP_SKELETON
 F:POS_GAIN_AC
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Dragon
 S:1_IN_6
 S:CONFUSE | S_MONSTER(1d1) | S_DEMON
@@ -4297,7 +4297,7 @@ F:FRIENDS(3d3) |
 F:INVISIBLE | BASH_DOOR |
 F:ANIMAL
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -4388,7 +4388,7 @@ F:FORCE_SLEEP | RAND_50 | RAND_25 | WILD_SWAMP |
 F:WEIRD_MIND | BASH_DOOR | CAN_FLY |
 F:ANIMAL | RES_POIS
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Scrawny
 S:1_IN_10 |
@@ -4421,7 +4421,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:MULTIPLY | WEIRD_MIND |
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 S:MULTIPLY
@@ -4567,7 +4567,7 @@ F:FORCE_SLEEP | CAN_FLY | COLD_BLOOD |
 F:EMPTY_MIND | AURA_COLD | HURT_FIRE |
 F:IM_COLD | NO_FEAR | NO_CONF | NO_SLEEP | NONLIVING
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Orb
 D:The embodiment of cold.
 
@@ -4580,7 +4580,7 @@ F:FORCE_SLEEP | CAN_FLY | SELF_LITE_2 |
 F:EMPTY_MIND | AURA_FIRE | HURT_COLD |
 F:IM_FIRE | NO_FEAR | NO_CONF | NO_SLEEP | NONLIVING
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Orb
 D:The embodiment of heat.
 
@@ -4593,7 +4593,7 @@ F:FORCE_SLEEP | CAN_FLY | SELF_LITE_2 |
 F:EMPTY_MIND | AURA_ELEC |
 F:IM_ELEC | NO_FEAR | NO_CONF | NO_SLEEP | NONLIVING
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Orb
 D:A crackling ball of energy.
 
@@ -4692,7 +4692,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR | HURT_COLD |
 F:ANIMAL | RES_FIRE |
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -4713,7 +4713,7 @@ F:FRIENDS(3d3) | HURT_FIRE |
 F:BASH_DOOR |
 F:ANIMAL | RES_COLD
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -4734,7 +4734,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR |
 F:ANIMAL | RES_ELEC
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -4917,7 +4917,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:WEIRD_MIND | BASH_DOOR | WILD_MOUNTAIN |
 F:ANIMAL | NO_CONF | NO_SLEEP
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Scrawny
 S:1_IN_9 |
@@ -4948,7 +4948,7 @@ F:FORCE_SLEEP | NEVER_BLOW | RAND_50 | RAND_25 |
 F:WEIRD_MIND | BASH_DOOR | CAN_FLY | WILD_SWAMP |
 F:ANIMAL | RES_ACID
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:60
 P:Body:Scrawny
 S:1_IN_9 |
@@ -4993,7 +4993,7 @@ F:RAND_50 | RAND_25 | WILD_MOUNTAIN |
 F:WEIRD_MIND | BASH_DOOR |
 F:ANIMAL | RES_FIRE | RES_SOUN | CAN_FLY
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:70
 P:Body:Scrawny
 S:1_IN_9 |
@@ -5187,7 +5187,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR | HURT_ROCK |
 F:ANIMAL | RES_SHAR
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -5209,7 +5209,7 @@ F:FRIENDS(3d3) | CAN_FLY |
 F:BASH_DOOR |
 F:ANIMAL | RES_POIS
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -5248,7 +5248,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR | CAN_SWIM
 F:ANIMAL | RES_ACID
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -6362,7 +6362,7 @@ B:BITE:HURT(2d12)
 F:RAND_25 | KILL_BODY | DROP_CORPSE
 F:WEIRD_MIND | BASH_DOOR |
 F:ANIMAL
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:80
 P:Body:Ant
 D:It is an ant encased in shaggy grey fur.
@@ -6428,7 +6428,7 @@ B:HIT:HURT(1d10)
 B:HIT:HURT(1d10)
 F:INVISIBLE | BASH_DOOR | ANIMAL
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Warrior
+P:Copy:Kobold:Warrior
 P:Body:Hound
 D:It is a huge black panther, clubbed tentacles sprouting from its shoulders.
 
@@ -6686,7 +6686,7 @@ F:BASH_DOOR |
 F:ANIMAL | RES_SOUN | NO_CONF | NO_SLEEP |
 F:WILD_GRASS | WILD_WOOD | WILD_WASTE
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -6709,7 +6709,7 @@ F:BASH_DOOR |
 F:ANIMAL | NO_CONF | NO_SLEEP
 F:WILD_GRASS | WILD_WOOD | WILD_WASTE
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -7414,7 +7414,7 @@ B:BITE:ELEC(5d5)
 F:RAND_25 | WILD_ALL | DROP_CORPSE
 F:WEIRD_MIND | BASH_DOOR |
 F:ANIMAL | RES_ELEC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:80
 P:Body:Ant
 D:It is a giant ant that crackles with energy.
@@ -8201,7 +8201,7 @@ F:ANIMAL | NO_CONF | NO_SLEEP | SELF_LITE_2 |
 F:RES_ELEC | RES_POIS | RES_ACID | RES_FIRE | RES_COLD
 F:WILD_GRASS | WILD_WOOD | WILD_WASTE
 F:DROP_CORPSE | POS_GAIN_AC | 
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -8395,7 +8395,7 @@ B:BITE:HURT(1d6)
 B:STING:POISON(1d7)
 F:WEIRD_MIND | BASH_DOOR | WILD_ALL | ANIMAL
 F:DROP_SKELETON | DROP_CORPSE | POS_GAIN_AC |
-P:Copy:Kutar:Warrior
+P:Copy:Kobold:Warrior
 P:Body:Scorpion
 D:It is a giant grey scorpion. It looks poisonous.
 
@@ -8661,7 +8661,7 @@ F:BASH_DOOR |
 F:ANIMAL | RES_GRAV | NO_CONF | NO_SLEEP | CAN_FLY |
 F:WILD_GRASS | WILD_WOOD | WILD_WASTE
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -8702,7 +8702,7 @@ F:FORCE_SLEEP | FRIENDS(3d3) |
 F:BASH_DOOR |
 F:ANIMAL | RES_INER | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -8724,7 +8724,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR |
 F:ANIMAL | RES_WALL | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -10366,7 +10366,7 @@ F:RAND_50 | RES_DISE | ATTR_MULTI | CAN_SWIM |
 F:STUPID | WEIRD_MIND | MULTIPLY | BASH_DOOR |
 F:ANIMAL | HURT_LITE | NO_FEAR | SELF_LITE_1
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Worm
 S:MULTIPLY
 D:It is a strange mass of squirming worms. Magical energy crackles
@@ -10904,7 +10904,7 @@ B:HIT:HURT(8d6)
 B:HIT:HURT(8d6)
 B:HIT:HURT(6d8):DISENCHANT
 B:HIT:HURT(6d8):DISENCHANT
-F:UNIQUE | MALE | CAN_SPEAK | AMBERITE | DROP_SKELETON | DROP_CORPSE
+F:UNIQUE | MALE | CAN_SPEAK | DROP_SKELETON | DROP_CORPSE
 F:FORCE_SLEEP | FORCE_MAXHP | HAS_LITE_2 | HUMAN | NO_QUEST |
 F:ONLY_ITEM | DROP_2D2 | DROP_GOOD |
 F:SMART | OPEN_DOOR | BASH_DOOR |
@@ -10913,7 +10913,7 @@ S:1_IN_2 |
 S:CAUSE_3 | BO_WATER | BO_MANA | BA_CHAOS | POLYMORPH
 D:The madman's son is a Logrus Master, almost as great a
 D:menace as his father.
-P:Copy:Amberite:Beastmaster
+P:Copy:Human:Beastmaster
 
 N:661:Archon
 G:A:v
@@ -12216,7 +12216,7 @@ F:FRIENDS(3d3) | RES_NETH |
 F:OPEN_DOOR | BASH_DOOR |
 F:ANIMAL | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -12238,7 +12238,7 @@ F:FRIENDS(3d3) |
 F:OPEN_DOOR | BASH_DOOR |
 F:ANIMAL | RES_TIME | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -12261,7 +12261,7 @@ F:FRIENDS(3d3) | RES_PLAS | SELF_LITE_2 |
 F:OPEN_DOOR | BASH_DOOR |
 F:ANIMAL | RES_ELEC | RES_FIRE | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -12498,7 +12498,7 @@ F:ONLY_ITEM | DROP_4D2 | ATTR_MULTI | SHAPECHANGER | ATTR_ANY |
 F:INVISIBLE | OPEN_DOOR | BASH_DOOR | SMART | HAS_LITE_2 | RES_CHAO |
 F:RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_SEE_INVIS
-P:Copy:Amberite:Mystic
+P:Copy:Human:Mystic
 P:Speed:+10
 S:FREQ_30 | HEAL | MIND_BLAST | BA_CHAOS |
 S:S_MONSTER | S_DEMON | PSY_SPEAR | DETECT_MONSTERS | MAPPING
@@ -12541,7 +12541,7 @@ F:FORCE_SLEEP | FRIENDS(3d3) | RES_NETH | RES_TIME |
 F:INVISIBLE | PASS_WALL | EVIL | CAN_FLY |
 F:ANIMAL | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -13065,7 +13065,7 @@ B:HIT:HURT(8d8):CONFUSE
 B:HIT:HURT(8d8):TERRIFY
 B:HIT:HURT(8d8):PARALYZE
 B:HIT:HURT(8d8):BLIND
-F:UNIQUE | MALE | AMBERITE | DROP_CORPSE | HAS_LITE_2 | HUMAN |
+F:UNIQUE | MALE | DROP_CORPSE | HAS_LITE_2 | HUMAN |
 F:FORCE_SLEEP | FORCE_MAXHP | SHAPECHANGER | CAN_SPEAK |
 F:ONLY_ITEM | DROP_1D2 | DROP_4D2 | DROP_GOOD | CAN_FLY | RES_CHAO |
 F:OPEN_DOOR | BASH_DOOR | ATTR_MULTI | RES_DISE | ATTR_ANY | RES_TELE
@@ -13086,7 +13086,7 @@ D:'Oh? None of us knew that Dad had locked you up.' (Corwin) heard
 D:(Dworkin) weeping. 'Yes,' he said after a long time. 'He didn't
 D:trust me.' 'Why not?' 'I told him I'd thought of a way to
 D:destroy Amber. I described it to him, and he locked me in.'"
-P:Copy:Amberite:Beastmaster
+P:Copy:Human:Beastmaster
 
 N:764:Uriel, Angel of Fire
 G:A:R
@@ -13328,7 +13328,7 @@ B:HIT:HURT(8d8):DISENCHANT
 B:HIT:HURT(8d8):DISENCHANT
 B:HIT:HURT(8d8):CONFUSE
 B:HIT:HURT(8d8):DRAIN_CHARGES
-F:UNIQUE | MALE | ATTR_MULTI | CAN_SPEAK | AMBERITE | ATTR_ANY | RES_TELE
+F:UNIQUE | MALE | ATTR_MULTI | CAN_SPEAK | ATTR_ANY | RES_TELE
 F:FORCE_SLEEP | FORCE_MAXHP | DROP_SKELETON | DROP_CORPSE | HAS_LITE_2 |
 F:ONLY_ITEM | DROP_2D2 | DROP_3D2 | DROP_4D2 | DROP_GOOD | HUMAN |
 F:SMART | OPEN_DOOR | BASH_DOOR |
@@ -13347,7 +13347,7 @@ D:like Bleys and (Corwin). (Corwin's) features, though smaller, his eyes,
 D:Bleys' hair, beardless. He wore a riding suit of green and sat atop a white
 D:horse... There was a quality of both strength and weakness, questing and
 D:abandonment about him."
-P:Copy:Amberite:Beastmaster
+P:Copy:Human:Beastmaster
 
 N:774:Shadowlord
 G:G:b
@@ -13477,7 +13477,7 @@ F:FRIENDS(3d3) |
 F:BASH_DOOR |
 F:ANIMAL | RES_CHAO | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -13696,7 +13696,7 @@ W:67:1:999:35000:0:0
 B:HIT:HURT(8d15)
 B:HIT:HURT(8d15)
 B:TOUCH:EAT_ITEM
-F:UNIQUE | MALE | CAN_SPEAK | AMBERITE | RES_TELE | DROP_CORPSE | HAS_LITE_2 |
+F:UNIQUE | MALE | CAN_SPEAK | RES_TELE | DROP_CORPSE | HAS_LITE_2 |
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | DROP_SKELETON | HUMAN | THIEF
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
 F:EVIL | RES_FIRE | RES_ELEC | SMART | REGENERATE | OPEN_DOOR | BASH_DOOR |
@@ -13704,14 +13704,14 @@ S:1_IN_3 |
 S:SCARE | BLIND | CONFUSE | TELE_SELF | BLINK | TELE_OTHER | TELE_TO
 S:TELE_LEVEL | BA_COLD | BA_FIRE | TRAPS | MIND_BLAST |
 S:S_MONSTER
-D:This cunning Amberite is the master of subtle ploys. "...a fiery bearded,
+D:This cunning Human is the master of subtle ploys. "...a fiery bearded,
 D:flame-crowned man, dressed all in red and orange, mainly of silk stuff,
 D:and he held a sword in his right hand and a glass of wine in his left,
 D:and the devil himself danced behind his eyes... His chin was light, but the
 D:beard covered it. His sword was inlaid with an elaborate filigree of a
 D:golden color. He wore two huge rings on his right hand and one on his
 D:left: an emerald, a ruby, and a sapphire, respectively."
-P:Copy:Amberite:Rogue
+P:Copy:Human:Rogue
 
 N:790:Great Wyrm of Many Colours
 G:D:v
@@ -13744,7 +13744,7 @@ B:HIT:HURT(6d15):POISON(2d15)
 B:HIT:HURT(6d15):POISON(2d15)
 B:TOUCH:LOSE_CHR
 B:TOUCH:LOSE_CON
-F:UNIQUE | FEMALE | CAN_SPEAK | AMBERITE | ONLY_ITEM | RES_CHAO | RES_TELE |
+F:UNIQUE | FEMALE | CAN_SPEAK | ONLY_ITEM | RES_CHAO | RES_TELE |
 F:DROP_CORPSE | DROP_SKELETON | HAS_LITE_2 | HUMAN |
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP |
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 |
@@ -13754,8 +13754,8 @@ S:SCARE | BLIND | CONFUSE | TELE_SELF | BLINK | BLINK_OTHER | TELE_OTHER | TELE_
 S:TRAPS | CAUSE_4 | BA_POISON | S_DEMON
 S:S_MONSTER | PSY_SPEAR
 D:She is beautiful and deadly. "...I have always been very fond of Fiona.
-D:She is certainly the loveliest, most civilized of (all Amberites)."
-P:Copy:Amberite:Mage
+D:She is certainly the loveliest, most civilized of (all Humans)."
+P:Copy:Human:Mage
 
 N:792:Tselakus, the Dreadlord
 G:G:R
@@ -13813,7 +13813,7 @@ W:69:1:999:36000:0:0
 B:HIT:HURT(9d15)
 B:HIT:HURT(9d15)
 B:HIT:HURT(1d30):LOSE_CON
-F:UNIQUE | MALE | CAN_SPEAK | AMBERITE | RES_TELE | DROP_SKELETON | HUMAN |
+F:UNIQUE | MALE | CAN_SPEAK | RES_TELE | DROP_SKELETON | HUMAN |
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | DROP_CORPSE
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
 F:HAS_LITE_2 |
@@ -13826,7 +13826,7 @@ D:Julian is at home in wild woodlands. He enjoys hunting a challenging
 D:prey: you. "Julian, dark hair hanging long, blue eyes containing neither
 D:passion nor compassion. He was dressed completely in scaled white armor,
 D:not silver or metallic-colored, but looking as if it had been enameled."
-P:Copy:Amberite:Ranger
+P:Copy:Human:Ranger
 
 N:795:Tiamat, Celestial Dragon of Evil
 G:D:v
@@ -13934,7 +13934,7 @@ B:HIT:HURT(9d15)
 B:HIT:HURT(9d15)
 B:INSULT:EAT_ITEM
 B:INSULT:EAT_GOLD
-F:UNIQUE | MALE | CAN_SPEAK | AMBERITE | RES_TELE | HAS_LITE_2 |
+F:UNIQUE | MALE | CAN_SPEAK | RES_TELE | HAS_LITE_2 |
 F:OPEN_DOOR | BASH_DOOR | DROP_CORPSE | DROP_SKELETON
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | HUMAN | THIEF
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
@@ -13943,14 +13943,14 @@ S:1_IN_4 |
 S:TELE_SELF | TELE_TO | SCARE | DARKNESS |
 S:S_DRAGON | TRAPS | BO_WATER | BO_NETHER | S_UNDEAD | S_DEMON |
 S:CONFUSE | BO_ACID | AMNESIA | MIND_BLAST | CAUSE_4
-D:Caine is perhaps the least reliable Amberite, always ready to ignore
+D:Caine is perhaps the least reliable Human, always ready to ignore
 D:his pacts and promises when it suits him. "...the swarthy, dark-eyed
 D:countenance of Caine, dressed all in satin that was black and green,
 D:wearing a dark three-cornered hat set at a rakish angle, and a green
 D:plume of feathers trailing down in the back. He was standing in the
 D:profile, one arm akimbo, and toes of his boots curled upwards, and he
 D:wore an emerald-studded dagger at his belt... He was dark."
-P:Copy:Amberite:Rogue
+P:Copy:Human:Rogue
 
 N:800:Master quylthulg
 G:Q:b
@@ -14099,7 +14099,7 @@ I:130:66d101:100:150:20:210
 W:74:1:999:36500:0:0
 B:HIT:SHATTER(15d15)
 B:HIT:SHATTER(15d15)
-F:UNIQUE | MALE | CAN_SPEAK | AMBERITE | RES_TELE | HAS_LITE_2 |
+F:UNIQUE | MALE | CAN_SPEAK | RES_TELE | HAS_LITE_2 |
 F:DROP_SKELETON | DROP_CORPSE | HUMAN |
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | KILL_WALL |
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
@@ -14108,7 +14108,7 @@ F:OPEN_DOOR | BASH_DOOR |
 S:1_IN_4 |
 S:HEAL | TELE_SELF | TELE_TO | SCARE | BLIND | S_MONSTER
 O:DROP_WARRIOR
-D:Gerard may not be quite as devious as the other Amberites, but
+D:Gerard may not be quite as devious as the other Humans, but
 D:he is certainly stronger than the rest of them put together. "...a big,
 D:powerful man... (He) resembled (Corwin) quite strongly, save that
 D:his jaw was heavier, and (Corwin) knew he was bigger than him, though
@@ -14117,7 +14117,7 @@ D:blue and gray clasped around the middle with a wide, black belt, and he
 D:stood laughing. About his neck, on a heavy cord, there hung a silver
 D:hunting horn. He wore a fringe beard and a light mustache. In his right
 D:hand he held a goblet of wine."
-P:Copy:Amberite:Mauler
+P:Copy:Human:Mauler
 P:Life:110
 
 N:808:Ungoliant, the Unlight
@@ -14212,7 +14212,7 @@ F:RES_LITE | RES_DARK | RES_SOUN | RES_CHAO | RES_NETH | RES_DISE |
 F:RES_WALL | RES_INER | RES_TIME | RES_GRAV | RES_PLAS | RES_NEXU | RES_SHAR |
 F:NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -14250,7 +14250,7 @@ W:76:1:999:35500:0:0
 B:HIT:HURT(10d15)
 B:HIT:HURT(10d15)
 B:HIT:HURT(10d15):EAT_ITEM
-F:UNIQUE | FIXED_UNIQUE | MALE | CAN_SPEAK | SMART | AMBERITE | RES_TELE | HAS_LITE_2 |
+F:UNIQUE | FIXED_UNIQUE | MALE | CAN_SPEAK | SMART | RES_TELE | HAS_LITE_2 |
 F:OPEN_DOOR | BASH_DOOR | DROP_CORPSE | DROP_SKELETON
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | HUMAN | THIEF
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
@@ -14271,7 +14271,7 @@ D:and his high cloak, collar round his head was lined with red and the
 D:trimmings of his sleeves matched it. His hands, thumbs hooked behind
 D:his belt, were terribly strong and prominent. A pair of black gloves
 D:jutted from his belt near his right tip."
-P:Copy:Amberite:Rogue
+P:Copy:Human:Rogue
 
 N:814:Yig, Father of Serpents
 G:R:L
@@ -14351,7 +14351,7 @@ F:ONLY_ITEM | DROP_1D2 | DROP_GREAT | DROP_GOOD |
 F:INVISIBLE | OPEN_DOOR | BASH_DOOR | CAN_FLY |
 F:EVIL | RES_NETH | RES_COLD | RES_POIS |
 F:RES_FIRE | NO_CONF | NO_SLEEP | NORSE2
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 S:1_IN_3 |
 S:CAUSE_3 | CAUSE_4 | HAND_DOOM | TELE_TO | PARALYZE |
 S:S_UNDEAD | S_HI_UNDEAD | S_HI_DRAGON | AMNESIA | SCARE | BLIND |
@@ -14420,7 +14420,7 @@ W:78:1:999:35500:0:0
 B:HIT:HURT(10d15)
 B:HIT:HURT(10d15)
 B:HIT:HURT(10d15):LOSE_CON
-F:UNIQUE | MALE | CAN_SPEAK | SMART | AMBERITE | RES_TELE | HAS_LITE_2 |
+F:UNIQUE | MALE | CAN_SPEAK | SMART | RES_TELE | HAS_LITE_2 |
 F:OPEN_DOOR | BASH_DOOR | DROP_CORPSE | DROP_SKELETON
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | HUMAN |
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
@@ -14432,14 +14432,14 @@ S:BA_FIRE(1d546+20) | BA_COLD(1d134+20) | BA_WATER(1d156+50)
 S:TRAPS | TELE_OTHER | HEAL | BRAIN_SMASH | BA_NETHER(10d10+206)
 S:AMNESIA | BO_NETHER(5d5+186) | CAUSE_4 | DARKNESS
 S:BO_PLASMA(8d7+127) | S_ANGEL | PSY_SPEAR(1d156+150)
-D:Corwin is one of the most feared and respected Amberites; his skill
+D:Corwin is one of the most feared and respected Humans; his skill
 D:and cunning are well known. "Green eyes, black hair, dressed in black
 D:and silver, yes. (Corwin) had on a cloak and it was slightly furled
 D:as by a wind. (He) had on black boots, like Eric's, and (he) too bore a
 D:blade, only (his) was heavier, though not quite as long as (Eric's).
 D:(He) had (his) gloves on and they were silver and scaled. The clasp
 D:at (his) neck was cast in the form of a silver rose."
-P:Copy:Amberite:Blood-Knight
+P:Copy:Human:Blood-Knight
 
 N:821:The Emperor Quylthulg
 G:Q:y
@@ -14515,13 +14515,13 @@ B:HIT:HURT(15d15)
 B:HIT:HURT(15d15)
 B:HIT:HURT(15d15)
 B:HIT:HURT(15d15)
-F:UNIQUE | MALE | CAN_SPEAK | SMART | AMBERITE | RES_TELE | HAS_LITE_2 |
+F:UNIQUE | MALE | CAN_SPEAK | SMART | HUMAN | RES_TELE | HAS_LITE_2 |
 F:OPEN_DOOR | BASH_DOOR |
 F:FORCE_SLEEP | FORCE_MAXHP | NO_CONF | NO_SLEEP | HUMAN |
 F:DROP_4D2 | DROP_1D2 | DROP_GOOD | DROP_60 | DROP_90 | ONLY_ITEM |
 F:EVIL | RES_COLD | RES_POIS | RES_ACID | RES_ELEC | RES_FIRE | REGENERATE
 F:DROP_CORPSE | DROP_SKELETON | POS_GAIN_AC
-P:Copy:Amberite:Paladin
+P:Copy:Human:Paladin
 P:Life:105
 P:Speed:+10
 P:Skills:0:0:5:0:0:0:80:0
@@ -15369,7 +15369,7 @@ F:ONLY_ITEM | DROP_2D2 | DROP_3D2 | DROP_4D2 | DROP_GOOD | DROP_GREAT |
 F:SMART | OPEN_DOOR | BASH_DOOR | MOVE_BODY | REGENERATE |
 F:EVIL | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS | RES_DARK |
 F:NO_CONF | NO_SLEEP | RES_TELE |
-P:Copy:Amberite:Sorcerer
+P:Copy:Human:Sorcerer
 P:Life:150
 P:Speed:+10
 S:1_IN_2 | BO_ICE(6d8+150) | BO_MANA | BO_PLASMA(8d7+160) |
@@ -15426,7 +15426,7 @@ B:HIT:HURT(12d12):DRAIN_CHARGES
 B:HIT:HURT(12d12):BLIND
 B:TOUCH:DRAIN_MANA(10d8)
 F:UNIQUE | FIXED_UNIQUE | MALE | CAN_SPEAK | DROP_CORPSE | HAS_LITE_2 |
-F:ATTR_MULTI | AMBERITE | RES_TELE
+F:ATTR_MULTI | HUMAN | RES_TELE
 F:FORCE_SLEEP | FORCE_MAXHP | FORCE_DEPTH | HUMAN |
 F:ONLY_ITEM | DROP_2D2 | DROP_3D2 | DROP_4D2 | DROP_GOOD | DROP_GREAT |
 F:REFLECTING | AURA_FIRE | AURA_ELEC
@@ -15440,13 +15440,13 @@ S:TELE_TO | CONFUSE | BO_MANA | BRAIN_SMASH |
 S:CAUSE_4 | TELE_LEVEL | TELE_OTHER |
 S:AMNESIA | DARKNESS | MANA_STORM | S_HI_DRAGON | S_HI_UNDEAD |
 S:S_AMBERITE | S_CYBER | HAND_DOOM | DISPEL_MAGIC | ANTI_MAGIC |
-D:Oberon, the father or grandfather of most Amberites, is as powerful
+D:Oberon, the father or grandfather of most Humans, is as powerful
 D:as ever. He is afraid that you will upset the balance and will not
 D:let you harm the Serpent of Chaos. "Oberon, Lord of Amber, stood before
 D:me in his green and his gold. High, wide and thick, his beard black and
 D:shot with silver, his hair the same. Green rings in gold settings and
 D:a blade of golden color."
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 P:Stats:2:0:0:2:2:2
 P:Life:110
 
@@ -15629,7 +15629,7 @@ I:110:8d5:20:13:40:50
 W:8:2:50:25:0:0
 F:NEVER_BLOW | RAND_25 | ANIMAL | WILD_WOOD |
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Culverin
 S:1_IN_1 | SHOOT(4d6)
 D:A many legged scuttling thing, it spits pebbles with deadly force.
@@ -15811,7 +15811,7 @@ F:RAND_50 | RAND_25 | CAN_SWIM |
 F:STUPID | WEIRD_MIND | MULTIPLY | BASH_DOOR |
 F:ANIMAL | HURT_LITE | NO_FEAR
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Worm
 S:MULTIPLY
 D:A seething mass of thick, glowing worms.
@@ -16016,7 +16016,7 @@ F:FRIENDS(3d3) | SELF_LITE_1 |
 F:OPEN_DOOR | BASH_DOOR |
 F:ANIMAL | NO_CONF | NO_SLEEP
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -16387,7 +16387,7 @@ W:15:2:50:50:0:0
 F:NEVER_BLOW | NEVER_MOVE | NO_SLEEP | NO_FEAR | NO_CONF | CAN_FLY
 F:RES_COLD | RES_FIRE | RES_POIS | RES_ACID | ONLY_ITEM | DROP_60 | NONLIVING
 F:POS_GAIN_AC | NASTY_GLYPH |
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Orb
 S:1_IN_1
 S:MISSILE
@@ -16402,7 +16402,7 @@ F:NEVER_BLOW | ATTR_MULTI | AQUATIC | INVISIBLE | NO_CONF | UNDEAD |
 F:RES_WATE | RES_NETH | RES_TIME |
 F:EVIL
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Fish
 S:FREQ_10 | BR_NETHER | BR_DISENCHANT | BR_TIME | BR_NEXUS | BR_POISON
 D:A devilfish brought back from the dead.
@@ -16496,7 +16496,7 @@ W:12:4:50:60:0:0
 F:NEVER_BLOW | ATTR_MULTI | AQUATIC | NO_CONF |
 F:RES_WATE | RES_CHAO | RES_DARK | RES_LITE | RES_SOUN | RES_TIME
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Fish
 S:FREQ_5 | BR_CHAOS | BR_DARK | BR_LITE | BR_SOUND | BR_DISENCHANT | BR_TIME
 D:A disgusting fish, it has a large gaping mouth and a small lantern dangling
@@ -16555,7 +16555,7 @@ F:NONLIVING | RES_ACID | RES_ELEC | RES_FIRE | RES_COLD | RES_POIS |
 F:RES_LITE | RES_DARK | RES_NETH | RES_WATE | RES_PLAS | RES_SHAR | RES_SOUN |
 F:RES_CHAO | RES_DISE | RES_WALL | RES_INER | RES_TIME | RES_GRAV | RES_TELE |
 F:NO_FEAR | NO_STUN | NO_CONF | NO_SLEEP | CAN_FLY |
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Body:Eye2
 S:1_IN_3 |
 S:PARALYZE | BLIND | CONFUSE | SCARE | SLOW
@@ -16570,7 +16570,7 @@ B:BITE:ELEC(1d4)
 F:ONLY_GOLD | DROP_1D2 | RES_ELEC | ANIMAL | AURA_ELEC |
 F:SELF_LITE_1 |
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Scrawny
 S:1_IN_5 |
 S:BR_ELEC | BO_ELEC
@@ -17012,7 +17012,7 @@ B:CRUSH:HURT(30d2):HURT(30d2, 20%)
 F:UNIQUE | DROP_CORPSE | FORCE_MAXHP | CAN_SPEAK | HUMAN | MALE |
 F:EVIL | ONLY_ITEM | DROP_1D2 | DROP_60 | DROP_GOOD |
 F:NO_SLEEP | NO_CONF | BASH_DOOR
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Speed:-1
 
 N:948:Rich, the Thief
@@ -17044,7 +17044,7 @@ F:ONLY_ITEM | DROP_3D2 | DROP_2D2 | DROP_GOOD | HAS_LITE_2 |
 F:RES_FIRE | RES_COLD | RES_ELEC | RES_ACID | RES_POIS |
 F:RES_WATE | RES_NETH | RES_DISE | HUMAN |
 F:NO_SLEEP | NO_CONF | OPEN_DOOR | CAN_SWIM | REGENERATE |
-P:Copy:Amberite:Paladin
+P:Copy:Human:Paladin
 S:1_IN_5 |
 S:BO_MANA | BA_FIRE | BA_COLD | BA_ELEC | BA_ACID | BO_ICE | BO_PLASMA |
 S:BO_WATER | BA_WATER | PSY_SPEAR | CAUSE_3 | CAUSE_4 |
@@ -17060,7 +17060,7 @@ B:HIT:HURT(2d4)
 B:HIT:HURT(2d4)
 F:FORCE_SLEEP | RAND_50 | ANIMAL |
 F:DROP_CORPSE
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Body:Reptile
 S:1_IN_2 | SHOOT(4d6)
 D:A large turtle creature walking on two legs,
@@ -17092,7 +17092,7 @@ F:FRIENDS(3d3) |
 F:OPEN_DOOR | BASH_DOOR |
 F:ANIMAL | NO_CONF | NO_SLEEP
 F:POS_GAIN_AC | 
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -17137,7 +17137,7 @@ B:KICK:HURT(1d3)
 F:WILD_ONLY | WILD_TOWN | RAND_25 |
 F:ANIMAL | RIDING
 F:DROP_SKELETON | DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Horse
 D:This pitiful horse has not been well fed. It walks unsteadily.
 
@@ -17640,7 +17640,7 @@ F:REFLECTING | DROP_1D2 | DROP_2D2 | RES_DISE | ANIMAL |
 F:REGENERATE | RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS |
 F:NO_CONF | NO_SLEEP | RES_TELE | CAN_SWIM | RIDING
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Body:Unicorn
 
 N:986:Nekomata
@@ -17652,7 +17652,7 @@ B:HIT:HURT(2d5)
 F:MALE | EVIL | FORCE_SLEEP | DROP_1D2 | ANIMAL |
 F:SMART | OPEN_DOOR | BASH_DOOR |
 F:DROP_SKELETON | DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Body:Hound
 S:1_IN_3 |
 S:SCARE | CAUSE_2 | S_MONSTER(1d1)
@@ -17669,7 +17669,7 @@ F:REFLECTING | DROP_1D2 | DROP_3D2 | ANIMAL | FORCE_MAXHP | FORCE_SLEEP |
 F:REGENERATE | RES_FIRE | RES_COLD |
 F:NO_CONF | NO_SLEEP | RES_TELE | RIDING |
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Body:Hound
 S:FREQ_35
 S:S_MONSTER | CAUSE_3 | CAUSE_4 | CONFUSE | BRAIN_SMASH | DRAIN_MANA | SCARE |
@@ -17727,7 +17727,7 @@ B:KICK:HURT(4d10)
 B:KICK:HURT(4d10)
 F:DROP_2D2 | ANIMAL | NO_SLEEP | CAN_FLY | RIDING
 F:DROP_CORPSE | POS_GAIN_AC |
-P:Copy:Kutar:Warrior
+P:Copy:Kobold:Warrior
 P:Body:Horse
 
 N:991:Sleipnir, the Odin's Steed
@@ -18009,7 +18009,7 @@ F:RAND_50 | RAND_25 | RES_DISE | RES_POIS |
 F:MULTIPLY | WEIRD_MIND | BASH_DOOR | TAKE_ITEM
 F:ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:60
 P:Body:Scrawny
 S:MULTIPLY
@@ -18168,7 +18168,7 @@ B:EXPLODE:DAM(1d2)
 F:RAND_50 | CAN_FLY |
 F:WEIRD_MIND | ANIMAL
 F:POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:50
 P:Body:Scrawny
 
@@ -18213,7 +18213,7 @@ B:HIT:HURT(3d4)
 B:HIT:HURT(3d4):EAT_FOOD
 F:DROP_60 | OPEN_DOOR | BASH_DOOR | DROP_CORPSE |
 F:WILD_WOOD
-P:Copy:Kutar:Tourist
+P:Copy:Kobold:Tourist
 D:It is a biped living thing like the bear.
 D:It pounces on you expressionlessly.
 
@@ -19311,7 +19311,7 @@ F:FORCE_SLEEP | OPEN_DOOR | BASH_DOOR | ANIMAL | RES_DISI |
 F:RES_TIME | NO_CONF | NO_SLEEP | FORCE_MAXHP | KILL_WALL
 F:AURA_FEAR | NO_FEAR
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -20307,7 +20307,7 @@ S:1_IN_4 |
 S:TELE_SELF | SCARE | BLIND | CONFUSE |
 S:BO_COLD | BO_MANA | BO_ICE | BA_COLD | BR_COLD |
 S:S_KIN
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He is the son of the lord of Ashihara and resists Amaterasu's conquest.
 D:He is brave and likes conflicts.
 
@@ -20329,7 +20329,7 @@ S:1_IN_2 |
 S:BLINK | TELE_SELF | TELE_OTHER | TELE_LEVEL |
 S:HASTE | SLOW | SCARE | BLIND |
 S:CAUSE_4 | BA_ACID | BA_WATER |
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He is the oracle of the country Ashihara, and he is the son of
 D:the lord of Ashihara. He do not like conflicts.
 
@@ -20351,7 +20351,7 @@ S:TELE_SELF | TELE_OTHER | TELE_TO | TRAPS |
 S:SCARE | CONFUSE | BLIND |
 S:BO_FIRE | BA_FIRE | BA_ELEC | BA_WATER |
 S:S_MONSTER
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He obtained the country Ashihara defeating the brothers.
 D:He and his wife cheated Susanoo to get his power.
 
@@ -20374,7 +20374,7 @@ S:BLINK | TELE_SELF | TELE_OTHER | SCARE | CONFUSE | BLIND |
 S:DRAIN_MANA | BRAIN_SMASH | CAUSE_3 | CAUSE_4 |
 S:BO_MANA | BA_WATER | BA_CHAOS |
 S:HEAL | S_ANT | S_SPIDER | S_HOUND | S_KIN |
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He is the smartest spirit of the Takamagahara.
 D:His knowledge is wider than the land, his intellects are higher than mountains,
 D:and his consideration is deeper than seas.
@@ -20396,7 +20396,7 @@ F:DROP_CORPSE | DROP_SKELETON
 S:1_IN_5 |
 S:TELE_SELF | SCARE | CONFUSE | BLIND |
 S:BO_ELEC | BO_MANA | BA_ELEC | BR_ELEC | BR_MANA |
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He is the spirit of a thunder or swords.
 D:He is very brave and dauntless.
 
@@ -20421,7 +20421,7 @@ S:SCARE | BLIND | CONFUSE | MIND_BLAST |
 S:CAUSE_3 | CAUSE_4 | BO_ACID | BO_NETHER |
 S:BA_ELEC | BA_POIS | BA_NETHER | BA_DARK |
 S:S_UNDEAD | S_HI_UNDEAD | S_SPIDER
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:She was a beautiful spirit before, but she is a terrible spirit of
 D:the hell now. Fear its anger!
 
@@ -20446,7 +20446,7 @@ S:SCARE | BLIND | DRAIN_MANA |
 S:CAUSE_3 | CAUSE_4 | BO_ACID | BO_WATER |
 S:BA_ACID | BA_WATER | BA_CHAOS | BA_LITE |
 S:S_MONSTER | S_ANGEL | S_HI_DRAGON
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He and his wife Izanami created many islands and gave birth to many spirits.
 D:His power may not have become weak yet.
 
@@ -20467,7 +20467,7 @@ F:REGENERATE | HAS_LITE_2
 F:DROP_CORPSE | DROP_SKELETON
 S:1_IN_4 |
 S:HEAL | TELE_SELF | TELE_TO | SCARE | BLIND | S_MONSTER
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:This child of Izanagi is very impatient.
 D:He does not obey his father's instruction for lording the sea.
 
@@ -20492,7 +20492,7 @@ S:SCARE | CONFUSE | PARALYZE | BRAIN_SMASH | DRAIN_MANA |
 S:CAUSE_3 | CAUSE_4 | BO_COLD | BO_ICE |
 S:BA_COLD | BA_NETHER | BA_DARK |
 S:S_ANGEL | S_HI_UNDEAD | S_KIN
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:He is one of the 3 children of Izanagi who lords the country of the night.
 D:There is no rumor that he get along well with the his elder sister Amaterasu.
 
@@ -20517,7 +20517,7 @@ S:TELE_SELF | TELE_TO | TELE_OTHER | TELE_LEVEL |
 S:CONFUSE | BLIND | DRAIN_MANA |
 S:CAUSE_4 | BO_MANA | BO_PLASMA | BA_FIRE | BA_LITE |
 S:HEAL | S_MONSTER | S_ANGEL | S_HI_DRAGON
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 D:She is the spirit of the sun that lords Takamagahara that is the country
 D:of heaven. Her brightness lights up the world.
 D:She and her children plot to conquest of countries of the ground.
@@ -20588,7 +20588,7 @@ F:NO_SLEEP | NO_CONF | WILD_WOOD | NO_QUEST | RAND_50
 F:RES_LITE | RES_POIS
 S:FREQ_15
 S:CONFUSE | PARALYZE | BLIND | CAUSE_1 | DARKNESS | SCARE
-P:Copy:Snotling:Chaos-Warrior
+P:Copy:Yeek:Chaos-Warrior
 P:Life:100
 D:A bundle of sticks with a pumpkin for a head is grinning madly as it
 D:dances gracelessly toward you.
@@ -20895,7 +20895,7 @@ F:ONLY_ITEM | DROP_1D2 | DROP_2D2 | DROP_GREAT | DROP_GOOD |
 F:OPEN_DOOR | BASH_DOOR |
 F:EVIL | NO_CONF | NO_SLEEP |
 F:DROP_CORPSE | DROP_SKELETON
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 S:1_IN_3 |
 S:WORLD | S_MONSTER | S_UNIQUE | S_AMBERITE |
 S:SCARE | PARALYZE | BLIND | CONFUSE | TELE_SELF | HEAL | HASTE |
@@ -21578,7 +21578,7 @@ F:FORCE_SLEEP | FORCE_MAXHP | SELF_DARK_1 | SELF_DARK_2 | AURA_FEAR |
 F:ONLY_ITEM | DROP_2D2 | DROP_3D2 | DROP_GOOD | EMPTY_MIND | UNIQUE |
 F:OPEN_DOOR | BASH_DOOR | MOVE_BODY | RES_POIS | RES_DARK | NO_CONF |
 F:COLD_BLOOD |
-P:Copy:Kutar:Mauler
+P:Copy:Kobold:Mauler
 P:Body:Bear
 S:1_IN_5 |
 S:DARKNESS | BLIND | CONFUSE | SCARE | TELE_TO | BR_DARK
@@ -22189,7 +22189,7 @@ F:DROP_SKELETON | DROP_CORPSE | NO_STUN | ONLY_ITEM | FIXED_UNIQUE
 F:RES_DARK
 S:FREQ_50
 S:BR_GRAVITY | BR_NEXUS | BR_DARK | BR_FORCE | BLINK | HEAL
-P:Copy:Kutar:Warrior
+P:Copy:Kobold:Warrior
 P:Body:Hound
 D:Basement Cat is watching you die.
 
@@ -22332,7 +22332,7 @@ F:ONLY_ITEM
 S:FREQ_66
 S:BLINK | BLIND | SLOW | DARKNESS | CONFUSE | SCARE | TRAPS | TELE_SELF
 S:JMP_DARK(2d4)
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Body:Hound
 D:All you see is an evil grin... and then even that vanishes.
 
@@ -22386,7 +22386,7 @@ B:CLAW:COLD(2d10):CUT(2d8, 55%)
 F:REFLECTING | DROP_4D2 | ANIMAL | FORCE_SLEEP | WILD_SNOW |
 F:REGENERATE | IM_COLD | HURT_FIRE | NO_CONF | NO_SLEEP | AURA_COLD
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Mauler
+P:Copy:Kobold:Mauler
 P:Body:Hound
 S:1_IN_5 |
 S:BO_ICE(1d192+86) | TELE_TO | BA_COLD
@@ -22486,7 +22486,7 @@ F:ONLY_ITEM | DROP_1D2 | DROP_4D2 | DROP_GOOD | DROP_GREAT |
 F:NO_SLEEP | NO_CONF | NO_STUN | RES_LITE | RES_DARK |
 F:RES_POIS | RES_COLD | RES_FIRE | EGYPTIAN
 F:DROP_CORPSE |
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 S:1_IN_3
 S:BR_LITE | BR_DARK | BA_LITE | BA_DARK | HAND_DOOM |
 S:TELE_SELF | TELE_OTHER | HEAL | DISPEL_MAGIC | ANTI_MAGIC |
@@ -22906,7 +22906,7 @@ F:OPEN_DOOR | BASH_DOOR | NO_CONF | NO_SLEEP | INVISIBLE |
 F:SMART | HUMAN | REFLECTING | REGENERATE |
 F:RES_FIRE | RES_ACID | RES_POIS |
 F:DROP_CORPSE | DROP_SKELETON |
-P:Copy:Amberite:High-Mage
+P:Copy:Human:High-Mage
 S:1_IN_2 |
 S:BRAIN_SMASH | BO_MANA | HEAL | HASTE | BO_WATER | SHRIEK |
 S:S_MONSTER | BO_PLASMA | BO_NETHER(10d10+57) | BO_ICE(10d10+57) |
@@ -22945,7 +22945,7 @@ F:MOVE_BODY | REGENERATE | CAN_FLY | DROP_3D2 | DROP_GOOD | DROP_GREAT |
 F:SMART | OPEN_DOOR | BASH_DOOR | HAS_LITE_2 | RES_TELE | NO_CONF | NO_FEAR |
 F:REFLECTING | POS_SEE_INVIS | RES_INER | RES_TIME | RES_PLAS | NO_QUEST |
 F:EGYPTIAN
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 P:Stats:0:0:4:0:0:4
 S:FREQ_37 |
 S:MANA_STORM(10d10+352) | BA_LITE | HASTE | HEAL | TELE_TO |
@@ -22971,7 +22971,7 @@ F:RES_ELEC | RES_FIRE | FORCE_MAXHP | FORCE_SLEEP | REGENERATE | CAN_SWIM |
 F:REFLECTING | DROP_3D2 | DROP_GOOD | DROP_GREAT | SMART | OPEN_DOOR |
 F:SELF_DARK_2 | RES_TELE | NO_CONF | NO_STUN | RES_SHAR | RES_SOUN | RES_WALL
 F:POS_SEE_INVIS | POS_TELEPATHY | EGYPTIAN | NO_QUEST
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 P:Stats:0:0:3:0:0:3
 S:1_IN_3 |
 S:BA_DARK | HASTE | HEAL | TELE_TO | PSY_SPEAR(1d158+150) | BO_MANA | BR_FIRE
@@ -23020,7 +23020,7 @@ F:NO_CONF | NO_FEAR | RES_CHAO | RES_DISE | RES_SOUN | RES_PLAS | RES_SHAR
 F:RES_LITE | RES_WALL | EGYPTIAN | ONLY_ITEM | DROP_4D2 | DROP_GREAT | SMART
 F:ATTR_MULTI | SHAPECHANGER | NO_QUEST | OPEN_DOOR | BASH_DOOR | NO_STUN |
 F:INVISIBLE | POS_GAIN_AC | POS_TELEPATHY | POS_SEE_INVIS
-P:Copy:Amberite:Warrior-Mage
+P:Copy:Human:Warrior-Mage
 S:1_IN_3
 S:BR_FIRE | BR_PLASMA | BR_STORM | S_PANTHEON | BR_FORCE | BR_GRAVITY |
 S:BRAIN_SMASH | DRAIN_MANA | BR_LITE | BA_LITE | BR_CONFUSION | BR_INERTIA |
@@ -23091,7 +23091,7 @@ F:BASH_DOOR | WILD_GRASS | ANIMAL | EGYPTIAN2 | RES_CHAO | RANGED_MELEE
 F:RES_POIS | FRIENDS(2d5) | DROP_SKELETON | DROP_CORPSE | POS_GAIN_AC
 F:FORCE_SLEEP | NO_CONF | NO_SLEEP | RES_SOUN | RES_SHAR | POS_TELEPATHY
 F:RES_FIRE | RIDING
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Body:Hound
 D:A fierce feline creature with a long, serpentine neck, the serpopard moves
 D:at blinding speed; its venomous teeth bite into you before you've noticed
@@ -23130,7 +23130,7 @@ F:RES_ELEC | RES_FIRE | FORCE_MAXHP | FORCE_SLEEP | REGENERATE | CAN_FLY |
 F:DROP_3D2 | DROP_GOOD | DROP_GREAT | SMART | OPEN_DOOR | RES_TELE | GOOD |
 F:NO_CONF | NO_SLEEP | RES_LITE | POS_SEE_INVIS | POS_TELEPATHY | EGYPTIAN
 F:NO_QUEST | RES_WATE
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 P:Stats:0:0:3:0:0:3
 S:FREQ_37 |
 S:BR_ELEC | BR_STORM | S_MONSTER(1d3) | ANIM_DEAD | S_ANIMAL | TELE_TO |
@@ -23167,7 +23167,7 @@ W:2:2:12:3:0:0
 B:TOUCH:TERRIFY(1d1):TERRIFY(25%)
 F:ANIMAL | WEIRD_MIND | CAN_FLY | RAND_25 | WILD_WOOD | WILD_SWAMP
 F:POS_GAIN_AC
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:A nocturnal lepidopteran with a thick, furry body the size of a small
@@ -23186,7 +23186,7 @@ F:DROP_3D2 | DROP_2D2 | DROP_GOOD | MOVE_BODY | RES_CHAO | RES_POIS |
 F:IM_FIRE | RES_ELEC | RES_SOUN | ESCORT | RES_TIME | RES_NETH | SELF_LITE_1 |
 F:NO_SLEEP | NO_CONF | NO_FEAR | OPEN_DOOR | CAN_FLY | REGENERATE |
 F:POS_HOLD_LIFE | POS_SEE_INVIS | POS_GAIN_AC
-P:Copy:Amberite:Chaos-Warrior
+P:Copy:Human:Chaos-Warrior
 S:FREQ_35 |
 S:ROCKET(400) | DISPEL_MAGIC | BR_NUKE | BO_PLASMA(8d7+119) | PSY_SPEAR |
 S:CONFUSE | SCARE | S_DEMON | S_MONSTER | HEAL | SHRIEK | BR_CONFUSION |
@@ -23286,7 +23286,7 @@ I:115:7d8:15:20:0:10
 W:19:3:44:64:0:0
 F:RES_LITE | EMPTY_MIND | CAN_FLY | NONLIVING | SELF_LITE_1 | NEVER_BLOW |
 F:NO_CONF | RAND_50 | ATTR_MULTI | POS_GAIN_AC
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Body:Wisp
 S:FREQ_75 | JMP_LIGHT(5d5)
 D:Whatever you do... don't just relax and watch the blinking light.
@@ -23842,7 +23842,7 @@ B:STING:POISON(2d25):LOSE_CON(10%)
 B:STING:POISON(2d25):DISEASE(10%)
 A:POISON(2d15)
 F:IM_POIS | RES_WATE | AQUATIC | ANIMAL | DUNGEON_35 | FRIENDS(1d5, 20%)
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Body:Wisp
 D:These little jellyfish have deadlier venom than any other creature of the
 D:Ozmanian billabongs; but luckily they are fragile and easily disposed of.
@@ -23916,7 +23916,7 @@ F:WEIRD_MIND | BASH_DOOR | WILD_ALL | FRIENDS(1d6, 30%)
 F:DUNGEON_35 | ANIMAL | RES_POIS
 F:DROP_SKELETON | DROP_CORPSE | POS_GAIN_AC |
 S:DETECT_MONSTERS
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Spider
 D:A relatively harmless yet annoying arachnid.
 
@@ -23942,7 +23942,7 @@ B:BITE:HURT(2d3):CUT(2d3)
 B:KICK:HURT(7d1):STUN(2d3, 25%)
 F:BASH_DOOR | WILD_GRASS | WILD_WASTE | DUNGEON_35 | ANIMAL | FRIENDS(2d5, 75%)
 F:RAND_25 | DROP_60 | DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Puppy
 S:1_IN_8
 S:BLINK
@@ -23958,7 +23958,7 @@ B:KICK:HURT(11d1):CUT(3d3)
 B:KICK:HURT(11d1):STUN(3d3, 50%)
 F:BASH_DOOR | WILD_GRASS | WILD_WASTE | DUNGEON_35 | ANIMAL | FRIENDS(2d4, 60%)
 F:RAND_25 | DROP_90 | DROP_60 | DROP_CORPSE | POS_GAIN_AC | RES_FIRE
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Hound
 S:1_IN_4
 S:BLINK
@@ -24050,7 +24050,7 @@ B:BITE:HURT(1d5)
 B:STING:HURT(1d5):POISON(1d5)
 F:RAND_25 | KILL_BODY | DROP_CORPSE | FRIENDS(3d3)
 F:WEIRD_MIND | BASH_DOOR | DUNGEON_35 | ANIMAL | WILD_WOOD
-P:Copy:Snotling:Warrior
+P:Copy:Yeek:Warrior
 P:Life:80
 P:Body:Ant
 S:1_IN_4 |
@@ -24081,7 +24081,7 @@ F:RES_POIS | RES_FIRE | RES_WATE | CAN_SWIM | ANIMAL | FORCE_SLEEP |
 F:DROP_SKELETON | DROP_CORPSE | RAND_25 | DUNGEON_35
 S:1_IN_8 |
 S:SHRIEK
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Body:Puppy
 D:An exceedingly strange, vaguely mammalian being, created by some
 D:inexperienced maintainer who had yet to grasp the principles of monster
@@ -24143,7 +24143,7 @@ B:BITE:HURT(1d5)
 B:TOUCH:LOSE_CON(20%):POISON(1d4, 20%)
 F:RAND_50 | WILD_SHORE | WILD_SWAMP | RES_POIS |
 F:DROP_CORPSE | ANIMAL | MULTIPLY | DUNGEON_35
-P:Copy:Snotling:Tourist
+P:Copy:Yeek:Tourist
 P:Life:50
 P:Body:Scrawny
 D:The skin of this large toad glistens with poison. You feel sick just
@@ -24368,7 +24368,7 @@ F:BASH_DOOR | RAND_50 |
 F:ANIMAL | NO_CONF | NO_SLEEP |
 F:WILD_WOOD |
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Kutar:Rogue
+P:Copy:Kobold:Rogue
 P:Skills:0:-7:0:0:0:0:0:0
 P:ExtraSkills:0:-4:0:0:0:0:0:0
 P:SpellStat:Dex
@@ -24389,7 +24389,7 @@ F:RES_LITE | RES_ELEC | RES_COLD | RES_ACID | FORCE_MAXHP | FORCE_SLEEP |
 F:MOVE_BODY | REGENERATE | CAN_FLY | DROP_3D2 | DROP_GOOD | DROP_GREAT |
 F:SMART | OPEN_DOOR | BASH_DOOR | HAS_LITE_2 | RES_GRAV | NO_CONF | NO_FEAR |
 F:POS_SEE_INVIS | RES_INER | NO_QUEST | NORSE
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 P:Stats:0:0:4:0:0:0
 S:FREQ_45 |
 S:BA_LITE | HEAL(720) | TELE_TO | PSY_SPEAR(1d170+150) | ANIM_DEAD |
@@ -24457,7 +24457,7 @@ F:FORCE_SLEEP | FORCE_MAXHP | ONLY_ITEM | DROP_2D2 | NORSE2
 F:OPEN_DOOR | BASH_DOOR | RES_DARK | RES_GRAV | RES_COLD |
 F:RES_ELEC | NO_CONF | NO_SLEEP | NO_FEAR | DROP_CORPSE
 F:POS_TELEPATHY | POS_SEE_INVIS | POS_GAIN_AC
-P:Copy:Amberite:Warrior
+P:Copy:Human:Warrior
 P:Stats:2:0:0:0:0:2
 S:1_IN_5
 S:TELE_TO | SCARE | ANIM_DEAD
@@ -24514,7 +24514,7 @@ F:RES_LITE | RES_COLD | RES_ACID | RES_FIRE | FORCE_MAXHP | FORCE_SLEEP |
 F:MOVE_BODY | REGENERATE | CAN_FLY | DROP_3D2 | DROP_GOOD | DROP_GREAT |
 F:OPEN_DOOR | BASH_DOOR | HAS_LITE_2 | NO_CONF | RES_TELE | TAKE_ITEM |
 F:POS_SEE_INVIS | NO_QUEST | NORSE
-P:Copy:Amberite:Ninja-Lawyer
+P:Copy:Human:Ninja-Lawyer
 S:1_IN_3 |
 S:BA_LITE | SHRIEK | S_PANTHEON | BA_ACID(1d462+30) | BA_COLD(1d385+25) |
 S:PSY_SPEAR(1d154+150) | S_ANIMAL | BA_WATER | DRAIN_MANA | DETECT_MONSTERS
@@ -24607,7 +24607,7 @@ F:RES_GRAV | NO_CONF | NO_STUN | DROP_3D2 | DROP_GOOD | DROP_GREAT |
 F:DROP_CORPSE | RES_WATE | REGENERATE | POS_TELEPATHY | NORSE | NO_QUEST
 F:SMART | OPEN_DOOR | SELF_LITE_2 | CAN_FLY | RES_LITE | RES_DARK
 F:TAKE_ITEM |
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 O:DROP_PRIEST
 S:FREQ_42 |
 S:PSY_SPEAR(1d166+150) | HEAL(600) | ANTI_MAGIC | DISPEL_MAGIC | S_MONSTER |
@@ -24632,7 +24632,7 @@ F:FORCE_MAXHP | FORCE_SLEEP | MOVE_BODY | REGENERATE | CAN_FLY | DROP_2D2 |
 F:DROP_3D2 | DROP_GOOD | DROP_GREAT | SMART | OPEN_DOOR | BASH_DOOR |
 F:HAS_LITE_2 | RES_WATE | NO_CONF | NO_FEAR | NO_STUN | POS_SEE_INVIS |
 F:NO_QUEST | NORSE
-P:Copy:Amberite:Warrior-Mage
+P:Copy:Human:Warrior-Mage
 S:FREQ_40 |
 S:BR_ACID | BR_STORM | HEAL(600) | TELE_TO | PSY_SPEAR(1d168+150) |
 S:BA_WATER | BA_ACID(1d484+84) | BO_ICE(1d168+50)
@@ -24654,7 +24654,7 @@ F:RES_COLD | RES_ELEC | RES_ACID | RES_NEXU | RES_TIME | RES_DISE |
 F:NO_CONF | DROP_3D2 | DROP_GOOD | DROP_GREAT | TAKE_ITEM |
 F:DROP_CORPSE | REGENERATE | POS_TELEPATHY | NORSE | NO_QUEST
 F:SMART | OPEN_DOOR | SELF_LITE_2 | CAN_FLY |
-P:Copy:Amberite:Priest
+P:Copy:Human:Priest
 S:1_IN_4 |
 S:INVULN | MANA_STORM | S_PANTHEON | TELE_TO | BLINK_OTHER | DISPEL_MAGIC |
 S:CAUSE_4
@@ -24992,7 +24992,7 @@ F:DROP_GREAT | FORCE_SLEEP | RES_ACID | RES_ELEC | RES_FIRE | RES_COLD |
 F:RES_NETH | RES_DISI | HINDU | WILD_WOOD | REGENERATE | NO_CONF | NO_STUN |
 F:OPEN_DOOR | BASH_DOOR | POS_SEE_INVIS | POS_HOLD_LIFE | DROP_CORPSE
 F:CAN_SWIM | TAKE_ITEM | MOVE_BODY
-P:Copy:Amberite:Ranger
+P:Copy:Human:Ranger
 O:DROP_ARCHER
 S:1_IN_2 |
 S:SHOOT(400) | S_VANARA | S_MONSTER | BRAIN_SMASH | CAUSE_4 | BLINK
@@ -25014,7 +25014,7 @@ F:DROP_GREAT | FORCE_SLEEP | RES_ACID | RES_ELEC | RES_FIRE | RES_COLD |
 F:RES_WATE | RES_TIME | RES_DISI | HINDU | REGENERATE | DROP_CORPSE
 F:NO_CONF | NO_STUN | NO_SLEEP | OPEN_DOOR | BASH_DOOR | POS_SEE_INVIS
 F:SMART | ONLY_ITEM | TAKE_ITEM | MOVE_BODY
-P:Copy:Amberite:Bard
+P:Copy:Human:Bard
 S:FREQ_40 |
 S:HEAL(550) | S_MONSTER | BLINK | TELE_SELF | DISPEL_MAGIC | BO_TIME
 D:Krishna, the eighth avatar of Vishnu, is wise, loving and compassionate;
@@ -25367,7 +25367,7 @@ B:BITE:HURT(4d1):CUT(2d1):LOSE_CHR
 B:BITE:HURT(4d1):CUT(2d1):LOSE_CHR
 F:WILD_ONLY | WILD_SHORE | RES_POIS | RES_ACID | CAN_SWIM
 F:DROP_CORPSE | POS_GAIN_AC
-P:Copy:Snotling:Rogue
+P:Copy:Yeek:Rogue
 P:Body:Scrawny
 D:A killer rabbit.
 
@@ -25473,7 +25473,7 @@ B:BITE:ICE(3d9)
 F:DROP_60 | ANIMAL | FORCE_SLEEP | WILD_SNOW | WILD_ONLY | REGENERATE |
 F:IM_COLD | HURT_FIRE | NO_CONF | NO_SLEEP | AURA_COLD
 F:DROP_CORPSE | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Kutar:Mauler
+P:Copy:Kobold:Mauler
 P:Body:Hound
 S:1_IN_7 | BLINK |
 D:A cute white furball, full of icy malice.
@@ -25488,7 +25488,7 @@ B:TOUCH:LOSE_STR:CONFUSE(25%)
 F:FORCE_SLEEP | DROP_1D2 | DROP_90 | DROP_GOOD | RES_ELEC | NO_CONF |
 F:RES_NEXU | NO_SLEEP | POS_SEE_INVIS | OPEN_DOOR | BASH_DOOR |
 F:CAN_FLY | REGENERATE | RES_FIRE | RES_POIS | RES_TELE
-P:Copy:Kutar:Beastmaster
+P:Copy:Kobold:Beastmaster
 S:1_IN_2 |
 S:S_MONSTER | MIND_BLAST | CONFUSE | POLYMORPH | TELE_OTHER | HASTE
 S:BA_ELEC(1d90+20) | DETECT_MONSTERS | SHRIEK
@@ -25508,7 +25508,7 @@ F:AURA_FEAR | RES_NEXU | NO_SLEEP | POS_SEE_INVIS | OPEN_DOOR | BASH_DOOR |
 F:CAN_FLY | REGENERATE | RES_FIRE | RES_COLD | RES_POIS | RES_TELE | SMART
 F:HAS_LITE_1 | NO_FEAR | RES_SHAR | POS_TELEPATHY | FRIENDS(1d2, 25%)
 F:DROP_60 | RES_PLAS | NO_STUN |
-P:Copy:Kutar:Beastmaster
+P:Copy:Kobold:Beastmaster
 P:Stats:1:1:1:1:1:3
 S:1_IN_2 |
 S:S_MONSTER | S_DEMON | S_DRAGON | S_UNDEAD | BRAIN_SMASH | BLINK |

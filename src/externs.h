@@ -2427,8 +2427,6 @@ extern bool mimic_no_regen(void);
 
 extern cptr gf_name(int which);
 
-extern race_t *amberite_get_race(void);
-
 extern race_t *android_get_race(void);
 extern void    android_calc_exp(void);
 extern int     android_obj_exp(object_type *o_ptr);
@@ -2445,6 +2443,7 @@ extern race_t *boit_get_race(void);
 extern race_t *centaur_get_race(void);
 extern void    jump_spell(int cmd, variant *res);
 
+extern race_t *croaker_get_race(void);
 extern race_t *cyclops_get_race(void);
 extern race_t *dark_elf_get_race(void);
 extern race_t *demigod_get_race(int psubrace);
@@ -2458,6 +2457,7 @@ extern race_t *ent_get_race(void);
 extern race_t *gnome_get_race(void);
 extern race_t *golem_get_race(void);
 extern race_t *half_giant_get_race(void);
+extern race_t *half_elf_get_race(void);
 extern race_t *half_orc_get_race(void);
 extern race_t *half_titan_get_race(void);
 extern race_t *half_troll_get_race(void);
@@ -2476,9 +2476,9 @@ extern race_t *kutar_get_race(void);
 extern race_t *mindflayer_get_race(void);
 extern race_t *nibelung_get_race(void);
 extern race_t *ogre_get_race(void);
+extern race_t *rockman_get_race(int psubrace);
 extern race_t *shadow_fairy_get_race(void);
 extern race_t *skeleton_get_race(void);
-extern race_t *snotling_get_race(void);
 extern race_t *spectre_get_race(void);
 extern race_t *sprite_get_race(void);
 extern race_t *tomte_get_race(void);
@@ -2831,12 +2831,6 @@ extern bool     psion_check_disruption_aux(mon_ptr m_ptr);
 extern bool     psion_drain(void);
 extern int      psion_do_drain(int dam);
 
-
-extern void     rage_mage_browse_spell(void);
-extern void     rage_mage_gain_spell(void);
-extern class_t *rage_mage_get_class(void);
-extern void     rage_mage_blood_lust(int dam);
-extern void     rage_mage_rage_fueled(int dam);
 extern class_t *ranger_get_class(void);
 extern class_t *red_mage_get_class(void);
 
