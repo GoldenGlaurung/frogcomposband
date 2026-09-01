@@ -787,16 +787,31 @@ race_t *centaur_get_race(void)
 /****************************************************************
  * Croaker
  ****************************************************************/
-static bool_hack poison_brand_spell(void)
-{
-    return brand_weapon(GF_POIS);
-}
 
+void poison_brand_spell(int cmd, variant *res)
+{
+    switch (cmd)
+    {
+    case SPELL_NAME:
+        var_set_string(res, "Poison Weapon");
+        break;
+    case SPELL_DESC:
+        var_set_string(res, "Coat your weapon in your own poison.");
+        break;
+    case SPELL_CAST:
+    {
+        brand_weapon(GF_POIS);
+    }
+    default:
+        default_spell(cmd, res);
+        break;
+    }
+}
 static power_info _croaker_get_powers[] =
 {
     { A_DEX, {1, 0, 20, jump_spell}},
     { A_CHR, {10, 0, 30, scare_spell}},
-    { A_CON, {25, 0, 50, poison_brand_spell}},
+    { A_CON, {30, 0, 50, poison_brand_spell}},
     { -1, {-1, -1, -1, NULL} }
 };
 static void _croaker_calc_bonuses(void)
@@ -817,8 +832,8 @@ race_t *croaker_get_race(void)
         me.name = "Croaker";
         me.desc = "A small and somewhat slimy race, Croakers are at home in both swamps and forests. "
                     "They are quite good at hopping around and, by swelling up their vocal sac, they "
-                    "can produce terrifying bellows. They resist poison and even secrete a toxin of "
-                    "their own that they can eventually learn to coat their weapons.";
+                    "can produce terrifying bellows. They resist poison and secrete a toxin of their "
+                    "own that they can learn to coat their weapons.";
 
         me.stats[A_STR] = -2;
         me.stats[A_INT] = -1;
@@ -838,7 +853,7 @@ race_t *croaker_get_race(void)
 
         me.life = 99;
         me.base_hp = 12;
-        me.exp = 125;
+        me.exp = 140;
 
         me.calc_bonuses = _croaker_calc_bonuses;
         me.get_powers = _croaker_get_powers;

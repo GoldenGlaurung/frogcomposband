@@ -360,6 +360,10 @@ static void _rockman_get_flags(u32b flgs[OF_ARRAY_SIZE])
             break;
     }
 }
+static power_info _rockman_get_powers[] =
+{
+    { A_CON, {20, 0, 20, eat_rock_spell}},
+};
 race_t *rockman_get_race(int psubrace)
 {
     static race_t me = {0};
@@ -379,6 +383,7 @@ race_t *rockman_get_race(int psubrace)
                     "resist poisoning, have their toughness sustained, and find rocks to be a delicacy.";
 
         me.calc_bonuses = _rockman_calc_bonuses;
+        me.get_powers = _rockman_get_powers;
         me.get_flags = _rockman_get_flags;
         init = TRUE;
     }

@@ -8,7 +8,7 @@
 
 bool class_is_deprecated(int i)
 {
-    return (i == CLASS_XXX12);
+    return (i == CLASS_XXX12 || i == CLASS_XXX39);
 }
 
 int lookup_class_idx(cptr name)
@@ -215,6 +215,9 @@ class_t *result = NULL;
         break;
     case CLASS_YELLOW_MAGE:
         result = yellow_mage_get_class();
+        break;
+    case CLASS_XXX39:
+        assert(FALSE);
         break;
     }
 
