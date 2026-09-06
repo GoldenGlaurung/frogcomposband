@@ -3458,7 +3458,7 @@ F:EMPTY_MIND | INVISIBLE | COLD_BLOOD | BASH_DOOR |
 F:EVIL | RES_POIS | CAN_FLY |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Samurai
 D:A whirlwind of sentient air.
 
 N:228:Skeleton human
@@ -4636,7 +4636,7 @@ F:EMPTY_MIND | COLD_BLOOD | BASH_DOOR |
 F:EVIL | RES_POIS | CAN_FLY | NONLIVING |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Samurai
 D:A whirlpool of sentient liquid.
 
 N:304:Giant pink scorpion
@@ -4663,7 +4663,7 @@ F:PASS_WALL | CAN_FLY | NONLIVING |
 F:EVIL | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS | RES_SHAR | HURT_ROCK |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Samurai
 D:A whirling form of sentient rock.
 
 N:306:Fire spirit
@@ -4677,7 +4677,7 @@ F:EMPTY_MIND | BASH_DOOR | CAN_FLY | NONLIVING | HURT_COLD |
 F:EVIL | RES_FIRE | RES_POIS | WILD_VOLCANO |
 F:NO_CONF | NO_SLEEP | NO_FEAR | AURA_FIRE
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Samurai
 D:A whirlwind of sentient flame.
 
 N:307:Fire hound
@@ -5475,7 +5475,7 @@ F:FORCE_SLEEP | RAND_50 | CAN_FLY | WILD_VOLCANO | WILD_ALL | SELF_LITE_2 |
 F:EMPTY_MIND | BASH_DOOR | AURA_FIRE | HURT_COLD |
 F:IM_FIRE | NO_FEAR | NO_CONF | NO_SLEEP | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-5:0:0:0:0:0
 P:Body:Vortex3
 S:1_IN_6 |
@@ -5491,7 +5491,7 @@ F:FORCE_SLEEP | RAND_50 |
 F:EMPTY_MIND | BASH_DOOR | CAN_FLY |
 F:IM_ACID | NO_FEAR | NO_CONF | NO_SLEEP | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-5:0:0:0:0:0
 P:Body:Vortex4
 S:1_IN_6 |
@@ -5542,7 +5542,7 @@ F:FORCE_SLEEP | RAND_50 | AURA_COLD | COLD_BLOOD |
 F:EMPTY_MIND | BASH_DOOR | CAN_FLY | HURT_FIRE |
 F:IM_COLD | NO_FEAR | NO_CONF | NO_SLEEP | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-5:0:0:0:0:0
 P:Body:Vortex3
 S:1_IN_6 |
@@ -5558,7 +5558,7 @@ F:FORCE_SLEEP | RAND_50 | CAN_FLY | SELF_LITE_2 |
 F:EMPTY_MIND | BASH_DOOR | AURA_ELEC |
 F:IM_ELEC | NO_FEAR | NO_CONF | NO_SLEEP | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-5:0:0:0:0:0
 P:Body:Vortex4
 S:1_IN_6 |
@@ -6381,7 +6381,7 @@ F:FORCE_MAXHP | COLD_BLOOD | IM_POIS | RES_COLD | RES_NETH |
 F:ONLY_ITEM | DROP_90 | DROP_GOOD |
 F:OPEN_DOOR | BASH_DOOR | RES_TELE
 F:POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_5 |
 S:TRAPS | CAUSE_3 | DARKNESS | S_UNDEAD | SCARE | SLOW
 S:S_KIN | ANIM_DEAD
@@ -6523,7 +6523,7 @@ F:DROP_60 | OPEN_DOOR | BASH_DOOR | CAN_SWIM | RES_NETH |
 F:EVIL | UNDEAD | FRIENDS(1d7, 50%) | IM_POIS | RES_COLD | NO_CONF | NO_SLEEP
 F:COLD_BLOOD | HURT_LITE
 F:POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_9
 S:SCARE | PARALYZE
 D:Flesh is falling off in chunks from this decaying abomination.
@@ -7657,7 +7657,7 @@ F:DROP_1D2 | FORCE_MAXHP | ESCORT | FORCE_SLEEP |
 F:EVIL | UNDEAD | IM_POIS | RES_COLD | NO_CONF | NO_SLEEP |
 F:COLD_BLOOD | HURT_LITE | RES_NETH
 F:POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 S:1_IN_7
 S:SCARE | PARALYZE | DARKNESS | S_UNDEAD | ANIM_DEAD
 D:Flesh is falling off in chunks from this decaying abomination.
@@ -8141,7 +8141,7 @@ F:KILL_ITEM | KILL_BODY | BASH_DOOR | AURA_FIRE |
 F:EVIL | IM_FIRE | RES_POIS | NONLIVING | HURT_COLD |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_6 |
 S:BO_FIRE
 D:It is a towering inferno of flames.
@@ -8181,7 +8181,7 @@ F:KILL_BODY | KILL_ITEM | BASH_DOOR |
 F:EVIL | RES_WATE | RES_POIS | NONLIVING |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_6 |
 S:BO_COLD
 D:It is a towering tempest of water.
@@ -8222,7 +8222,7 @@ F:OPEN_DOOR | BASH_DOOR | CAN_FLY |
 F:EVIL | RES_COLD | RES_POIS | UNDEAD | RES_ELEC | RES_NETH |
 F:NO_CONF | NO_SLEEP | NO_FEAR | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 D:It is impossible to define its form but its violence is legendary.
 
 N:515:Velociraptor
@@ -8364,7 +8364,7 @@ F:SMART | TAKE_ITEM | OPEN_DOOR | BASH_DOOR | MOVE_BODY |
 F:RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | IM_POIS | RES_NETH |
 F:NO_CONF | NO_SLEEP
 F:POS_HOLD_LIFE | POS_SEE_INVIS
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 S:1_IN_3 |
 S:HEAL | HASTE | BLIND | SCARE | S_UNDEAD | ANIM_DEAD
 S:BA_POISON | BA_NETHER | BA_COLD | DRAIN_MANA |
@@ -8412,7 +8412,7 @@ F:KILL_ITEM | KILL_BODY | PASS_WALL |
 F:EVIL | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS | RES_SHAR | HURT_ROCK |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_8 |
 S:BO_ACID
 D:It is a towering form composed of rock with fists of awesome power.
@@ -8430,7 +8430,7 @@ F:KILL_BODY | KILL_ITEM | BASH_DOOR |
 F:EVIL | RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_8 |
 S:BO_ELEC
 D:It is a towering tornado of winds.
@@ -8612,7 +8612,7 @@ F:KILL_ITEM | KILL_BODY | BASH_DOOR |
 F:EVIL | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS |
 F:NO_CONF | NO_SLEEP | NO_FEAR | CAN_FLY | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_5 |
 S:DARKNESS | BO_FIRE
 D:It is a towering blackened form, crackling with heat.
@@ -8767,7 +8767,7 @@ F:EVIL | RES_ACID | RES_FIRE | CAN_SWIM | NONLIVING |
 F:RES_COLD | RES_ELEC | RES_POIS |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_5 |
 S:BO_ACID | BA_ACID
 D:It is a towering mass of filth, an eyesore of ooze.
@@ -9203,7 +9203,7 @@ F:EVIL | IM_COLD | RES_ELEC | CAN_SWIM | HURT_FIRE |
 F:RES_POIS | NONLIVING |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_5 |
 S:BO_ICE | BA_COLD
 D:It is a towering glacier of ice.
@@ -9367,7 +9367,7 @@ B:TOUCH:TIME(3d4):SLOW(50%)
 F:PASS_WALL | RES_POIS | RES_FIRE | RES_ELEC | RES_TIME | CAN_FLY |
 F:NO_CONF | NO_SLEEP | UNDEAD | RAND_50 | DROP_90
 F:COLD_BLOOD | POS_GAIN_AC | POS_SEE_INVIS | POS_HOLD_LIFE
-P:Copy:Spectre:Rage-Mage
+P:Copy:Spectre:Samurai
 S:FREQ_5 | SLOW | BR_TIME
 D:You have not seen it yet.
 
@@ -9424,7 +9424,7 @@ F:PASS_WALL | CAN_FLY | WILD_SWAMP |
 F:RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | IM_POIS |
 F:NO_CONF | NO_SLEEP | NO_FEAR | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 P:Body:Wisp
 S:1_IN_2 |
 S:BLINK | TELE_SELF | CONFUSE | CAUSE_2
@@ -9465,7 +9465,7 @@ F:EVIL | RES_FIRE | RES_ELEC | NONLIVING |
 F:RES_POIS |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_7 |
 S:BO_PLASMA | BA_FIRE
 D:It is a towering glowing form of molten hate.
@@ -9516,7 +9516,7 @@ F:RAND_50 | RAND_25 | RES_NEXU | CAN_FLY |
 F:EMPTY_MIND | BASH_DOOR | RES_TELE |
 F:NO_CONF | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-4:0:0:0:0:0
 P:Body:Vortex6
 S:1_IN_6 |
@@ -9534,7 +9534,7 @@ F:EMPTY_MIND | BASH_DOOR |
 F:RES_ELEC | RES_FIRE | CAN_FLY |
 F:NO_CONF | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-4:0:0:0:0:0
 P:Body:Vortex6
 S:1_IN_6 |
@@ -9739,7 +9739,7 @@ F:RAND_50 | RAND_25 |
 F:EMPTY_MIND | BASH_DOOR | CAN_FLY |
 F:RES_TIME | NO_CONF | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-4:0:0:0:0:0
 P:Body:Vortex7
 S:FREQ_8 | BR_TIME
@@ -9755,7 +9755,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:EMPTY_MIND | BASH_DOOR | RES_TELE |
 F:RES_LITE | NO_CONF | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-4:0:0:0:0:0
 P:Body:Vortex6
 S:FREQ_15 | BR_LITE | SHRIEK
@@ -9871,7 +9871,7 @@ F:KILL_ITEM | KILL_BODY | BASH_DOOR |
 F:EVIL | IM_FIRE | NONLIVING |
 F:IM_POIS | NO_CONF | NO_SLEEP
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_4 |
 S:BO_PLASMA(8d7+62) | BA_FIRE(1d266+20)
 D:A towering fire elemental, Loge burns everything beyond recognition.
@@ -10826,7 +10826,7 @@ F:COLD_BLOOD | OPEN_DOOR | BASH_DOOR | MOVE_BODY |
 F:EVIL | UNDEAD | HURT_FIRE | RES_COLD | IM_POIS | RES_NETH |
 F:NO_CONF | NO_SLEEP
 F:POS_HOLD_LIFE | POS_SEE_INVIS
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 S:FREQ_25
 S:BLIND | SCARE | CAUSE_3 | BO_ACID | BO_NETHER | BR_POISON |
 S:BR_NETHER | BLINK | TELE_SELF | ANIM_DEAD |
@@ -11301,7 +11301,7 @@ F:EVIL | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS | RES_SHAR |
 F:HURT_ROCK | NONLIVING |
 F:NO_CONF | NO_SLEEP |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_6 |
 S:BO_ACID(14d8+28) | BA_ACID(1d258+30)
 D:A towering stone elemental stands before you. The walls and ceiling are
@@ -11362,7 +11362,7 @@ F:INVISIBLE | DROP_2D2 | DROP_4D2 | CAN_FLY | EVIL |
 F:OPEN_DOOR | BASH_DOOR | MOVE_BODY | 
 F:SMART | RES_FIRE | RES_COLD | RES_ELEC | RES_ACID | RES_POIS | RES_GRAV |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 P:Stats:-4:0:0:0:0:0
 P:Body:Vortex7
 S:FREQ_15 | BR_FORCE | BR_GRAVITY | S_KIN | MIND_BLAST | BLIND | BLINK | TELE_OTHER
@@ -11402,7 +11402,7 @@ F:ONLY_ITEM | DROP_2D2 | DROP_GOOD | KILL_BODY | DROP_GREAT |
 F:SMART | TAKE_ITEM | OPEN_DOOR | BASH_DOOR |
 F:EVIL | UNDEAD | DEMON | REGENERATE |
 F:POS_HOLD_LIFE | POS_SEE_INVIS
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Warrior-Mage
 S:FREQ_20 | BR_TIME | SLOW | HASTE | HEAL
 D:"It was a figure no larger than a young child, but sere and
 D:shriveled as some millennial mummy. Its hairless head, its
@@ -11475,7 +11475,7 @@ F:KILL_ITEM | KILL_BODY | BASH_DOOR |
 F:EVIL | RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | RES_POIS |
 F:NO_CONF | NO_SLEEP |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_5 |
 S:BO_ELEC(8d8+28) | BA_COLD(1d132+20) | BA_ELEC(1d132+16)
 D:A towering air elemental, Ariel, the sorceress, avoids your blows
@@ -11836,7 +11836,7 @@ F:IM_POIS | RES_ACID | RES_COLD |
 F:ONLY_ITEM | DROP_4D2 | DROP_GOOD |
 F:OPEN_DOOR | BASH_DOOR | MOVE_BODY | RIDING
 F:POS_GAIN_AC
-P:Copy:Barbarian:Rage-Mage
+P:Copy:Barbarian:Samurai
 P:Body:Giant Reptile
 S:FREQ_8 | BR_NEXUS | BR_POISON | BR_NETHER | PARALYZE | SCARE
 D:A deadly undead horror which looks like a skeletal tyrannosaurus
@@ -12800,7 +12800,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:EMPTY_MIND | BASH_DOOR | KILL_WALL | RES_DISI |
 F:RES_TIME | RES_DISE | RES_NETH | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-3:0:0:0:0:0
 P:Body:Vortex7
 S:1_IN_6 |
@@ -12824,7 +12824,7 @@ F:RES_LITE | RES_DARK | RES_SOUN | RES_CHAO | RES_NETH | RES_DISE |
 F:RES_WALL | RES_INER | RES_TIME | RES_GRAV | RES_PLAS | RES_NEXU | RES_SHAR |
 F:NO_CONF | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-3:0:0:0:0:0
 P:Body:Vortex8
 S:1_IN_6 |
@@ -14314,7 +14314,7 @@ F:RES_LITE | RES_DARK | RES_WATE | RES_PLAS | RES_SHAR | RES_SOUN |
 F:RES_CHAO | RES_NEXU | RES_DISE | RES_WALL | RES_INER | RES_TIME | RES_GRAV |
 F:COLD_BLOOD | NONLIVING | RAND_50
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 P:Body:Demonic Horror
 S:1_IN_5 | BR_CHAOS | MULTIPLY
 D:Summoned from the Courts of Chaos, it is a mass of sentient Logrus,
@@ -14498,7 +14498,7 @@ F:ONLY_ITEM | DROP_4D2 | SMART | ELDRITCH_HORROR |
 F:EVIL | KILL_ITEM | KILL_BODY |
 F:NO_CONF | NO_SLEEP |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Body:Demonic Horror
 S:1_IN_4 |
 S:BR_FIRE | S_KIN
@@ -14968,7 +14968,7 @@ F:RES_POIS | IM_FIRE | FORCE_SLEEP | FORCE_MAXHP | NONLIVING |
 F:RES_COLD | RES_ACID | RES_ELEC | RES_NEXU | RES_NETH | RES_PLAS |
 F:REGENERATE | UNIQUE | SELF_LITE_2 |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Body:Demonic Horror
 S:FREQ_20 | BR_NEXUS | BR_NETHER | BR_COLD | BR_FIRE
 D:"A belching column of sick greenish flame... spouting volcanically
@@ -15218,7 +15218,7 @@ F:STUPID | OPEN_DOOR | BASH_DOOR | REGENERATE | EMPTY_MIND | RES_DISI |
 F:EVIL | RES_ACID | RES_POIS | RES_FIRE | NO_CONF | NO_SLEEP
 F:AURA_FEAR | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 P:Body:Demonic Horror
 S:1_IN_5 | BA_WATER(1d186+50)
 S:S_HI_DEMON | BR_CHAOS | BR_DISENCHANT | BR_MANA | BR_DISINTEGRATE
@@ -15614,7 +15614,7 @@ F:RES_CHAO | RES_NEXU | RES_DISE | RES_WALL | RES_INER | RES_TIME | RES_GRAV |
 F:RES_TELE | NO_FEAR | NO_CONF | NO_STUN | NO_SLEEP |
 F:WILD_WASTE | WILD_SWAMP |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Body:Jelly7
 P:Speed:+10
 S:1_IN_5
@@ -16174,7 +16174,7 @@ B:ENGULF:HURT(6d6)
 F:FORCE_SLEEP | RAND_50 | EMPTY_MIND | BASH_DOOR | CAN_FLY |
 F:RES_SHAR | NO_FEAR | NO_CONF | NO_SLEEP | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-4:0:0:0:0:0
 P:Body:Vortex7
 S:1_IN_6 |
@@ -18644,7 +18644,7 @@ F:RAND_50 | RAND_25 | CAN_FLY |
 F:EMPTY_MIND | BASH_DOOR | KILL_WALL | KILL_ITEM | RES_DISI |
 F:NO_CONF | NO_SLEEP | NO_FEAR | NO_STUN | NONLIVING
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-3:0:0:0:0:0
 P:Body:Vortex7
 S:1_IN_6 |
@@ -21475,7 +21475,7 @@ F:DROP_3D2 | DROP_2D2 | DROP_GOOD | NEVER_BLOW | FORCE_SLEEP |
 F:IM_FIRE | IM_POIS | RES_NETH | RES_PLAS | RES_TELE |
 F:NO_CONF | NO_FEAR | NO_SLEEP | NO_STUN | AURA_FIRE |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 P:Stats:-3:0:0:0:0:0
 P:Body:Vortex8
 S:1_IN_1
@@ -21493,7 +21493,7 @@ F:IM_COLD | IM_POIS | RES_SOUN | RES_SHAR | RES_TELE | MOVE_BODY |
 F:NO_CONF | NO_FEAR | NO_SLEEP | NO_STUN | AURA_COLD | BASH_DOOR |
 F:RAND_50 | RAND_25 | CAN_FLY |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 P:Stats:-3:0:0:0:0:0
 P:Body:Vortex8
 S:1_IN_2
@@ -21515,7 +21515,7 @@ F:RES_COLD | RES_FIRE | RES_ACID | RES_ELEC | IM_POIS | RES_TELE | RES_DISE |
 F:NO_CONF | NO_FEAR | NO_SLEEP | NO_STUN | AURA_COLD | RES_CHAO | RES_TIME |
 F:RAND_50 | RAND_25 | CAN_FLY | ATTR_ANY | KILL_WALL | MOVE_BODY | BASH_DOOR |
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-3:0:0:0:0:0
 P:Body:Vortex8
 S:1_IN_2
@@ -22206,7 +22206,7 @@ F:KILL_BODY | KILL_ITEM | BASH_DOOR | AUSSIE |
 F:EVIL | RES_WATE | RES_POIS | NONLIVING |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_6 |
 S:BR_CONFUSION
 D:A frothing mass of ale set in motion by mysterious forces.
@@ -22307,7 +22307,7 @@ F:RES_SHAR | NO_FEAR | NO_CONF | NO_SLEEP | NO_STUN | NONLIVING
 F:UNIQUE | FORCE_MAXHP | RES_COLD | RES_FIRE | RES_ACID | RES_ELEC | IM_POIS |
 F:RES_CHAO | CAN_FLY | CAN_SWIM | KILL_WALL | MOVE_BODY | BASH_DOOR |
 F:POS_GAIN_AC | POS_HOLD_LIFE | REGENERATE | RES_TELE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 P:Stats:-1:0:0:0:0:0
 P:Body:Vortex8
 S:FREQ_33
@@ -22627,7 +22627,7 @@ F:EMPTY_MIND | BASH_DOOR | CAN_FLY | NONLIVING | HURT_FIRE |
 F:EVIL | RES_POIS | IM_COLD | WILD_SNOW |
 F:NO_CONF | NO_SLEEP | NO_FEAR | AURA_COLD
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Samurai
 D:An icy whirlwind of cold air.
 
 N:1250:Polyphemus, the Blind Cyclops
@@ -23045,7 +23045,7 @@ F:SMART | TAKE_ITEM | OPEN_DOOR | BASH_DOOR | MOVE_BODY |
 F:RES_ACID | RES_FIRE | RES_COLD | RES_ELEC | IM_POIS | RES_NETH | RES_DARK |
 F:NO_CONF | NO_SLEEP
 F:POS_HOLD_LIFE | POS_SEE_INVIS
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 S:1_IN_3 |
 S:HEAL | HASTE | S_UNDEAD | S_KIN | ANIM_DEAD | TELE_TO |
 S:BA_NETHER | BA_COLD(10d10+168) | BRAIN_SMASH |
@@ -24261,7 +24261,7 @@ F:FORCE_SLEEP | EMPTY_MIND | KILL_ITEM | KILL_BODY |
 F:EVIL | CAN_FLY | RES_ELEC | NONLIVING | IM_POIS | RES_ACID |
 F:NO_CONF | NO_SLEEP | NO_FEAR
 F:POS_GAIN_AC | POS_HOLD_LIFE
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_5 |
 S:BA_NUKE(10d10+49)
 D:A towering apparition crackling with energy, it emits an unhealthy-looking
@@ -24583,7 +24583,7 @@ F:RES_COLD | RES_POIS | RES_DARK | RES_NETH | RES_ACID | RES_DISI |
 F:RES_GRAV | RES_ELEC | RES_WATE | NO_CONF | NO_FEAR | NO_STUN |
 F:RES_WALL | TAKE_ITEM | CAN_FLY | POS_SEE_INVIS | POS_GAIN_AC |
 F:REGENERATE | NORSE | NO_QUEST
-P:Copy:Barbarian:Rage-Mage
+P:Copy:Barbarian:Warrior-Mage
 S:1_IN_4 |
 S:TELE_TO | BLINK | BR_FORCE | BR_DISINTEGRATE | BRAIN_SMASH | BA_DARK |
 S:BR_GRAVITY | PSY_SPEAR(1d174+150) | BO_MANA | BLINK_OTHER |
@@ -24699,7 +24699,7 @@ F:SMART | TAKE_ITEM | OPEN_DOOR | BASH_DOOR | MOVE_BODY |
 F:RES_ACID | RES_COLD | RES_ELEC | IM_POIS | RES_NETH | RES_DARK |
 F:NO_CONF | NO_SLEEP
 F:POS_HOLD_LIFE | POS_SEE_INVIS
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Samurai
 S:1_IN_3 |
 S:HEAL | HASTE | TELE_TO | BRAIN_SMASH | MIND_BLAST | BA_NETHER | PARALYZE
 S:CAUSE_3 | CAUSE_4 | DARKNESS | AMNESIA | DETECT_MONSTERS |
@@ -24719,7 +24719,7 @@ F:UNIQUE | MALE | ANIMAL | EVIL | FORCE_SLEEP | FORCE_MAXHP | RES_ELEC |
 F:TAKE_ITEM | OPEN_DOOR | BASH_DOOR | NO_CONF | REGENERATE |
 F:WILD_WOOD | ONLY_ITEM | DROP_1D2 | DROP_GOOD | NORSE2
 F:DROP_CORPSE | POS_SEE_INVIS |
-P:Copy:Tomte:Rage-Mage
+P:Copy:Tomte:Warrior-Mage
 P:Speed:+10
 P:Body:Puppy
 S:1_IN_6
@@ -24867,7 +24867,7 @@ F:DROP_CORPSE | DROP_SKELETON | HINDU | OPEN_DOOR | BASH_DOOR |
 F:POS_GAIN_AC | ONLY_ITEM | TRUMP | REFLECTING
 S:1_IN_3 |
 S:TELE_SELF | TELE_TO | THROW | HOLY_LANCE |
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Warrior-Mage
 P:Stats:5:1:1:1:1:1
 D:The spiritual son of the air-god Vayu, Hanuman is one of the most popular
 D:gods, famed both for his extraordinary strength and powers and his selfless
@@ -24886,7 +24886,7 @@ F:FORCE_MAXHP | OPEN_DOOR | BASH_DOOR | IM_ELEC | RES_WALL | RES_SOUN |
 F:RES_PLAS | RES_COLD | RES_ACID | REGENERATE | NO_CONF | NO_SLEEP |
 F:NO_STUN | DROP_3D2 | DROP_GOOD | DROP_GREAT | RES_GRAV | RES_DISI
 F:HINDU | POS_GAIN_AC | POS_SEE_INVIS
-P:Copy:Zombie:Rage-Mage
+P:Copy:Zombie:Warrior-Mage
 S:1_IN_3 |
 S:BR_AIR | BR_STORM | BR_CONF | SCARE | CAUSE_4 | TELE_SELF | NO_AIR
 D:Vayu is the great elemental of wind and air and the spiritual father of
@@ -25382,7 +25382,7 @@ F:RAND_50 | INVISIBLE | EMPTY_MIND | CAN_FLY | NONLIVING | FORCE_SLEEP
 F:PASS_WALL | HURT_FIRE | EVIL | RES_POIS | IM_COLD | WILD_SNOW |
 F:DROP_90 | NO_CONF | NO_SLEEP | NO_FEAR | AURA_COLD | FRIENDS(1d3, 60%)
 F:POS_GAIN_AC | POS_HOLD_LIFE | POS_TELEPATHY
-P:Copy:Human:Rage-Mage
+P:Copy:Human:Warrior-Mage
 S:1_IN_4 |
 S:BA_COLD | CONFUSE | SCARE | DARKNESS | MIND_BLAST
 D:These ancient evil spirits of frost and darkness have considerable power,

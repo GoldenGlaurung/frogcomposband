@@ -5059,7 +5059,7 @@ R:11:0
 
 ### Rage-Mage ###
 N:39
-I:RAGE:STR:0x00:0:0:450
+I:NONE:STR:0x00:0:0:450
 # Life
 R:0:0
 
