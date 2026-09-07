@@ -27,6 +27,7 @@ extern int py_birth(void);
                 static int _subrace_ui(void);
                     static int _demigod_ui(void);
                     static int _draconian_ui(void);
+                    static int _rockman_ui(void);
         static void _class_group_ui(void);
             static int _class_ui(int ids[]);
                 static int _subclass_ui(void);
@@ -720,6 +721,8 @@ static int _race_class_ui(void)
                 doc_display_help("Demigods.txt", race_ptr->subname);
             else if (p_ptr->prace == RACE_DRACONIAN)
                 doc_display_help("Draconians.txt", race_ptr->subname);
+            else if (p_ptr->prace == RACE_ROCKMAN)
+                doc_display_help("Rockmen.txt", race_ptr->subname);
             else if (p_ptr->prace == RACE_MON_DEMON)
                 doc_display_help("Demons.txt", race_ptr->subname);
             else if (p_ptr->prace == RACE_MON_DRAGON)
@@ -1012,15 +1015,15 @@ b_race_group_t b_race_groups[B_MAX_RACE_GROUPS] = {
         {RACE_ARCHON, RACE_BALROG, RACE_IMP, -1} },
     { "Orc/Troll/Giant",
         {RACE_CYCLOPS, RACE_HALF_GIANT, RACE_HALF_ORC, RACE_HALF_TITAN,
-         RACE_HALF_TROLL, RACE_KOBOLD, RACE_OGRE -1} },
+         RACE_HALF_TROLL, RACE_KOBOLD, RACE_OGRE, -1} },
     { "Shapeshifter",
         {RACE_BEORNING, RACE_DOPPELGANGER, RACE_WEREWOLF, -1} },
     { "Undead",
         {RACE_EINHERI, RACE_SKELETON, RACE_SPECTRE, RACE_VAMPIRE, RACE_ZOMBIE, -1} },
     { "Construct",
-        {RACE_GOLEM, RACE_IGOR, RACE_ROCKMAN, -1} },
+        {RACE_ANDROID, RACE_GOLEM, RACE_IGOR, RACE_ROCKMAN, -1} },
     { "Other",
-        {RACE_ANDROID, RACE_BEASTMAN, RACE_BOIT, RACE_CENTAUR, RACE_DRACONIAN, RACE_ENT,
+        {RACE_BEASTMAN, RACE_BOIT, RACE_CENTAUR, RACE_DRACONIAN, RACE_ENT,
         RACE_KLACKON, RACE_MIND_FLAYER, RACE_TONBERRY, RACE_YEEK, -1 } },
 };
 
@@ -1231,6 +1234,8 @@ static int _subrace_ui(void)
         return _demigod_ui();
     else if (p_ptr->prace == RACE_DRACONIAN)
         return _draconian_ui();
+    else if (p_ptr->prace == RACE_ROCKMAN)
+        return _rockman_ui();
     else
     {
         p_ptr->psubrace = 0;
@@ -1312,6 +1317,12 @@ static int _draconian_ui(void)
 {
     assert(p_ptr->prace == RACE_DRACONIAN);
     return _subrace_ui_aux(DRACONIAN_MAX, "Draconian Subrace", "Draconians.txt", NULL);
+}
+
+static int _rockman_ui(void)
+{
+    assert(p_ptr->prace == RACE_ROCKMAN);
+    return _subrace_ui_aux(ROCKMAN_MAX, "Rockman Subrace", "Rockmen.txt", NULL);
 }
 
 /************************************************************************

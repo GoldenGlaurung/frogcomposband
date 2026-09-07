@@ -4637,7 +4637,8 @@ int FAR PASCAL WinMain(HINSTANCE hInst, HINSTANCE hPrevInst,
     init_angband();
 
     /* Did the user double click on a save file? */
-    check_for_save_file(lpCmdLine);
+    // TODO: disabled until I can figure out why lpCmdLine is garbledygook
+    // check_for_save_file(lpCmdLine);
 
     Term_flush();
     display_news();

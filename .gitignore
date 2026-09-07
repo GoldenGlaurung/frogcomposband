@@ -61,6 +61,7 @@ local.properties
 *.suo
 *.user
 *.sln.docstates
+*launch.json
 
 # Build results
 
